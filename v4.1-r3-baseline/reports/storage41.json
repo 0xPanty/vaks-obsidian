@@ -1,0 +1,1014 @@
+{
+  "repetitions": 3,
+  "python": "3.11.15",
+  "sqlite": "3.53.3",
+  "sha256": "d2525c76699fdc88716c1fd8c2f55d7c5518b5291c80196000a290a8637799c7",
+  "module_sha256": {
+    "4.0": {
+      "inventory.py": "e4cc2fbb33f683fe44f5c781e8906ef74d2c47648279f9e28846dd2f7de37d69",
+      "learning.py": "7a4581bf00fd627c65eaa79ab1014ba8173e4cb4ba1260260ff56d3976b3dd2a",
+      "loop.py": "85cd76c0852645d8ebf4bb2cfe83524717ab6ceaa1c403781aa5df3f8f7c6073",
+      "indexing.py": "63d5e5d8aa59158764addb9843bb69e1a19d465fe3e322a30ac01fe1f7e8c2b5"
+    },
+    "4.1": {
+      "inventory.py": "e35727b5f241e4ec3dd47b1ec668e9874baabe849bb1c57b3286cc5257b4b2bf",
+      "learning.py": "7a4581bf00fd627c65eaa79ab1014ba8173e4cb4ba1260260ff56d3976b3dd2a",
+      "loop.py": "fda5ce4feec0fc76b0a6c5276001dc7ad753c4cefaf25d08832d2c2e0b7d330b",
+      "indexing.py": "63d5e5d8aa59158764addb9843bb69e1a19d465fe3e322a30ac01fe1f7e8c2b5"
+    }
+  },
+  "summary": {
+    "stable": {
+      "4.0": {
+        "payload_bytes": 41607,
+        "sqlite_main_bytes": 90112,
+        "versions": 1,
+        "deltas": 0,
+        "closed_run_bytes": 543087,
+        "median_ms": {
+          "index": 64.289,
+          "writer_open": 16.969,
+          "learn": 316.166,
+          "writer_close": 0.396,
+          "edit": 0.0,
+          "reader_open": 9.969,
+          "scan": 18.001,
+          "uncached_decode": 3.263,
+          "reader_close": 0.222,
+          "total": 439.726
+        }
+      },
+      "4.1": {
+        "payload_bytes": 41607,
+        "sqlite_main_bytes": 90112,
+        "versions": 1,
+        "deltas": 0,
+        "closed_run_bytes": 543087,
+        "median_ms": {
+          "index": 51.758,
+          "writer_open": 14.116,
+          "learn": 302.392,
+          "writer_close": 0.403,
+          "edit": 0.0,
+          "reader_open": 9.61,
+          "scan": 14.552,
+          "uncached_decode": 3.421,
+          "reader_close": 0.216,
+          "total": 396.709
+        }
+      }
+    },
+    "churn": {
+      "4.0": {
+        "payload_bytes": 335108,
+        "sqlite_main_bytes": 417792,
+        "versions": 14,
+        "deltas": 0,
+        "closed_run_bytes": 867917,
+        "median_ms": {
+          "index": 519.097,
+          "writer_open": 131.972,
+          "learn": 300.899,
+          "writer_close": 6.992,
+          "edit": 1.228,
+          "reader_open": 9.08,
+          "scan": 18.645,
+          "uncached_decode": 3.629,
+          "reader_close": 0.225,
+          "total": 991.839
+        }
+      },
+      "4.1": {
+        "payload_bytes": 46352,
+        "sqlite_main_bytes": 98304,
+        "versions": 14,
+        "deltas": 13,
+        "closed_run_bytes": 548430,
+        "median_ms": {
+          "index": 624.521,
+          "writer_open": 130.727,
+          "learn": 308.694,
+          "writer_close": 6.015,
+          "edit": 1.196,
+          "reader_open": 9.474,
+          "scan": 16.89,
+          "uncached_decode": 5.291,
+          "reader_close": 0.246,
+          "total": 1107.86
+        }
+      }
+    }
+  },
+  "runs": {
+    "4.0": [
+      {
+        "stable": {
+          "ms": {
+            "index": 73.813,
+            "writer_open": 18.192,
+            "learn": 316.166,
+            "writer_close": 0.396,
+            "edit": 0.0,
+            "reader_open": 10.084,
+            "scan": 18.755,
+            "uncached_decode": 3.456,
+            "reader_close": 0.222,
+            "total": 441.083
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 41607,
+              "before_checkpoint_bytes": {
+                "main": 61440,
+                "wal": 214272,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 90112,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 259592,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 1,
+              "inventory_data_bytes": 22513,
+              "cards_and_inventory_data_bytes": 41543
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "0095265428076b7e4f4d9ee8cb2255d86a389423a5d3f74b50c480b0a23cf51d",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 543087,
+          "upgrade_probe": {
+            "readonly_equal": true,
+            "writer_open_unchanged": true,
+            "old_cards_equal": true,
+            "after_15": {
+              "cards": 15,
+              "versions": 2,
+              "deltas": 1,
+              "cards_json_bytes": 20388,
+              "inventory_keys_json_bytes": 22942,
+              "payload_bytes": 43330,
+              "before_checkpoint_bytes": {
+                "main": 90112,
+                "wal": 28872,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 94208,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          }
+        },
+        "churn": {
+          "ms": {
+            "index": 580.281,
+            "writer_open": 147.68,
+            "learn": 326.038,
+            "writer_close": 6.992,
+            "edit": 1.455,
+            "reader_open": 10.017,
+            "scan": 19.148,
+            "uncached_decode": 3.771,
+            "reader_close": 0.276,
+            "total": 1095.657
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 14,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 316078,
+              "payload_bytes": 335108,
+              "before_checkpoint_bytes": {
+                "main": 393216,
+                "wal": 45352,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 417792,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 671976,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "9ba1017a25c5c922ff8e1e150186953b8f1fa51bafbc9fba9c5193dbf4ee2762",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 867918,
+          "upgrade_probe": {
+            "readonly_equal": true,
+            "writer_open_unchanged": true,
+            "old_cards_equal": true,
+            "after_15": {
+              "cards": 15,
+              "versions": 15,
+              "deltas": 1,
+              "cards_json_bytes": 20388,
+              "inventory_keys_json_bytes": 316443,
+              "payload_bytes": 336831,
+              "before_checkpoint_bytes": {
+                "main": 417792,
+                "wal": 28872,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 421888,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          }
+        }
+      },
+      {
+        "stable": {
+          "ms": {
+            "index": 64.289,
+            "writer_open": 16.969,
+            "learn": 326.561,
+            "writer_close": 0.396,
+            "edit": 0.0,
+            "reader_open": 9.969,
+            "scan": 18.001,
+            "uncached_decode": 3.263,
+            "reader_close": 0.279,
+            "total": 439.726
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 41607,
+              "before_checkpoint_bytes": {
+                "main": 61440,
+                "wal": 214272,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 90112,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 259592,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 1,
+              "inventory_data_bytes": 22513,
+              "cards_and_inventory_data_bytes": 41543
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "0095265428076b7e4f4d9ee8cb2255d86a389423a5d3f74b50c480b0a23cf51d",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 543087,
+          "upgrade_probe": {
+            "readonly_equal": true,
+            "writer_open_unchanged": true,
+            "old_cards_equal": true,
+            "after_15": {
+              "cards": 15,
+              "versions": 2,
+              "deltas": 1,
+              "cards_json_bytes": 20388,
+              "inventory_keys_json_bytes": 22942,
+              "payload_bytes": 43330,
+              "before_checkpoint_bytes": {
+                "main": 90112,
+                "wal": 28872,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 94208,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          }
+        },
+        "churn": {
+          "ms": {
+            "index": 519.097,
+            "writer_open": 131.972,
+            "learn": 300.899,
+            "writer_close": 7.064,
+            "edit": 1.228,
+            "reader_open": 9.08,
+            "scan": 18.645,
+            "uncached_decode": 3.629,
+            "reader_close": 0.225,
+            "total": 991.839
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 14,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 316078,
+              "payload_bytes": 335108,
+              "before_checkpoint_bytes": {
+                "main": 393216,
+                "wal": 45352,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 417792,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 671976,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "9ba1017a25c5c922ff8e1e150186953b8f1fa51bafbc9fba9c5193dbf4ee2762",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 867917,
+          "upgrade_probe": {
+            "readonly_equal": true,
+            "writer_open_unchanged": true,
+            "old_cards_equal": true,
+            "after_15": {
+              "cards": 15,
+              "versions": 15,
+              "deltas": 1,
+              "cards_json_bytes": 20388,
+              "inventory_keys_json_bytes": 316443,
+              "payload_bytes": 336831,
+              "before_checkpoint_bytes": {
+                "main": 417792,
+                "wal": 37112,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 421888,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          }
+        }
+      },
+      {
+        "stable": {
+          "ms": {
+            "index": 47.692,
+            "writer_open": 13.301,
+            "learn": 263.082,
+            "writer_close": 0.37,
+            "edit": 0.0,
+            "reader_open": 8.397,
+            "scan": 13.905,
+            "uncached_decode": 3.076,
+            "reader_close": 0.213,
+            "total": 350.037
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 41607,
+              "before_checkpoint_bytes": {
+                "main": 61440,
+                "wal": 214272,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 90112,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 259592,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 1,
+              "inventory_data_bytes": 22513,
+              "cards_and_inventory_data_bytes": 41543
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "0095265428076b7e4f4d9ee8cb2255d86a389423a5d3f74b50c480b0a23cf51d",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 543087,
+          "upgrade_probe": {
+            "readonly_equal": true,
+            "writer_open_unchanged": true,
+            "old_cards_equal": true,
+            "after_15": {
+              "cards": 15,
+              "versions": 2,
+              "deltas": 1,
+              "cards_json_bytes": 20388,
+              "inventory_keys_json_bytes": 22942,
+              "payload_bytes": 43330,
+              "before_checkpoint_bytes": {
+                "main": 90112,
+                "wal": 28872,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 94208,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          }
+        },
+        "churn": {
+          "ms": {
+            "index": 487.383,
+            "writer_open": 121.931,
+            "learn": 275.884,
+            "writer_close": 6.392,
+            "edit": 1.175,
+            "reader_open": 8.745,
+            "scan": 17.01,
+            "uncached_decode": 3.447,
+            "reader_close": 0.201,
+            "total": 922.168
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 14,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 316078,
+              "payload_bytes": 335108,
+              "before_checkpoint_bytes": {
+                "main": 393216,
+                "wal": 45352,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 417792,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 671976,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "9ba1017a25c5c922ff8e1e150186953b8f1fa51bafbc9fba9c5193dbf4ee2762",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 867917,
+          "upgrade_probe": {
+            "readonly_equal": true,
+            "writer_open_unchanged": true,
+            "old_cards_equal": true,
+            "after_15": {
+              "cards": 15,
+              "versions": 15,
+              "deltas": 1,
+              "cards_json_bytes": 20388,
+              "inventory_keys_json_bytes": 316443,
+              "payload_bytes": 336831,
+              "before_checkpoint_bytes": {
+                "main": 417792,
+                "wal": 28872,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 421888,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          }
+        }
+      }
+    ],
+    "4.1": [
+      {
+        "stable": {
+          "ms": {
+            "index": 51.758,
+            "writer_open": 14.116,
+            "learn": 302.392,
+            "writer_close": 0.403,
+            "edit": 0.0,
+            "reader_open": 9.639,
+            "scan": 14.552,
+            "uncached_decode": 3.635,
+            "reader_close": 0.216,
+            "total": 396.709
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 41607,
+              "before_checkpoint_bytes": {
+                "main": 61440,
+                "wal": 214272,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 90112,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 259592,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 1,
+              "inventory_data_bytes": 22513,
+              "cards_and_inventory_data_bytes": 41543
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "0095265428076b7e4f4d9ee8cb2255d86a389423a5d3f74b50c480b0a23cf51d",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 543087
+        },
+        "churn": {
+          "ms": {
+            "index": 628.567,
+            "writer_open": 130.727,
+            "learn": 308.694,
+            "writer_close": 6.356,
+            "edit": 1.226,
+            "reader_open": 9.474,
+            "scan": 16.89,
+            "uncached_decode": 5.679,
+            "reader_close": 0.246,
+            "total": 1107.86
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 14,
+              "deltas": 13,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 27322,
+              "payload_bytes": 46352,
+              "before_checkpoint_bytes": {
+                "main": 98304,
+                "wal": 16512,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 98304,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 325896,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 15,
+              "inventory_data_bytes": 48939,
+              "cards_and_inventory_data_bytes": 67969
+            },
+            "uncached_decode": {
+              "inventory_reads": 27,
+              "inventory_data_bytes": 319095,
+              "cards_and_inventory_data_bytes": 338125
+            }
+          },
+          "inventory_sequence_sha256": "9ba1017a25c5c922ff8e1e150186953b8f1fa51bafbc9fba9c5193dbf4ee2762",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 548430
+        }
+      },
+      {
+        "stable": {
+          "ms": {
+            "index": 67.123,
+            "writer_open": 15.382,
+            "learn": 305.838,
+            "writer_close": 0.403,
+            "edit": 0.0,
+            "reader_open": 9.61,
+            "scan": 14.785,
+            "uncached_decode": 3.421,
+            "reader_close": 0.257,
+            "total": 416.819
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 41607,
+              "before_checkpoint_bytes": {
+                "main": 61440,
+                "wal": 214272,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 90112,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 259592,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 1,
+              "inventory_data_bytes": 22513,
+              "cards_and_inventory_data_bytes": 41543
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "0095265428076b7e4f4d9ee8cb2255d86a389423a5d3f74b50c480b0a23cf51d",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 543086
+        },
+        "churn": {
+          "ms": {
+            "index": 624.521,
+            "writer_open": 147.265,
+            "learn": 325.919,
+            "writer_close": 6.015,
+            "edit": 1.196,
+            "reader_open": 10.36,
+            "scan": 20.671,
+            "uncached_decode": 5.291,
+            "reader_close": 0.28,
+            "total": 1141.518
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 14,
+              "deltas": 13,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 27322,
+              "payload_bytes": 46352,
+              "before_checkpoint_bytes": {
+                "main": 98304,
+                "wal": 16512,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 98304,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 325896,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 15,
+              "inventory_data_bytes": 48939,
+              "cards_and_inventory_data_bytes": 67969
+            },
+            "uncached_decode": {
+              "inventory_reads": 27,
+              "inventory_data_bytes": 319095,
+              "cards_and_inventory_data_bytes": 338125
+            }
+          },
+          "inventory_sequence_sha256": "9ba1017a25c5c922ff8e1e150186953b8f1fa51bafbc9fba9c5193dbf4ee2762",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 548430
+        }
+      },
+      {
+        "stable": {
+          "ms": {
+            "index": 49.545,
+            "writer_open": 13.919,
+            "learn": 286.266,
+            "writer_close": 0.416,
+            "edit": 0.0,
+            "reader_open": 8.741,
+            "scan": 13.93,
+            "uncached_decode": 3.126,
+            "reader_close": 0.187,
+            "total": 376.13
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 41607,
+              "before_checkpoint_bytes": {
+                "main": 61440,
+                "wal": 214272,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 90112,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 259592,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 1,
+              "inventory_data_bytes": 22513,
+              "cards_and_inventory_data_bytes": 41543
+            },
+            "uncached_decode": {
+              "inventory_reads": 14,
+              "inventory_data_bytes": 315182,
+              "cards_and_inventory_data_bytes": 334212
+            }
+          },
+          "inventory_sequence_sha256": "0095265428076b7e4f4d9ee8cb2255d86a389423a5d3f74b50c480b0a23cf51d",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 543087
+        },
+        "churn": {
+          "ms": {
+            "index": 484.623,
+            "writer_open": 123.44,
+            "learn": 282.868,
+            "writer_close": 5.148,
+            "edit": 1.011,
+            "reader_open": 8.405,
+            "scan": 16.233,
+            "uncached_decode": 4.96,
+            "reader_close": 0.226,
+            "total": 926.915
+          },
+          "sizes": {
+            "1": {
+              "cards": 1,
+              "versions": 1,
+              "deltas": 0,
+              "cards_json_bytes": 1359,
+              "inventory_keys_json_bytes": 22577,
+              "payload_bytes": 23936,
+              "before_checkpoint_bytes": {
+                "main": 4096,
+                "wal": 107152,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 61440,
+              "page_bytes": 4096,
+              "free_pages": 0
+            },
+            "14": {
+              "cards": 14,
+              "versions": 14,
+              "deltas": 13,
+              "cards_json_bytes": 19030,
+              "inventory_keys_json_bytes": 27322,
+              "payload_bytes": 46352,
+              "before_checkpoint_bytes": {
+                "main": 98304,
+                "wal": 16512,
+                "shm": 32768
+              },
+              "sqlite_main_bytes": 98304,
+              "page_bytes": 4096,
+              "free_pages": 0
+            }
+          },
+          "learn_wal_growth_bytes": 325896,
+          "read_json": {
+            "scan": {
+              "inventory_reads": 15,
+              "inventory_data_bytes": 48939,
+              "cards_and_inventory_data_bytes": 67969
+            },
+            "uncached_decode": {
+              "inventory_reads": 27,
+              "inventory_data_bytes": 319095,
+              "cards_and_inventory_data_bytes": 338125
+            }
+          },
+          "inventory_sequence_sha256": "9ba1017a25c5c922ff8e1e150186953b8f1fa51bafbc9fba9c5193dbf4ee2762",
+          "restored_json_bytes": 333232,
+          "closed_run_bytes": 548430
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+phrases41.final.json 2e3ae0d847b80258368af0a986ba99a21a365e1925b4c66b4fb14c75f7dcc982
+{
+  "snapshot": {
+    "engine_sha256": "68096b561e4d22cfcb5884e1d0a1428631ce1327378bd2589ab7681bcbf464ba",
+    "count": 54,
+    "seal_sha256": "d5b46b1cbc099402fe9caeb23cad668c4b93743a98fcbcd20deb5f53c0430c98",
+    "seal_checked": 61
+  },
+  "summary": {
+    "regular": {
+      "count": 12,
+      "passed": 7,
+      "shown": 7,
+      "guarded_and_intact": 7,
+      "selected_status": {
+        "reviewed": 7,
+        "ambiguous": 5
+      },
+      "bare_suppressed": 12,
+      "bare_options": 7,
+      "errors": 0
+    },
+    "mismatch": {
+      "count": 12,
+      "passed": 12,
+      "shown": 0,
+      "guarded_and_intact": 0,
+      "selected_status": {
+        "ambiguous": 12
+      },
+      "bare_suppressed": 12,
+      "bare_options": 0,
+      "errors": 0
+    }
+  }
+}

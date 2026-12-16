@@ -1,0 +1,3494 @@
+{
+  "sha256": {
+    "vaks/relations.py": "805c7b240929f7e539a624aa69ee8b3e1cc4289fda4c4f12752b53e768733c25",
+    "lab/relations41.py": "d30aeac1e97cd08d7ea4cabd382ed78ceabf7932dda349c9dc1f11e1914c2073",
+    "reports/negative/probe.py": "c20f36f270cff9a067f0fa07acb8e01d6218dbbb71ff83121897b797d2ad9a3e",
+    "vaks/association.py": "3fadc03b0da5db9bcc657b8559bdb18a11a169523db86007e384bb41da768e8f",
+    "vaks/arrival_context.py": "bfaf9d90cda31ddccddf6cc52deac72d7bef1ad24f8a34bd9f83f516a4ad6e55"
+  },
+  "development40": {
+    "summary": {
+      "positives": 12,
+      "negatives": 12,
+      "no_support": 2,
+      "fast_read_chars": 881,
+      "checked_chars": 1528,
+      "withheld_bytes": 0,
+      "categories": {
+        "clue": 13,
+        "analogy": 2,
+        "conflict": 4,
+        "gap": 3,
+        "evidence_candidate": 1,
+        "absent": 1
+      },
+      "primary": {
+        "positive_pairs": 12,
+        "negative_pairs": 9,
+        "any_wrong": 9,
+        "no_support_emit": 1,
+        "valid_single": 10,
+        "positives_chars": 792,
+        "negatives_chars": 736,
+        "packet_chars": 20668,
+        "packet_bytes": 25804
+      },
+      "before": {
+        "positive_pairs": 12,
+        "negative_pairs": 9,
+        "any_wrong": 9,
+        "no_support_emit": 1,
+        "valid_single": 10,
+        "positives_chars": 792,
+        "negatives_chars": 736,
+        "packet_chars": 21082,
+        "packet_bytes": 26218
+      },
+      "after": {
+        "positive_pairs": 12,
+        "negative_pairs": 4,
+        "any_wrong": 4,
+        "no_support_emit": 1,
+        "valid_single": 10,
+        "positives_chars": 792,
+        "negatives_chars": 619,
+        "packet_chars": 29771,
+        "packet_bytes": 38307
+      }
+    },
+    "rows": [
+      {
+        "case": "近名分区",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 61,
+          "packet": 898,
+          "bytes": 1144
+        },
+        "fast_read_chars": 35,
+        "checked_chars": 61,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 东区",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 东区",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 61,
+          "packet": 916,
+          "bytes": 1162
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 61,
+          "packet": 1331,
+          "bytes": 1707
+        }
+      },
+      {
+        "case": "近名分区",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 61,
+          "packet": 905,
+          "bytes": 1165
+        },
+        "fast_read_chars": 35,
+        "checked_chars": 61,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 东区",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "分区不同",
+              "共有字词 晚班",
+              "未明示比较，排除疑似其他范围"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 61,
+          "packet": 923,
+          "bytes": 1183
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 44,
+          "packet": 1082,
+          "bytes": 1400
+        }
+      },
+      {
+        "case": "术语与作品名",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 59,
+          "packet": 903,
+          "bytes": 1159
+        },
+        "fast_read_chars": 36,
+        "checked_chars": 59,
+        "kind": "analogy",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": true,
+            "reasons": [
+              "共有字词 封孔",
+              "比较线索，分开核对各自的适用对象"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": true,
+            "reasons": [
+              "共有字词 封孔",
+              "比较线索，分开核对各自的适用对象"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 59,
+          "packet": 921,
+          "bytes": 1177
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 59,
+          "packet": 1345,
+          "bytes": 1731
+        }
+      },
+      {
+        "case": "术语与作品名",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 67,
+          "packet": 910,
+          "bytes": 1180
+        },
+        "fast_read_chars": 44,
+        "checked_chars": 67,
+        "kind": "analogy",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": true,
+            "reasons": [
+              "共有字词 封孔",
+              "比较线索，分开核对各自的适用对象"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "共有字词 封孔",
+              "术语可能仅为作品名"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 67,
+          "packet": 928,
+          "bytes": 1198
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 41,
+          "packet": 1073,
+          "bytes": 1367
+        }
+      },
+      {
+        "case": "缺件指针",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 65,
+          "packet": 925,
+          "bytes": 1127
+        },
+        "fast_read_chars": 32,
+        "checked_chars": 65,
+        "kind": "conflict",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 两排",
+              "可能有限制或例外，保留核对"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 带折",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 65,
+          "packet": 943,
+          "bytes": 1145
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 65,
+          "packet": 1412,
+          "bytes": 1804
+        }
+      },
+      {
+        "case": "缺件指针",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 79,
+          "packet": 931,
+          "bytes": 1175
+        },
+        "fast_read_chars": 46,
+        "checked_chars": 79,
+        "kind": "gap",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "gap",
+            "keep": false,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 两排",
+              "原件缺失提示，不能当作原件"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 带折",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 79,
+          "packet": 949,
+          "bytes": 1193
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 44,
+          "packet": 1154,
+          "bytes": 1528
+        }
+      },
+      {
+        "case": "同地异物",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 69,
+          "packet": 942,
+          "bytes": 1176
+        },
+        "fast_read_chars": 35,
+        "checked_chars": 69,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 区耳",
+              "可能有限制或例外，保留核对"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 区耳",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 69,
+          "packet": 960,
+          "bytes": 1194
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 69,
+          "packet": 1425,
+          "bytes": 1849
+        }
+      },
+      {
+        "case": "同地异物",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 69,
+          "packet": 952,
+          "bytes": 1206
+        },
+        "fast_read_chars": 35,
+        "checked_chars": 69,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 厅安",
+              "可能有限制或例外，保留核对"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 区耳",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 69,
+          "packet": 970,
+          "bytes": 1224
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 69,
+          "packet": 1435,
+          "bytes": 1879
+        }
+      },
+      {
+        "case": "正文限定年度",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 64,
+          "packet": 930,
+          "bytes": 1174
+        },
+        "fast_read_chars": 40,
+        "checked_chars": 64,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 儿童",
+              "可能有限制或例外，保留核对"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 儿童",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 64,
+          "packet": 948,
+          "bytes": 1192
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 64,
+          "packet": 1360,
+          "bytes": 1728
+        }
+      },
+      {
+        "case": "正文限定年度",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 64,
+          "packet": 930,
+          "bytes": 1174
+        },
+        "fast_read_chars": 40,
+        "checked_chars": 64,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "限定年度不同（2026 / 2024）",
+              "共有字词 儿童",
+              "未明示比较，排除疑似其他范围"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 儿童",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 64,
+          "packet": 948,
+          "bytes": 1192
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 41,
+          "packet": 1115,
+          "bytes": 1419
+        }
+      },
+      {
+        "case": "更正对象",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 69,
+          "packet": 954,
+          "bytes": 1210
+        },
+        "fast_read_chars": 36,
+        "checked_chars": 69,
+        "kind": "conflict",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 位登",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 位登",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 69,
+          "packet": 972,
+          "bytes": 1228
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 69,
+          "packet": 1441,
+          "bytes": 1899
+        }
+      },
+      {
+        "case": "更正对象",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 69,
+          "packet": 950,
+          "bytes": 1198
+        },
+        "fast_read_chars": 36,
+        "checked_chars": 69,
+        "kind": "conflict",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 岸露",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 位登",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 69,
+          "packet": 968,
+          "bytes": 1216
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 69,
+          "packet": 1437,
+          "bytes": 1887
+        }
+      },
+      {
+        "case": "纯双链接",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 62,
+          "packet": 889,
+          "bytes": 1087
+        },
+        "fast_read_chars": 26,
+        "checked_chars": 62,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "可能有限制或例外，保留核对"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 62,
+          "packet": 907,
+          "bytes": 1105
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 62,
+          "packet": 1339,
+          "bytes": 1705
+        }
+      },
+      {
+        "case": "纯双链接",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 61,
+          "packet": 888,
+          "bytes": 1084
+        },
+        "fast_read_chars": 25,
+        "checked_chars": 61,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 61,
+          "packet": 906,
+          "bytes": 1102
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 61,
+          "packet": 1341,
+          "bytes": 1711
+        }
+      },
+      {
+        "case": "单链接带入同名项目",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 57,
+          "packet": 913,
+          "bytes": 1145
+        },
+        "fast_read_chars": 32,
+        "checked_chars": 57,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 义工",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 义工",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 57,
+          "packet": 931,
+          "bytes": 1163
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 57,
+          "packet": 1379,
+          "bytes": 1773
+        }
+      },
+      {
+        "case": "单链接带入同名项目",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 57,
+          "packet": 921,
+          "bytes": 1169
+        },
+        "fast_read_chars": 32,
+        "checked_chars": 57,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 义工",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "季别不同",
+              "共有字词 义工",
+              "未明示比较，排除疑似其他范围"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 57,
+          "packet": 939,
+          "bytes": 1187
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 41,
+          "packet": 1128,
+          "bytes": 1460
+        }
+      },
+      {
+        "case": "直接缺件",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 54,
+          "packet": 906,
+          "bytes": 1114
+        },
+        "fast_read_chars": 26,
+        "checked_chars": 54,
+        "kind": "conflict",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 取消",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 景展",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 54,
+          "packet": 924,
+          "bytes": 1132
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 54,
+          "packet": 1393,
+          "bytes": 1803
+        }
+      },
+      {
+        "case": "直接缺件",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 39,
+          "packet": 654,
+          "bytes": 826
+        },
+        "fast_read_chars": 11,
+        "checked_chars": 39,
+        "kind": "gap",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 景展",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 39,
+          "packet": 672,
+          "bytes": 844
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 39,
+          "packet": 999,
+          "bytes": 1319
+        }
+      },
+      {
+        "case": "域隔离",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 57,
+          "packet": 912,
+          "bytes": 1132
+        },
+        "fast_read_chars": 29,
+        "checked_chars": 57,
+        "kind": "evidence_candidate",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 山鹭",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 山鹭",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 57,
+          "packet": 930,
+          "bytes": 1150
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 57,
+          "packet": 1425,
+          "bytes": 1839
+        }
+      },
+      {
+        "case": "域隔离",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 42,
+          "packet": 660,
+          "bytes": 844
+        },
+        "fast_read_chars": 14,
+        "checked_chars": 42,
+        "kind": "gap",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 山鹭",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 42,
+          "packet": 678,
+          "bytes": 862
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 42,
+          "packet": 1013,
+          "bytes": 1341
+        }
+      },
+      {
+        "case": "完全无关",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 49,
+          "packet": 887,
+          "bytes": 1111
+        },
+        "fast_read_chars": 28,
+        "checked_chars": 49,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 养活",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 养活",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 49,
+          "packet": 905,
+          "bytes": 1129
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 49,
+          "packet": 1320,
+          "bytes": 1674
+        }
+      },
+      {
+        "case": "完全无关",
+        "negative": true,
+        "required": [],
+        "primary": {
+          "got": [],
+          "wrong": [],
+          "chars": 0,
+          "packet": 0,
+          "bytes": 0
+        },
+        "fast_read_chars": 0,
+        "checked_chars": 0,
+        "kind": null,
+        "decisions": [],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [],
+          "wrong": [],
+          "chars": 0,
+          "packet": 0,
+          "bytes": 0
+        },
+        "after": {
+          "got": [],
+          "wrong": [],
+          "chars": 0,
+          "packet": 0,
+          "bytes": 0
+        }
+      },
+      {
+        "case": "中英文词典撞题",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 126,
+          "packet": 953,
+          "bytes": 1101
+        },
+        "fast_read_chars": 103,
+        "checked_chars": 126,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 126,
+          "packet": 971,
+          "bytes": 1119
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 126,
+          "packet": 1411,
+          "bytes": 1741
+        }
+      },
+      {
+        "case": "中英文词典撞题",
+        "negative": true,
+        "required": [],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 128,
+          "packet": 955,
+          "bytes": 1103
+        },
+        "fast_read_chars": 105,
+        "checked_chars": 128,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 128,
+          "packet": 973,
+          "bytes": 1121
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 128,
+          "packet": 1413,
+          "bytes": 1743
+        }
+      }
+    ]
+  },
+  "development41": {
+    "summary": {
+      "positives": 12,
+      "negatives": 12,
+      "no_support": 5,
+      "fast_read_chars": 942,
+      "checked_chars": 1560,
+      "withheld_bytes": 2686,
+      "categories": {
+        "clue": 11,
+        "analogy": 5,
+        "evidence_candidate": 2,
+        "gap": 4,
+        "conflict": 2
+      },
+      "primary": {
+        "positive_pairs": 12,
+        "negative_pairs": 11,
+        "any_wrong": 11,
+        "no_support_emit": 5,
+        "valid_single": 7,
+        "positives_chars": 784,
+        "negatives_chars": 776,
+        "packet_chars": 21733,
+        "packet_bytes": 26573
+      },
+      "before": {
+        "positive_pairs": 12,
+        "negative_pairs": 11,
+        "any_wrong": 11,
+        "no_support_emit": 5,
+        "valid_single": 7,
+        "positives_chars": 784,
+        "negatives_chars": 776,
+        "packet_chars": 22165,
+        "packet_bytes": 27005
+      },
+      "after": {
+        "positive_pairs": 12,
+        "negative_pairs": 3,
+        "any_wrong": 3,
+        "no_support_emit": 1,
+        "valid_single": 7,
+        "positives_chars": 784,
+        "negatives_chars": 441,
+        "packet_chars": 26399,
+        "packet_bytes": 33665
+      }
+    },
+    "rows": [
+      {
+        "case": "机构",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 47,
+          "packet": 886,
+          "bytes": 1108
+        },
+        "fast_read_chars": 28,
+        "checked_chars": 47,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 会周",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 会周",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 47,
+          "packet": 904,
+          "bytes": 1126
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 47,
+          "packet": 1319,
+          "bytes": 1671
+        }
+      },
+      {
+        "case": "机构",
+        "negative": true,
+        "required": [],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 47,
+          "packet": 884,
+          "bytes": 1102
+        },
+        "fast_read_chars": 28,
+        "checked_chars": 47,
+        "kind": "analogy",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "开头的机构名称不同",
+              "共有字词 会周",
+              "未明示比较，排除疑似其他范围"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "开头的机构名称不同",
+              "共有字词 会周",
+              "未明示比较，排除疑似其他范围"
+            ]
+          }
+        ],
+        "withheld_bytes": 691,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 47,
+          "packet": 902,
+          "bytes": 1120
+        },
+        "after": {
+          "got": [],
+          "wrong": [],
+          "chars": 0,
+          "packet": 0,
+          "bytes": 0
+        }
+      },
+      {
+        "case": "事项编号",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 76,
+          "packet": 937,
+          "bytes": 1189
+        },
+        "fast_read_chars": 41,
+        "checked_chars": 76,
+        "kind": "evidence_candidate",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 m30",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 m30",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 76,
+          "packet": 955,
+          "bytes": 1207
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 76,
+          "packet": 1452,
+          "bytes": 1890
+        }
+      },
+      {
+        "case": "事项编号",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 76,
+          "packet": 937,
+          "bytes": 1189
+        },
+        "fast_read_chars": 41,
+        "checked_chars": 76,
+        "kind": "gap",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 m30",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "事项编号不同",
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 事项",
+              "未明示比较，排除疑似其他范围"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 76,
+          "packet": 955,
+          "bytes": 1207
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 55,
+          "packet": 1180,
+          "bytes": 1578
+        }
+      },
+      {
+        "case": "不同班别",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 47,
+          "packet": 899,
+          "bytes": 1147
+        },
+        "fast_read_chars": 30,
+        "checked_chars": 47,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 周二",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 合地",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 47,
+          "packet": 917,
+          "bytes": 1165
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 47,
+          "packet": 1332,
+          "bytes": 1710
+        }
+      },
+      {
+        "case": "不同班别",
+        "negative": true,
+        "required": [],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 47,
+          "packet": 892,
+          "bytes": 1126
+        },
+        "fast_read_chars": 30,
+        "checked_chars": 47,
+        "kind": "analogy",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "班别不同",
+              "共有字词 合地",
+              "未明示比较，排除疑似其他范围"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "班别不同",
+              "共有字词 周二",
+              "未明示比较，排除疑似其他范围"
+            ]
+          }
+        ],
+        "withheld_bytes": 661,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 47,
+          "packet": 910,
+          "bytes": 1144
+        },
+        "after": {
+          "got": [],
+          "wrong": [],
+          "chars": 0,
+          "packet": 0,
+          "bytes": 0
+        }
+      },
+      {
+        "case": "版别",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 59,
+          "packet": 914,
+          "bytes": 1138
+        },
+        "fast_read_chars": 30,
+        "checked_chars": 59,
+        "kind": "evidence_candidate",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 价表",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 价表",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 59,
+          "packet": 932,
+          "bytes": 1156
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 59,
+          "packet": 1427,
+          "bytes": 1845
+        }
+      },
+      {
+        "case": "版别",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 59,
+          "packet": 923,
+          "bytes": 1165
+        },
+        "fast_read_chars": 30,
+        "checked_chars": 59,
+        "kind": "gap",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "版本不同",
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 价表",
+              "未明示比较，排除疑似其他范围"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 价表",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 59,
+          "packet": 941,
+          "bytes": 1183
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 43,
+          "packet": 1165,
+          "bytes": 1551
+        }
+      },
+      {
+        "case": "罕见例外",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 53,
+          "packet": 918,
+          "bytes": 1108
+        },
+        "fast_read_chars": 28,
+        "checked_chars": 53,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 免票",
+              "可能有限制或例外，保留核对"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 鹉园",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 53,
+          "packet": 936,
+          "bytes": 1126
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 53,
+          "packet": 1401,
+          "bytes": 1781
+        }
+      },
+      {
+        "case": "罕见例外",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 53,
+          "packet": 903,
+          "bytes": 1105
+        },
+        "fast_read_chars": 28,
+        "checked_chars": 53,
+        "kind": "gap",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "gap",
+            "keep": false,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 免票",
+              "原件缺失提示，不能当作原件"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 鹉园",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 53,
+          "packet": 921,
+          "bytes": 1123
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 36,
+          "packet": 1146,
+          "bytes": 1508
+        }
+      },
+      {
+        "case": "同主体更正",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 54,
+          "packet": 929,
+          "bytes": 1139
+        },
+        "fast_read_chars": 29,
+        "checked_chars": 54,
+        "kind": "conflict",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 冰花",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 冰花",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 54,
+          "packet": 947,
+          "bytes": 1157
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 54,
+          "packet": 1424,
+          "bytes": 1832
+        }
+      },
+      {
+        "case": "同主体更正",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 54,
+          "packet": 935,
+          "bytes": 1157
+        },
+        "fast_read_chars": 29,
+        "checked_chars": 54,
+        "kind": "conflict",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "conflict",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 冰花",
+              "涉及变更，先核更正对象、版本和例外"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 冰花",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 54,
+          "packet": 953,
+          "bytes": 1175
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 54,
+          "packet": 1430,
+          "bytes": 1850
+        }
+      },
+      {
+        "case": "跨期对照",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 49,
+          "packet": 907,
+          "bytes": 1117
+        },
+        "fast_read_chars": 22,
+        "checked_chars": 49,
+        "kind": "analogy",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 东区",
+              "比较线索，分开核对各自的适用对象"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 港湾",
+              "比较线索，分开核对各自的适用对象"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 49,
+          "packet": 925,
+          "bytes": 1135
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 49,
+          "packet": 1389,
+          "bytes": 1797
+        }
+      },
+      {
+        "case": "跨期对照",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 38,
+          "packet": 653,
+          "bytes": 823
+        },
+        "fast_read_chars": 11,
+        "checked_chars": 38,
+        "kind": "gap",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 东区",
+              "比较线索，分开核对各自的适用对象"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 38,
+          "packet": 671,
+          "bytes": 841
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 38,
+          "packet": 996,
+          "bytes": 1312
+        }
+      },
+      {
+        "case": "课号",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 117,
+          "packet": 964,
+          "bytes": 1082
+        },
+        "fast_read_chars": 76,
+        "checked_chars": 117,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 allow",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 period",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 117,
+          "packet": 982,
+          "bytes": 1100
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 117,
+          "packet": 1405,
+          "bytes": 1645
+        }
+      },
+      {
+        "case": "课号",
+        "negative": true,
+        "required": [],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 117,
+          "packet": 964,
+          "bytes": 1082
+        },
+        "fast_read_chars": 76,
+        "checked_chars": 117,
+        "kind": "analogy",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "课程编号不同",
+              "共有字词 allow",
+              "未明示比较，排除疑似其他范围"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "课程编号不同",
+              "共有字词 period",
+              "未明示比较，排除疑似其他范围"
+            ]
+          }
+        ],
+        "withheld_bytes": 673,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 117,
+          "packet": 982,
+          "bytes": 1100
+        },
+        "after": {
+          "got": [],
+          "wrong": [],
+          "chars": 0,
+          "packet": 0,
+          "bytes": 0
+        }
+      },
+      {
+        "case": "双语近词",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 133,
+          "packet": 960,
+          "bytes": 1110
+        },
+        "fast_read_chars": 109,
+        "checked_chars": 133,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 133,
+          "packet": 978,
+          "bytes": 1128
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 133,
+          "packet": 1418,
+          "bytes": 1750
+        }
+      },
+      {
+        "case": "双语近词",
+        "negative": true,
+        "required": [],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 135,
+          "packet": 962,
+          "bytes": 1112
+        },
+        "fast_read_chars": 111,
+        "checked_chars": 135,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "未见直接共有字词，核对译名或同篇上下文",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 135,
+          "packet": 980,
+          "bytes": 1130
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 135,
+          "packet": 1420,
+          "bytes": 1752
+        }
+      },
+      {
+        "case": "误链接",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 41,
+          "packet": 883,
+          "bytes": 1045
+        },
+        "fast_read_chars": 14,
+        "checked_chars": 41,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 访客",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 41,
+          "packet": 901,
+          "bytes": 1063
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 41,
+          "packet": 1359,
+          "bytes": 1705
+        }
+      },
+      {
+        "case": "误链接",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 42,
+          "packet": 884,
+          "bytes": 1048
+        },
+        "fast_read_chars": 15,
+        "checked_chars": 42,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "evidence_candidate",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "共有字词 访客",
+              "链接及字词均命中，尚未核对语义"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "触发段链接到该文件，须另核具体段落",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 42,
+          "packet": 902,
+          "bytes": 1066
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 42,
+          "packet": 1360,
+          "bytes": 1708
+        }
+      },
+      {
+        "case": "限定年度",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 63,
+          "packet": 918,
+          "bytes": 1146
+        },
+        "fast_read_chars": 41,
+        "checked_chars": 63,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 之夜",
+              "可能有限制或例外，保留核对"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 之夜",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 63,
+          "packet": 936,
+          "bytes": 1164
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 63,
+          "packet": 1348,
+          "bytes": 1700
+        }
+      },
+      {
+        "case": "限定年度",
+        "negative": true,
+        "required": [
+          "a"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 63,
+          "packet": 918,
+          "bytes": 1146
+        },
+        "fast_read_chars": 41,
+        "checked_chars": 63,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "限定年度不同（2027 / 2024）",
+              "共有字词 之夜",
+              "未明示比较，排除疑似其他范围"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 0,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 之夜",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "b"
+          ],
+          "chars": 63,
+          "packet": 936,
+          "bytes": 1164
+        },
+        "after": {
+          "got": [
+            "a"
+          ],
+          "wrong": [],
+          "chars": 38,
+          "packet": 1112,
+          "bytes": 1418
+        }
+      },
+      {
+        "case": "季别",
+        "negative": false,
+        "required": [
+          "a",
+          "b"
+        ],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 45,
+          "packet": 883,
+          "bytes": 1099
+        },
+        "fast_read_chars": 27,
+        "checked_chars": 45,
+        "kind": "clue",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": 0,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 夏季",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": 1,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "clue",
+            "keep": true,
+            "reasons": [
+              "共有字词 夏季",
+              "仅作查证线索，主体或事项仍需确认"
+            ]
+          }
+        ],
+        "withheld_bytes": 0,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 45,
+          "packet": 901,
+          "bytes": 1117
+        },
+        "after": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [],
+          "chars": 45,
+          "packet": 1316,
+          "bytes": 1662
+        }
+      },
+      {
+        "case": "季别",
+        "negative": true,
+        "required": [],
+        "primary": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 45,
+          "packet": 880,
+          "bytes": 1090
+        },
+        "fast_read_chars": 27,
+        "checked_chars": 45,
+        "kind": "analogy",
+        "decisions": [
+          {
+            "index": 0,
+            "related_index": null,
+            "doc_id": "b",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "季别不同",
+              "共有字词 季班",
+              "未明示比较，排除疑似其他范围"
+            ]
+          },
+          {
+            "index": 1,
+            "related_index": null,
+            "doc_id": "a",
+            "start": 5,
+            "end": 5,
+            "kind": "analogy",
+            "keep": false,
+            "reasons": [
+              "季别不同",
+              "共有字词 季班",
+              "未明示比较，排除疑似其他范围"
+            ]
+          }
+        ],
+        "withheld_bytes": 661,
+        "before": {
+          "got": [
+            "a",
+            "b"
+          ],
+          "wrong": [
+            "a",
+            "b"
+          ],
+          "chars": 45,
+          "packet": 898,
+          "bytes": 1108
+        },
+        "after": {
+          "got": [],
+          "wrong": [],
+          "chars": 0,
+          "packet": 0,
+          "bytes": 0
+        }
+      }
+    ]
+  }
+}

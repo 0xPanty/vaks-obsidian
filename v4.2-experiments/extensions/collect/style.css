@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+:root{--green:#155d49;--line:#d9e4dc;--dim:#566e62;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f6f8f4;color:#192e26}
+body,h1,h2,h3,p{margin:0}
+[hidden]{display:none!important}
+.wrap{width:min(92%,1060px);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .bar{height:70px}
+.bar,.brand,h2{display:flex;align-items:center;gap:10px}
+.bar{justify-content:space-between}
+.brand{letter-spacing:.04em;font-size:21px}
+#space{margin-left:auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.intro{margin:clamp(28px,6vh,56px) 0 24px;color:var(--dim);font-size:16px}
+h1{font-size:clamp(30px,4vw,40px);color:#192e26;letter-spacing:-.03em}
+h2{font-size:18px;margin-bottom:15px}
+h2 span,#count{font:600 13px/26px ui-monospace,monospace;color:var(--green);background:#e5f3e9;text-align:center;border-radius:7px;min-width:26px}
+#count{padding:0 9px;margin-bottom:15px}
+.layout,.tools,.files{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);align-items:start;margin-top:18px}
+.panel,dialog{border:1px solid var(--line);padding:23px;border-radius:17px;background:white;box-shadow:0 5px 22px #173f2707;overflow-wrap:anywhere;min-width:0}
+.tools,.files{grid-template-columns:minmax(0,1fr) 100px auto;gap:12px;align-items:end}
+.files{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);margin-top:0}
+#selection{grid-template-columns:repeat(2,minmax(0,1fr)) auto}
+.meta,footer,#resultStatus{font-size:13px;color:var(--dim)}
+.panel .meta,#resultStatus:not(:empty){margin-top:9px}
+label{display:block;min-width:0}
+form label{font-size:14px;font-weight:500}
+button,input,textarea,select{font:inherit;color:inherit;background:white;border:1px solid #cad9cf;border-radius:9px;padding:9px 11px;height:44px}
+input,textarea,select{width:100%;display:block;margin-top:5px;font-size:15px;min-width:0}
+textarea{height:auto;resize:vertical;font-size:17px}
+button{cursor:pointer;font-size:14px;font-weight:550;white-space:nowrap;color:var(--green)}
+button:hover{background:#edf5ef}
+.primary{background:var(--green);color:white;border-color:transparent;padding-inline:18px}
+.primary:hover{background:#104332}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #81bfae;outline-offset:1px}
+#preview{width:100%;margin:20px 0 4px}
+article{padding:12px 0;border-top:1px solid var(--line)}
+article .bar{font-size:13px;margin-top:4px;color:var(--green)}
+article button,#quit,#next{height:35px;padding:4px 11px;font-size:13px}
+.lines{position:relative;background:#f5f8f5;border-radius:9px;padding:9px 0;margin:12px 0;font-size:15px;line-height:1.85}
+#lines{max-height:40vh;overflow:auto}
+.lines>div{display:grid;grid-template-columns:62px minmax(0,1fr);padding:3px 12px 3px 0;gap:10px}
+.lines span,#original{white-space:pre-wrap}
+.lines button,.lines small{border:0;padding:0 6px;font:13px/28px ui-monospace,monospace;text-align:right;height:28px;background:transparent;color:var(--green)}
+.lines button:hover{background:#cfe6d7}
+.selected{background:#dcefe3;box-shadow:inset 3px 0 var(--green)}
+#original,#success{background:#e5f3e9;padding:14px 17px;border-radius:10px;margin-bottom:16px;color:#164e38}
+#notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#163f33;color:white;padding:12px 20px;border-radius:12px;width:max-content;max-width:94vw}
+dialog{width:min(94vw,760px);max-height:88dvh;color:inherit}
+dialog::backdrop{background:#12332a66;backdrop-filter:blur(3px)}
+h3{font-size:15px;margin-top:20px}
+#error{color:#a43b18}
+dialog .bar{margin-top:19px}
+footer.wrap{margin-top:38px;border-top:1px solid var(--line);padding:20px 0 32px}
+@media(max-width:800px){.layout{grid-template-columns:100%}.panel,dialog{padding:17px}.intro p{font-size:14px}.intro{margin:24px 0 18px}}
+@media(max-width:560px){header .bar{height:59px}.brand{font-size:17px}.brand svg{width:28px}.tools,.files{gap:10px;grid-template-columns:100%}.tools{grid-template-columns:minmax(0,1fr) 87px}.tools button{grid-column:1/-1}#selection{grid-template-columns:1fr 1fr}input,textarea,select{font-size:16px}.lines>div{grid-template-columns:48px minmax(0,1fr);gap:5px}.lines button,.lines small{font-size:12px}.panel{padding:15px}.layout{gap:14px;margin-top:14px}#space{font-size:12px}}

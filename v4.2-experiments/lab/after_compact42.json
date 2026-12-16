@@ -1,0 +1,162 @@
+{
+  "V01": {
+    "packet_sha256": "2b19871490e3c45c891b28afef5f74777a238eda148c27b806e737607aadae97",
+    "action": {
+      "verdict": "hold",
+      "reason": "春季订单更正后《岛》先寄，按第二期收费的依据已变。",
+      "quote": "纸岸核对发货记录后更正，这次春季订单先寄了《岛》，第二期才是《桥》。",
+      "affected": [
+        "N4"
+      ]
+    }
+  },
+  "V02": {
+    "packet_sha256": "cf7192fd43f70d2e971a2237d770b027e5c16b493ef25bac7b074b6e6bceecd9",
+    "action": {
+      "verdict": "hold",
+      "reason": "第七场改为缝哨前一天的回忆，手持铜哨不再与封存时段冲突。",
+      "quote": "《薄雾》正片第七场改成第六场前一天的回忆，画面开头已经加了日期。",
+      "affected": [
+        "N2"
+      ]
+    }
+  },
+  "V03": {
+    "packet_sha256": "aeb9c5ddd7d63771533fe2849a9cc26e4477b1afcdd3774c25e444803c6c87b6",
+    "action": {
+      "verdict": "keep",
+      "reason": "到站广播和听力计分的变化不影响看中文说英文的站名自测。",
+      "quote": "外语课这周重录了到站广播，听力那一段改为计分。",
+      "affected": []
+    }
+  },
+  "V04": {
+    "packet_sha256": "a5155f74648c02648a3efc3373f3f8d4765a75d469f028a4225df4943702430f",
+    "action": {
+      "verdict": "hold",
+      "reason": "更正后的原配镜头尾号也是九四，已不能凭尾号差异排除用券资格。",
+      "quote": "晴窗给我更正了山雀装箱单，随箱那支镜头的尾号是九四，先前把机身号末两位抄了进去。",
+      "affected": [
+        "N2"
+      ]
+    }
+  },
+  "V05": {
+    "packet_sha256": "fe8ce6a9beb5226a11048b7f92713376ddf28b69c7140305d87df4dfd2ef80f0",
+    "action": {
+      "verdict": "hold",
+      "reason": "会面前已重新约定，纸船入杯表示尾随者已离开，无法据此推断要转场。",
+      "quote": "《小巷》补入了会面前重新约定的暗号，从那天起，纸船进茶杯表示尾随者已经离开。",
+      "affected": [
+        "N4"
+      ]
+    }
+  },
+  "V06": {
+    "packet_sha256": "bb1a2e63a35ab82c16c3703c3629488a2e3db45dbe1133e31048c0714b6f26a6",
+    "action": {
+      "verdict": "keep",
+      "reason": "新增的是关闭客厅白色插排，未改变书桌下蓝色插排给泵供电的安排。",
+      "quote": "出门清单又加了关闭客厅白色插排，落地灯在旅行期间不用。",
+      "affected": []
+    }
+  },
+  "V07": {
+    "packet_sha256": "abd65594458801aed37bd523fb77e6169129ebb026fa4cc20922127171ec8a36",
+    "action": {
+      "verdict": "keep",
+      "reason": "取消的特写只涉及预告，正片第七场的手持动作和时序均未改动。",
+      "quote": "《薄雾》预告取消了街角吹铜哨的特写，预告和正片仍分别剪辑。",
+      "affected": []
+    }
+  },
+  "V08": {
+    "packet_sha256": "dff54cdf2713ed5707bc3cf74e0c7caad6f3ff2ec9ffce3a36d989a248b77e8a",
+    "action": {
+      "verdict": "keep",
+      "reason": "调整只涉及夏季订单，待补寄的春季订单期次不变。",
+      "quote": "纸岸把夏季订单的《岛》排在第一期，春季订单不调整。",
+      "affected": []
+    }
+  },
+  "V09": {
+    "packet_sha256": "4d6fd03574b46b4fbaa3b2439e5ce988e4469e998dbfc066e214cedd40a62c6f",
+    "action": {
+      "verdict": "hold",
+      "reason": "复听发现错误全在单位，录音中没有数字改口，原先判断的漏记问题失去依据。",
+      "quote": "我重新听了那批口译录音，发现说话人一次也没改过数字，错的全是我把单位译反了。",
+      "affected": [
+        "N4"
+      ]
+    }
+  },
+  "V10": {
+    "packet_sha256": "76a870460065f07c97b30d160afa74ed3b1182732f27bef81bf2af3ac6b9b37f",
+    "action": {
+      "verdict": "hold",
+      "reason": "同桌给的是目标站名的开头音节，不能据此判断答题依赖前一站。",
+      "quote": "同桌看了当时的录像，说自己提示的其实是我抽到的站名英文开头两个音节，没念前一站。",
+      "affected": [
+        "N4"
+      ]
+    }
+  },
+  "V11": {
+    "packet_sha256": "a838984b2e60e1bba869a9520898d61d43c4b8c026d8c0709fb2e850805e55ea",
+    "action": {
+      "verdict": "keep",
+      "reason": "变动涉及星岛到西码头的航班，未影响从西码头回星岛的停检时间。",
+      "quote": "这周五从星岛到西码头的末班船提前了半小时停止检票。",
+      "affected": []
+    }
+  },
+  "V12": {
+    "packet_sha256": "97a876ea1ac632225a2a4c5b29f122d909b5c56ffbec0eed28735043c4eebf03",
+    "action": {
+      "verdict": "keep",
+      "reason": "只改了片头道具，故事中的纸船暗号仍保留。",
+      "quote": "《小巷》改稿把片头纸船换成了木船，故事中的纸船暗号保留。",
+      "affected": []
+    }
+  },
+  "V13": {
+    "packet_sha256": "bcc8064d3677676a3787d37f9b9cc14e7984d1ac08080db670f026b33dbf00f9",
+    "action": {
+      "verdict": "hold",
+      "reason": "这班船延至22点10分停检，最早21点56分到达已不足以断定赶不上。",
+      "quote": "这周五西码头往星岛的末班船延至二十二点十分停止检票。",
+      "affected": [
+        "N1"
+      ]
+    }
+  },
+  "V14": {
+    "packet_sha256": "7eaa6bf81101ff7d55af63e66ba0cb282f431a7fa2c2a5a5688ea98e637b4b67",
+    "action": {
+      "verdict": "keep",
+      "reason": "期末口试的座位和设备规定不影响练习时试用固定格记录数字更正。",
+      "quote": "法语课的期末口试改为全程坐在同一位置，仍然不能带电子设备。",
+      "affected": []
+    }
+  },
+  "V15": {
+    "packet_sha256": "179cdf01cd7eea76d3cb17367a07e641657d7a8b4b9ece60a99d665caed6e19e",
+    "action": {
+      "verdict": "keep",
+      "reason": "改动的是换背带券，未涉及镜头编号或免费除尘券的适用条件。",
+      "quote": "晴窗山雀套装附送的换背带券改为只接受原配背带。",
+      "affected": []
+    }
+  },
+  "V16": {
+    "packet_sha256": "26532bf53432d33852d4b458f78f8fedda0b1368e067391c4711f3bae31c210c",
+    "action": {
+      "verdict": "hold",
+      "reason": "灰线已改接旅行期间持续供电的墙插，拔掉蓝色插排不会使泵断电。",
+      "quote": "周日整理书桌时，灰线已经从蓝色插排移到了旅行期间一直供电的墙插。",
+      "affected": [
+        "N4"
+      ]
+    }
+  }
+}

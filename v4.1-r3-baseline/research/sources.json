@@ -1,0 +1,636 @@
+{
+  "checked_local": "2026-12-13",
+  "method": "GitHub API snapshot; each file fetched at the commit via connector, its returned SHA checked against commit tree blob SHA. Static inspection only.",
+  "repositories": {
+    "hindsightai/hindsight": {
+      "name": "Hindsight",
+      "commit": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+      "stars": 72414,
+      "license_metadata": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "8dce7b4d4c2632990bdf8b4101694ea19ba6ad46",
+          "lines": 21,
+          "cited_ranges": [
+            [
+              1,
+              21
+            ]
+          ]
+        },
+        {
+          "path": "hindsight-api-slim/hindsight_api/engine/consolidation/consolidator.py",
+          "git_blob_sha1": "4962fa18582691bc6a4b1e818d21b427ab6d4001",
+          "lines": 4584,
+          "cited_ranges": [
+            [
+              1,
+              15
+            ],
+            [
+              387,
+              428
+            ],
+            [
+              716,
+              737
+            ],
+            [
+              3624,
+              3696
+            ],
+            [
+              3070,
+              3086
+            ],
+            [
+              562,
+              590
+            ],
+            [
+              3653,
+              3661
+            ]
+          ]
+        },
+        {
+          "path": "hindsight-api-slim/tests/test_observation_invalidation.py",
+          "git_blob_sha1": "f22a9d22a5106f38a466cae26506087a69674ae9",
+          "lines": 1649,
+          "cited_ranges": [
+            [
+              175,
+              272
+            ],
+            [
+              498,
+              582
+            ]
+          ]
+        },
+        {
+          "path": "hindsight-api-slim/tests/test_consolidation_update_delete_same_observation.py",
+          "git_blob_sha1": "007e1e7a5cb233a96912908ccd858903f531bd09",
+          "lines": 66,
+          "cited_ranges": [
+            [
+              30,
+              66
+            ]
+          ]
+        },
+        {
+          "path": "hindsight-api-slim/tests/test_transfer_observation_source_liveness.py",
+          "git_blob_sha1": "9b9ffed0cb73a183b031ee08f6c647192cd869cd",
+          "lines": 157,
+          "cited_ranges": [
+            [
+              60,
+              157
+            ]
+          ]
+        },
+        {
+          "path": "hindsight-api-slim/tests/test_consolidation_dedup.py",
+          "git_blob_sha1": "4f2363d5dfded46aeb88574fc63f685aa42acc48",
+          "lines": 950,
+          "cited_ranges": [
+            [
+              281,
+              320
+            ]
+          ]
+        }
+      ]
+    },
+    "getzep/graphiti": {
+      "name": "Graphiti",
+      "commit": "d34b01a4c3931ee320ced9ac72756075f970d3d1",
+      "stars": 33518,
+      "license_metadata": "Apache-2.0",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "5feb0d9d299a1107adfa8331306b13cc0eff2d78",
+          "lines": 201,
+          "cited_ranges": [
+            [
+              1,
+              18
+            ]
+          ]
+        },
+        {
+          "path": "graphiti_core/edges.py",
+          "git_blob_sha1": "797fc7fa089b685867072a5aa0b048d72dfca29a",
+          "lines": 173,
+          "cited_ranges": [
+            [
+              56,
+              104
+            ]
+          ]
+        },
+        {
+          "path": "graphiti_core/utils/maintenance/temporal_edge_utils.py",
+          "git_blob_sha1": "6a8e161e7510fcd5349828ff773ff686c6f05f78",
+          "lines": 96,
+          "cited_ranges": [
+            [
+              39,
+              72
+            ]
+          ]
+        },
+        {
+          "path": "tests/utils/maintenance/test_temporal_edge_utils.py",
+          "git_blob_sha1": "2a89bf54de5ea23ea4d19649b51156503ffff7fe",
+          "lines": 95,
+          "cited_ranges": [
+            [
+              37,
+              95
+            ]
+          ]
+        },
+        {
+          "path": "tests/utils/maintenance/test_edge_dedup_scenarios.py",
+          "git_blob_sha1": "8464cba255ae1035e6f6c48ef8a8b0347396ab95",
+          "lines": 289,
+          "cited_ranges": [
+            [
+              245,
+              275
+            ]
+          ]
+        },
+        {
+          "path": "graphiti_core/utils/maintenance/edge_operations.py",
+          "git_blob_sha1": "09f62a0d95c25d28a4dd4d915dc836d47543b5b4",
+          "lines": 1159,
+          "cited_ranges": [
+            [
+              778,
+              838
+            ]
+          ]
+        }
+      ]
+    },
+    "NousResearch/hermes-agent": {
+      "name": "Hermes Agent",
+      "commit": "fc72336501d5b7db330bf984ef57c306ae43b944",
+      "stars": 271468,
+      "license_metadata": "NOASSERTION",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
+          "lines": 32,
+          "cited_ranges": [
+            [
+              1,
+              32
+            ]
+          ]
+        },
+        {
+          "path": "tools/skill_manager_tool.py",
+          "git_blob_sha1": "7ff8c0ddc8134fb12219adf74a215cb98b035782",
+          "lines": 989,
+          "cited_ranges": [
+            [
+              875,
+              887
+            ]
+          ]
+        },
+        {
+          "path": "tools/skill_manager_batch.py",
+          "git_blob_sha1": "c3b8ce9e4b2eab61a24b5bcb6e224f64f8376050",
+          "lines": 351,
+          "cited_ranges": [
+            [
+              275,
+              341
+            ]
+          ]
+        },
+        {
+          "path": "tools/skill_usage.py",
+          "git_blob_sha1": "032c17eb0d0a53a83108d66e6ab25df4af208b06",
+          "lines": 791,
+          "cited_ranges": [
+            [
+              1,
+              6
+            ],
+            [
+              505,
+              535
+            ]
+          ]
+        },
+        {
+          "path": "tests/agent/test_curator_rollback_staging.py",
+          "git_blob_sha1": "797e71f990cf2f8ac8942083417196cd6e12c083",
+          "lines": 113,
+          "cited_ranges": [
+            [
+              10,
+              71
+            ]
+          ]
+        },
+        {
+          "path": "tests/tools/test_skill_usage.py",
+          "git_blob_sha1": "91484884dbecb64a724b5ac8a45235a8711a5049",
+          "lines": 657,
+          "cited_ranges": [
+            [
+              96,
+              142
+            ]
+          ]
+        },
+        {
+          "path": "tests/agent/test_curator_classification.py",
+          "git_blob_sha1": "8e3b626f94b5d23adb6ecc0d752e6642afce9f29",
+          "lines": 467,
+          "cited_ranges": []
+        },
+        {
+          "path": "tests/tools/test_skill_manager_tool.py",
+          "git_blob_sha1": "018ab886e08b67840a5e5fe5b0bc6425d19cc368",
+          "lines": 1817,
+          "cited_ranges": [
+            [
+              495,
+              539
+            ],
+            [
+              1002,
+              1027
+            ]
+          ]
+        }
+      ]
+    },
+    "TIMAN-group/PlugMem": {
+      "name": "PlugMem",
+      "commit": "3b2ce75257d40bca8fac3f78e54e22ea41d92529",
+      "stars": 313,
+      "license_metadata": "Apache-2.0",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "lines": 201,
+          "cited_ranges": [
+            [
+              1,
+              18
+            ]
+          ]
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "eaa93153887a9c03b1066de232c67f4f4bd2db1c",
+          "lines": 206,
+          "cited_ranges": [
+            [
+              145,
+              152
+            ]
+          ]
+        },
+        {
+          "path": "plugmem/inference/promotion.py",
+          "git_blob_sha1": "d2c05960c6fa3655a0366bc9c2022fcc84850fa0",
+          "lines": 146,
+          "cited_ranges": [
+            [
+              29,
+              58
+            ],
+            [
+              124,
+              146
+            ]
+          ]
+        },
+        {
+          "path": "plugmem/inference/retrieving.py",
+          "git_blob_sha1": "0cb1294ef261fb4fe3ca660109afee57927caee7",
+          "lines": 142,
+          "cited_ranges": []
+        },
+        {
+          "path": "tests/test_api_source_confidence.py",
+          "git_blob_sha1": "6d2f6b01bb2507eec9a00e6f6efa5ba03b2b33e8",
+          "lines": 240,
+          "cited_ranges": [
+            [
+              191,
+              235
+            ],
+            [
+              13,
+              85
+            ]
+          ]
+        },
+        {
+          "path": "tests/test_retrieve_mode.py",
+          "git_blob_sha1": "2ed575a77a17c79bd3b21984a5bde5a538324c76",
+          "lines": 84,
+          "cited_ranges": [
+            [
+              65,
+              84
+            ]
+          ]
+        },
+        {
+          "path": "src/memory_retrieving/retrieving_inference.py",
+          "git_blob_sha1": "a566e9411dd8de46c0e13d3e3679ec9f6588a224",
+          "lines": 146,
+          "cited_ranges": []
+        },
+        {
+          "path": "src/memory_structuring/structuring_inference.py",
+          "git_blob_sha1": "1ac1e788262279d2b04a0ac29ae3f2acc1f355a8",
+          "lines": 142,
+          "cited_ranges": []
+        },
+        {
+          "path": "plugmem/core/graph_node.py",
+          "git_blob_sha1": "83774cd17f9ec332f805494e675636acf406f262",
+          "lines": 226,
+          "cited_ranges": []
+        },
+        {
+          "path": "plugmem/core/memory_graph.py",
+          "git_blob_sha1": "faa0fb41bb6cfcdcd973014a58e0c00e556d9316",
+          "lines": 1491,
+          "cited_ranges": [
+            [
+              1008,
+              1052
+            ],
+            [
+              686,
+              699
+            ],
+            [
+              916,
+              956
+            ]
+          ]
+        },
+        {
+          "path": "plugmem/prompts/reasoning.py",
+          "git_blob_sha1": "443d7196269b1d91850a5961bd89a0fa442f1311",
+          "lines": 78,
+          "cited_ranges": [
+            [
+              50,
+              73
+            ]
+          ]
+        },
+        {
+          "path": "src/eval/longmemeval/eval_longmemeval_without_reasoning.py",
+          "git_blob_sha1": "b2ee6d8269b1f0cdcf919c420da1cca9217c296b",
+          "lines": 105,
+          "cited_ranges": []
+        },
+        {
+          "path": "src/eval/longmemeval/eval_longmemeval_without_retrieving.py",
+          "git_blob_sha1": "16ad9811217503503e8cdc603e319b730f60e240",
+          "lines": 126,
+          "cited_ranges": []
+        },
+        {
+          "path": "src/eval/longmemeval/eval_longmemeval_without_structuring.py",
+          "git_blob_sha1": "8430f5e40e1c9b27426649955f491c20ed5ecd1c",
+          "lines": 110,
+          "cited_ranges": []
+        }
+      ]
+    },
+    "google-research/reasoning-bank": {
+      "name": "ReasoningBank",
+      "commit": "ed80611788292ea739f1effd31f16c53823b8a0d",
+      "stars": 655,
+      "license_metadata": "Apache-2.0",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "lines": 202,
+          "cited_ranges": [
+            [
+              1,
+              18
+            ]
+          ]
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "bdff933d1e6bae26c1e1ccb0f0bf97a4a9bf95ea",
+          "lines": 125,
+          "cited_ranges": []
+        },
+        {
+          "path": "WebArena/induce_memory.py",
+          "git_blob_sha1": "7dd8bc4d17505e068f11dc60a83c3a666855342a",
+          "lines": 202,
+          "cited_ranges": [
+            [
+              123,
+              168
+            ],
+            [
+              176,
+              186
+            ],
+            [
+              123,
+              134
+            ]
+          ]
+        },
+        {
+          "path": "WebArena/memory_management.py",
+          "git_blob_sha1": "cb852c863602b3a2597c174c2cdb7b48b5c3716e",
+          "lines": 215,
+          "cited_ranges": [
+            [
+              138,
+              170
+            ]
+          ]
+        },
+        {
+          "path": "WebArena/pipeline_memory.py",
+          "git_blob_sha1": "cb9b902539ab9e7a7d43a9514689df5a902baa4d",
+          "lines": 104,
+          "cited_ranges": [
+            [
+              47,
+              86
+            ]
+          ]
+        },
+        {
+          "path": "WebArena/prompts/memory_instruction.py",
+          "git_blob_sha1": "359eee561af4a4fb0be2878a69a9d875be003213",
+          "lines": 293,
+          "cited_ranges": [
+            [
+              15,
+              59
+            ]
+          ]
+        },
+        {
+          "path": "SWE-Bench/compute_stats.py",
+          "git_blob_sha1": "7e2ff954b903ef3a61ebef6e16cf557c228f52ad",
+          "lines": 40,
+          "cited_ranges": [
+            [
+              18,
+              40
+            ]
+          ]
+        },
+        {
+          "path": "WebArena/autoeval/evaluate_trajectory.py",
+          "git_blob_sha1": "ae5250504a71e0406853b78aa51e1f0b12ac5d6f",
+          "lines": 185,
+          "cited_ranges": [
+            [
+              78,
+              105
+            ]
+          ]
+        },
+        {
+          "path": "WebArena/autoeval/evaluator.py",
+          "git_blob_sha1": "3aa8f5e67f4fbbe159033365c1fcfa0adb68f902",
+          "lines": 119,
+          "cited_ranges": []
+        },
+        {
+          "path": "WebArena/run.py",
+          "git_blob_sha1": "e89316613c1c13e3f24566a7c45a1333772fc727",
+          "lines": 249,
+          "cited_ranges": [
+            [
+              166,
+              193
+            ]
+          ]
+        }
+      ]
+    },
+    "noahshinn/reflexion": {
+      "name": "Reflexion",
+      "commit": "218cf0ef1df84b05ce379dd4a8e47f17766733a0",
+      "stars": 3469,
+      "license_metadata": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "git_blob_sha1": "54d8671f77d5cf375a08c3c1e8bc06de4b8581c1",
+          "lines": 21,
+          "cited_ranges": [
+            [
+              1,
+              21
+            ]
+          ]
+        },
+        {
+          "path": "README.md",
+          "git_blob_sha1": "ddef2fa6ae67d7c1aec49a43c1b286010ec27cc9",
+          "lines": 113,
+          "cited_ranges": []
+        },
+        {
+          "path": "programming_runs/reflexion.py",
+          "git_blob_sha1": "a30b8f90ee73df5fd8eaba047e7e8ae00ea6199a",
+          "lines": 101,
+          "cited_ranges": [
+            [
+              33,
+              91
+            ]
+          ]
+        },
+        {
+          "path": "alfworld_runs/env_history.py",
+          "git_blob_sha1": "bd91513b816d88bc1dbe6f723659c4f1a9c63a9e",
+          "lines": 52,
+          "cited_ranges": []
+        },
+        {
+          "path": "alfworld_runs/generate_reflections.py",
+          "git_blob_sha1": "1092cbd6dc1f0e25cf6ee60e2ea2d27e35001bf7",
+          "lines": 47,
+          "cited_ranges": [
+            [
+              29,
+              47
+            ]
+          ]
+        },
+        {
+          "path": "hotpotqa_runs/tests.py",
+          "git_blob_sha1": "90857fd5ef65d9091d0791734e4c8cd65bd1fb5e",
+          "lines": 14,
+          "cited_ranges": []
+        },
+        {
+          "path": "programming_runs/human-eval/human_eval/evaluation.py",
+          "git_blob_sha1": "9ce96dfc4cb4c553e41e4530b710fdf94d4442f5",
+          "lines": 105,
+          "cited_ranges": [
+            [
+              62,
+              89
+            ]
+          ]
+        },
+        {
+          "path": "programming_runs/test_acc.py",
+          "git_blob_sha1": "0c828decb05e274a24ce43915468d24ea7cbc864",
+          "lines": 47,
+          "cited_ranges": [
+            [
+              25,
+              44
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "papers": [
+    "https://arxiv.org/pdf/2603.03296#page=9",
+    "https://www.microsoft.com/en-us/research/publication/plugmem-a-task-agnostic-plugin-memory-module-for-llm-agents/",
+    "https://icml.cc/Downloads/2026",
+    "https://arxiv.org/pdf/2603.03296#page=45",
+    "https://arxiv.org/pdf/2512.12818#page=5",
+    "https://arxiv.org/pdf/2512.12818#page=13",
+    "https://hindsight.ai/oss/developer/observations",
+    "https://arxiv.org/pdf/2501.13956#page=3",
+    "https://research.google/blog/reasoningbank-enabling-agents-to-learn-from-experience/",
+    "https://arxiv.org/html/2509.25140v1#S5.F7",
+    "https://arxiv.org/html/2509.25140v1#A3.SS1",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf#page=8",
+    "https://aclanthology.org/2026.acl-long.27/"
+  ]
+}

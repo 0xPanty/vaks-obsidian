@@ -1,0 +1,40 @@
+{
+  "initial": 324,
+  "added": 12,
+  "proposals": 10,
+  "verified": 58,
+  "maximum": 1600,
+  "unchanged": 336,
+  "approvals": 0,
+  "metrics": {
+    "model_calls": 0,
+    "documents_scanned": 176,
+    "lines_scanned": 58253,
+    "source_rereads": 55,
+    "links_checked": 14,
+    "bm25_queries": 30,
+    "postings_visited": 204837,
+    "score_rows": 415290,
+    "candidate_windows": 965,
+    "budget_skips": 0,
+    "chars": 15487,
+    "proposals": 10,
+    "metadata_checked": 336,
+    "changed": 12,
+    "elapsed_ms": 1236.038,
+    "scope_files": 336,
+    "fast_context": {
+      "query_count": 10,
+      "returned_chars": 3192,
+      "read_chars": 46204,
+      "documents_scanned": 56,
+      "lines_scanned": 24689,
+      "selected": 28,
+      "assessment_chars": 15487
+    },
+    "checked_roots": 0,
+    "checked_proofs": 0,
+    "index_seconds": 3.323,
+    "total_seconds": 6.93402
+  }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>补记原文 · VAKS</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/ui.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <strong class="brand"><svg viewBox="0 0 38 38" width="34" height="34" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#125643"/><path d="M8 10l8.8 18H21L12 10Z" fill="#f3f6e6"/><path d="M23 10h7L22 25l-3-6Z" fill="#b0d691"/></svg>VAKS</strong>
+  <span class="meta" id="space">正在读取本机索引</span><button id="quit">退出</button>
+</div></header>
+<main class="wrap">
+<div class="intro">
+ <h1>补记原文</h1>
+ <p>自己找到了更好的依据？把它和原问题放在一起，下次可以优先查找这些行。</p>
+</div>
+<div id="success" role="status" hidden>位置已保存。回到主程序，使用默认范围和自动场景，输入原问题，留空补充关键词，勾选“参考我的标记”后查找。要撤销，请打开“我的标记”。</div>
+<div id="work">
+<section class="panel">
+ <h2><span>1</span><label for="question">原问题</label></h2>
+ <textarea id="question" maxlength="1024" rows="2" placeholder="粘贴在主程序里问过的完整问题" required></textarea>
+ <p class="meta">适用于默认资料范围、自动场景、未补充关键词的原句查询。修改问题会清空本次清单。</p>
+</section>
+<div class="layout">
+<section class="panel">
+ <h2><span>2</span>定位原文</h2>
+ <form id="locator">
+  <div class="files">
+   <label>筛选文件<input id="filter" type="search" placeholder="文件名或路径"></label>
+   <label>选择文件<select id="file" required></select></label>
+  </div>
+  <p id="fileInfo" class="meta"></p>
+  <div class="tools">
+   <label>篇内短语<input id="needle" maxlength="1000" placeholder="留空直接按行号读"></label>
+   <label>从第几行<input id="start" type="number" inputmode="numeric" min="1"></label>
+   <button class="primary" id="search" disabled>查找原文</button>
+  </div>
+ </form>
+ <p role="status" id="resultStatus"></p>
+ <div id="result" hidden>
+  <div id="lines" class="lines" tabindex="0" aria-label="笔记正文"></div>
+  <div class="bar"><span class="meta">点行号选单行，或填写起止行。</span><button id="next">下一处</button></div>
+  <form id="selection" class="tools">
+   <label>起始行<input required id="from" type="number" inputmode="numeric"></label>
+   <label>结束行<input required id="to" type="number" inputmode="numeric"></label>
+   <button class="primary" id="add">加入清单</button>
+  </form>
+ </div>
+</section>
+<aside class="panel">
+ <div class="bar"><h2><span>3</span>待核清单</h2><strong id="count">0 / 16</strong></div>
+ <p class="meta" id="empty">选好行后点“加入清单”。可以换篇继续摘录，预览时一起核对。</p>
+ <div id="list"></div>
+ <button id="preview" class="primary" disabled>预览标记</button>
+ <p class="meta">请核对同名对象、有效期和后续更正。标记只影响查找顺序，不会确认事实。</p>
+</aside>
+</div>
+</div>
+</main>
+<footer class="wrap">仅在本机处理 · 不改写原笔记</footer>
+<div id="notice" hidden role="status"></div>
+<dialog id="review" aria-labelledby="title">
+ <h2 id="title">核对原问题与出处</h2>
+ <p id="original"></p>
+ <div id="hits"></div>
+ <p class="meta">请确认每段都对应同一问题，并已核对同名对象、有效期和更正。新标记有效期为 90 天，已有标记不会续期。</p>
+ <p role="alert" id="error"></p>
+ <div class="bar"><button id="back" autofocus>返回修改</button><button id="confirm" class="primary">确认保存</button></div>
+</dialog>
+</body></html>

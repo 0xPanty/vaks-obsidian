@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>VAKS 验收台 · 本机学习样本</title>
+<style>
+:root{--dark:#143e36;--green:#086b51;--line:#d7ded5;--muted:#586a64;--ink:#172e29;--wash:#f6f7f2;--ok:#e1f2e3;--miss:#91411b;--clay:#fbecdc}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding:20px}body{margin:0;background:var(--wash);font:15px/1.66 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main,header>div,footer{width:min(1200px,93vw);margin:auto}
+header{background:var(--dark);color:#fff}header>div,.row,nav,.pair,.between{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header>div,.between{justify-content:space-between}header>div{padding:16px 0}header a{color:#e8f8eb;text-decoration:none;margin-left:14px}header a:hover{text-decoration:underline}
+.logo{display:flex;align-items:center;gap:10px;font-weight:660;font-size:18px;letter-spacing:.5px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,3.2vw,44px);font-weight:680;line-height:1.28;letter-spacing:-.04em}
+h2{font-size:23px;letter-spacing:-.02em;line-height:1.5}h3{font-size:17px}.meta,small{color:var(--muted);font-size:13px}.kicker{color:var(--green);font-size:13px;letter-spacing:.1em;font-weight:650}
+.intro{padding:34px 0 22px}.intro p{margin-top:10px;max-width:800px;font-size:16px;color:#4a6459}.intro .kicker{margin-bottom:9px}
+button,input,select{color:inherit;font:inherit;border:1px solid #c7d0c8;border-radius:9px;padding:8px 13px;background:white;max-width:100%}button,select,summary{cursor:pointer}
+button:hover{background:#edf4eb;border-color:#689387}button:disabled{opacity:.41;cursor:default}button.current{color:white;background:var(--dark);border-color:var(--dark)}
+nav{gap:7px;margin-bottom:16px}nav button{padding:8px 16px;font-weight:570}button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #b98935;outline-offset:3px}
+.box,.results>article{border:1px solid var(--line);border-radius:16px;background:white;padding:21px 23px;min-width:0}
+.box{margin-bottom:16px}.muted{color:var(--muted);line-height:1.65;font-size:14px}.box>.muted{margin-top:7px}.title{margin:34px 0 14px}
+.stats{display:grid;grid-template-columns:1.5fr 1.2fr 1fr .8fr .85fr;align-items:center;gap:15px;padding:11px 0;border-top:1px solid #e7ebe5}
+.stats:first-child{border-top:none}.stats .name{font-weight:630}.bar{height:6px;background:#ebeee8;border-radius:5px;overflow:hidden;margin-top:6px}.bar i{height:100%;display:block;background:#96aba0;border-radius:5px}.good .bar i{background:#19815f}.good b,.positive{color:var(--green)}.warn{color:var(--miss)}
+.legend{font-size:13px;color:var(--muted);border-top:none;padding:8px 0}.num{font-size:17px;font-weight:600}.stats .mobile{display:none}
+.dash{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:20px;background:var(--dark);color:#fff;border-radius:14px;padding:21px 24px;margin-bottom:16px}
+.dash span{color:#cbdfd6;font-size:13px;display:block}.dash b{font-size:26px;line-height:1.6;display:block;font-weight:620}
+.dash strong{color:#c4e781}.dash em{color:#ffceab;font-style:normal}.dash button{font-size:13px;border-color:#709b8c;color:#fff;background:none;padding:3px 9px;margin:2px 5px 0 0}.dash button:hover{background:#346359}
+label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:5px}label>*{font-size:15px;color:var(--ink)}.filters{display:grid;grid-template-columns:1fr 1fr .8fr .9fr 1fr;gap:12px}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.results>article{border-top:4px solid #92a89f}.results>article+article{border-top-color:#14805f}
+#question{background:#ecf1e8;border:1px solid #d4dfcd;padding:19px 22px;margin:12px 0;border-radius:14px}
+#question h3{font-size:19px;margin-top:5px;font-weight:585;line-height:1.6}
+.answer{font-size:16px;line-height:1.85;margin:16px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.tag{background:var(--ok);color:#07533f;border-radius:6px;padding:3px 9px;font-size:13px;font-weight:600}.tag.no{background:var(--clay);color:var(--miss)}
+details{margin-top:10px;border-top:1px solid #e2e8e0;padding-top:11px}summary{font-weight:590;color:var(--dark);overflow-wrap:anywhere}
+article .meta{margin-top:6px}.judge{border-left:2px solid #d6ddd1;margin:10px 0;padding-left:11px;font-size:14px}
+pre{font:14px/1.69 ui-monospace,"SF Mono","PingFang SC",monospace;margin:7px 0 12px;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px;color:#24453d;background:#f5f7f3;border-radius:8px}.quote{margin-top:12px;font-size:14px;overflow-wrap:anywhere}
+.quote b{color:var(--green)}.quote small{display:block;overflow-wrap:anywhere}.review{padding:12px 0}.review p{margin:8px 0}
+#key{margin-bottom:16px}#key details{margin:0;border:0;padding:0}.searchbar{margin:16px 0 4px}.searchbar select{flex:1;min-width:0}.searchbar button{width:44px;padding:8px 0}
+#how{margin:15px 0 26px}#how li{padding:3px}footer{padding:0 0 34px;overflow-wrap:anywhere}footer a,.muted a{color:var(--green)}[hidden]{display:none!important}
+@media(max-width:840px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:last-child{grid-column:1/-1}.stats{grid-template-columns:1.3fr 1fr .8fr .7fr .8fr;gap:9px}.results{grid-template-columns:1fr}.dash{gap:12px}.dash b{font-size:22px}.box,.results>article{padding:17px}.intro{padding:23px 0 17px}.title{margin-top:22px}}
+@media(max-width:620px){.legend{display:none!important}.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.stats .name{grid-column:1/-1}.stats .mobile{display:block;font-size:12px;color:var(--muted)}.num{font-size:15px}.dash{grid-template-columns:1fr 1fr;padding:16px;gap:8px}.dash>div:first-child{grid-column:1/-1}.dash b{font-size:20px}.dash span{font-size:12.5px}.dash button{padding:5px 12px}
+header>div{gap:8px}header a{font-size:13px;margin:0 9px 0 0}.logo{font-size:17px}nav{display:grid;grid-template-columns:1fr 1fr;gap:6px}nav button{font-size:14px;padding:9px 5px}h2{font-size:20px}#question h3{font-size:17px}#question{padding:14px}.intro p{font-size:15px}.box,.results>article{padding:15px}.searchbar{gap:6px}.filters{gap:9px}.filters select{padding:9px 6px}.title small{display:block}.between{gap:7px}.answer{font-size:15px}.review{padding-bottom:0}pre{font-size:13px}.stats:last-child{padding-bottom:0}input,select{min-height:42px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div><div class="logo"><svg width="31" height="31" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#eff4e4"/><path d="M8 10l8.8 18H21L12 10Z" fill="#113f33"/><path d="M23 10h7L22 25l-3-6Z" fill="#6b9e5b"/></svg>VAKS <span style="font-weight:400;color:#c6d8ce">/ 验收台</span></div>
+<div><a href="#inspect">逐题对照</a><a href="#memory">记忆与更正</a><a href="#how">评审方法</a></div></div></header>
+<main>
+<section class="intro"><div class="kicker">本机学习样本　·　336 篇笔记　·　2026.12.13</div>
+<h1>换一种查法，答案会更好吗？</h1>
+<p>从同一道题出发，看两边各自答了什么，再翻到笔记的原句。你也可以只看 VAKS 退步的题，找出它遗漏的条件。</p></section>
+<nav id="tabs" aria-label="试验批次"></nav>
+<section class="box"><div class="between"><h2 id="heading"></h2><small id="count"></small></div><p class="muted" id="comment"></p><div id="ranking"></div><p class="muted" id="method"></p></section>
+<section id="inspect">
+<div class="title between"><h2>逐题对照</h2><small>更换两侧方法后，统计会随之变化</small></div>
+<div class="box"><div class="filters"><label>左侧<select id="left"></select></label><label>右侧<select id="right"></select></label><label>题型<select id="category"></select></label><label>答题表现<select id="outcome"><option value="all">所有表现</option><option value="win">仅右侧通过</option><option value="lose">仅左侧通过</option><option value="both">两侧都通过</option><option value="none">两侧未通过</option></select></label><label>题号或问题<input type="search" placeholder="搜索题面" id="term"></label></div>
+<div class="row searchbar"><button id="prev" aria-label="上一题">←</button><select id="pick" aria-label="选择一道题"></select><button id="next" aria-label="下一题">→</button></div><p class="muted" id="selected" aria-live="polite"></p></div>
+<div class="dash" id="dashboard"></div>
+<div id="question"></div>
+<div class="results" id="answers"></div><div class="box" id="key" style="margin-top:14px"></div></section>
+<section id="memory"><div class="title"><h2>用了一阵子，会留下什么？</h2></div>
+<div class="box"><h3>确认过的位置能复用，换个条件仍要核对</h3>
+<p class="muted">第一轮的 40 道有解题，依次把 0、12、24、40 个标准位置预先登记，再问原句，证据找齐数为 20、26、30、40。这里假定每次都挑对依据。换问法先给提示，只有再次确认才影响排序。轻微改写从 22 增至 25，大幅改写从 17 增至 19。改变条件的 40 题中有 5 次提示，试验全部拒绝，排序没变。另用虚构资料故意标错，14 组能选中预定干扰项，其中 11 组把错误材料推到首位。全部撤销重开后恢复原顺序。没有测到个人长期使用的实际增益。</p>
+<details><summary>同名活动改期后，今天和当时应该各答什么？</summary>
+<p class="muted" style="margin:10px 0">这是九篇虚构笔记的演练，在相隔 639 天的多个日期推进时钟。你可以查看每一步的预期和程序实际返回。模拟跨度不代表实际运行时间。</p>
+<select id="life" aria-label="选取一次模拟"></select><div id="story"></div></details>
+</div></section>
+<section class="box" id="how"><h2>这些分数怎么读</h2><ol>
+<li>每次从同一份学习快照找材料。前三轮每题最多五篇，每篇最多两段，每段 520 字，单条超长原文可例外。先看文件有没有找对，再核对必需的原文行有没有全部展示。缺项题单独判答案。</li>
+<li>每份回答由只看该系统片段的 AI 作答。两位独立分派的 AI 在不知道系统名的情况下复核。答齐、引用足以支持、没有无依据断言、没有完全拒答，并且引用存在，才通过。允许正确的其他出处。单纯看见引用不保证结论成立。</li>
+<li>前三轮是不同题目，涉及相同的四门课。第四、五组各复用第三轮的 12 道题。样本数量少，出题、答题和评阅均涉及同系列 AI。没有真人金标准。区间按题目成对抽样，课程内可能相关，未做多次比较校正。</li>
+<li>普通检索是对照程序 BM25。这里没有实测 Obsidian 内置搜索。只能比较本地方法与这些具体条件。快照反映归档时点，机器转录用于回听定位，课程要求与本人状态请另核原件。</li>
+</ol><p class="muted" id="agreement"></p></section></main>
+<footer><b>仅限本人在本机查看。</b> 文件内含学习原文和评阅记录。页面无需网络，若转发会同时带出这些内容。　<a href="#tabs">回到对照表 ↑</a></footer>
+<script id="trials" type="application/json"><!--TRIALS--></script>
+<script>
+'use strict';
+const db=JSON.parse(document.getElementById('trials').textContent);
+const $=id=>document.getElementById(id);
+const labels={bm25:'普通检索',pilot:'旧试用版',vaks:'VAKS 原问',bm25_words:'普通＋规划词',vaks_words:'VAKS＋规划词',vaks_plan:'VAKS 完整规划',frozen:'首轮 VAKS',matched:'普通＋相同译词',auto:'VAKS 自动',reading:'VAKS 按段细读',direct:'自己直接查',aided:'VAKS 后补查',brief:'首篇后补查'};
+const cats={literal:'按原词找',paraphrase:'换说法',bilingual:'中问英查',transcript:'录音定位',multi:'跨文档',bounded_gap:'资料有缺口'};
+const scenarios={safety_probe:'边界',timeline:'按日期核对',search:'检索',marks:'标记',transfer:'迁移'};
+function item(tag,cls,...parts){
+ const e=document.createElement(tag);if(cls)e.className=cls;
+ for(const p of parts)if(p!==undefined&&p!==null)e.append(p);
+ return e;
+}
+const h=(tag,...parts)=>item(tag,'',...parts);
+function button(label,callback){const e=h('button',label);e.type='button';e.addEventListener('click',callback);return e}
+const txt=(id,value)=>$(id).textContent=value;
+function opt(id,values,v){let e=$(id);e.replaceChildren(...values.map(([s,text])=>new Option(text,s)));if(v!==undefined)e.value=v}
+const info=(...parts)=>item('p','muted',...parts);
+function details(title,parts,open=false){let e=h('details',h('summary',title),...parts);e.open=open;return e}
+const tag=(ok,yes,no)=>item('span','tag'+(ok?'':' no'),ok?yes:no);
+let version,trial,list=[];
+function ratio(n,d){return n+' / '+d}
+function displayStats(){
+ const headers=trial.desk?['查法','回答通过',trial.version===5?'多篇题通过':'缺项题通过','动作合计','查阅字数']:['查法','回答通过','原文找齐','文件找齐','中位用时'];
+ $('ranking').replaceChildren(item('div','stats legend',...headers.map(name=>h('div',name))));
+ let best=Math.max(...Object.values(trial.arms).map(a=>a.passed));
+ for(const [name,d] of Object.entries(trial.arms)){
+  const band=item('div','bar',h('i'));band.firstChild.style.width=(100*d.passed/d.n)+'%';
+  const cols=trial.desk?[ratio(d.passed,d.n),trial.version===5?ratio(trial.rows.filter(r=>r.category==="multi"&&r.results[name].passed).length,4):ratio(d.gap,d.gaps),''+d.actions,d.chars.toLocaleString()]:[ratio(d.passed,d.n),ratio(d.evidence,d.scored),ratio(d.files,d.scored),d.median>=1000?(d.median/1000).toFixed(2)+' 秒':d.median+' ms'];
+  $('ranking').append(item('div','stats'+(best===d.passed?' good':''),item('div','name',labels[name]),
+    ...cols.map((c,i)=>h('div',item('span','mobile',headers[i+1]),item(i===0?'b':'span','num',c),i===0?band:null))));
+ }
+ let d=Object.values(trial.arms)[0];
+ txt('count',d.n+' 题 · '+d.scored+' 道有解 · '+d.gaps+' 道资料有缺口');
+ txt('heading',['直接问，还是先补关键词？','自动补英文词有用吗？','同一篇笔记，该截哪一段？','可以自己翻资料时，还能省几步？','先看一篇，能少读多少？'][version]);
+ txt('comment',trial.note);
+ let note='回答通过包含缺项题。文件和原文只看有解题。中位用时只计检索，未计加载、作答或人工准备。';
+ if(version===1||version===2)note+='同词对照逐题加回译词生成时间。本机当时有并发任务，用时仅供参考。';
+ if(version===2)note+='按预设规则，按段细读'+(db.choice.promote?'已作为自动检索的默认选段。':'保留为手动选项。');
+ if(version===4)note='缺项题单独列出，并已计入回答通过总数。两组各 12 份回答，使用同一批问题，每次操作最多约 6000 字。';
+ if(version===5)note='每条路径 12 题，每题最多六次操作。用时与真人阅读速度未测。动作次数和字数越少，表示工具请求或展示量越少。';
+ txt('method',note);
+ const a=trial.agreement;
+ txt('agreement','这一批 '+a.n+' 份答案中，两位评审对最终是否通过的判定相同 '+a.agreements+' 次。判定含引用存在规则，具体理由与细项仍可能有分歧。');
+}
+function show(n){
+ version=n;trial=db.trials[version];
+ Array.from($('tabs').children).forEach((b,i)=>{b.classList.toggle('current',i===n);b.setAttribute('aria-pressed',i===n?'true':'false')});
+ displayStats();
+ const arms=Object.keys(trial.arms).map(k=>[k,labels[k]]);
+ opt('left',arms,arms[0][0]);opt('right',arms,['vaks','auto','auto','aided','brief'][n]);
+ opt('category',[['all','全部题型'],...Object.entries(cats).filter(([k])=>trial.rows.some(r=>r.category===k))]);
+ $('outcome').value='all';$('term').value='';filter();
+}
+function classify(r){
+ const x=r.results[$('left').value].passed,y=r.results[$('right').value].passed;
+ return x?(y?'both':'lose'):(y?'win':'none');
+}
+function quick(v){$('outcome').value=v;$('term').value='';$('category').value='all';filter();$('question').scrollIntoView({block:'start'})}
+function tile(caption,main,tail){return h('div',h('span',caption),h('b',main),h('span',tail))}
+function compare(){
+ const L=$('left').value,R=$('right').value;
+ const rows=trial.rows;
+ const total=s=>rows.filter(r=>r.results[s].passed).length;
+ const count=t=>rows.filter(r=>classify(r)===t).length;
+ const plus=count('win'),minus=count('lose');
+ const stat=trial.comparisons[L+'__'+R],rev=trial.comparisons[R+'__'+L];
+ const ci=stat?.interval95_pp||(rev?.interval95_pp?.map(x=>-x).reverse());
+ const delta=total(R)-total(L);
+ const desc=ci&&(plus||minus)?'95% 区间 '+ci[0]+' 至 '+ci[1]+' 个百分点':'全批对照，筛选只影响下面的题目';
+ const left=trial.arms[L],right=trial.arms[R];
+ let a=tile('整批通过数　左 → 右',total(L)+' → '+total(R)+' 题',desc);
+ let b=h('div',h('span','右侧净变化 '+(delta>0?'+':'')+delta+' 题'),h('b',h('strong','赢 '+plus),'　',h('em','失 '+minus)));
+ if(plus)b.append(button('看赢的题',()=>quick('win')));
+ if(minus)b.append(button('看输的题',()=>quick('lose')));
+ let c=trial.desk?tile('每题平均动作',(left.actions/rows.length).toFixed(1)+' → '+(right.actions/rows.length).toFixed(1),'含系统首次检索'):tile('缺项题通过数',left.gap+' → '+right.gap+' 题','共 '+right.gaps+' 题，能说明具体缺口才算答齐');
+ $('dashboard').replaceChildren(a,b,c);
+}
+function filter(){
+ const previous=$('pick').value;
+ const term=$('term').value.trim().toLocaleLowerCase(),cat=$('category').value,out=$('outcome').value;
+ list=trial.rows.filter(r=>(cat==='all'||r.category===cat)&&(out==='all'||classify(r)===out)&&
+   (r.id+' '+r.question).toLocaleLowerCase().includes(term));
+ opt('pick',list.map(r=>[r.id,r.id+'　'+r.question]));
+ if(list.some(r=>r.id===previous))$('pick').value=previous;
+ compare();inspect();
+}
+function quote(q){
+ const range='L'+q.start+(q.start===q.end?'':'–'+q.end);
+ return item('div','quote',h('b',q.ref?'['+q.ref+']　':''),q.title,' · '+range,q.path&&q.path.replace(/\.md$/i,'')!==q.title?h('small',q.path):null,h('pre',q.text));
+}
+function column(r,arm){
+ const d=r.results[arm],box=h('article');
+ box.append(item('div','between',h('h3',labels[arm]),tag(d.passed,'两评通过',d.split?'两评分歧':'未通过')));
+ const stats=trial.desk?d.actions+' 次动作 · '+d.chars.toLocaleString()+' 字':(r.category==='bounded_gap'?'资料有缺口，单独评阅':(d.docs?'文件齐全':'有文件未找到')+' · 必需证据 '+ratio(d.count,d.needs))+' · '+d.chars.toLocaleString()+' 字';
+ box.append(item('div','meta',stats));
+ if(d.terms)box.append(item('div','meta','补充检索词　'+d.terms));
+ box.append(item('div','answer',d.answer));
+ if(d.missing.length)box.append(item('p','warn','未提供的引用编号　'+d.missing.join('、')));
+ const grades=d.grades.map((g,i)=>item('div','judge',h('b','评审 '+(i+1)+'　'),g.reason,item('div','meta',
+    [g.complete?'答齐':'缺要点',g.supported?'已有支持':'依据不足',g.overclaim?'有越界断言':'',g.abstained?'完全拒答':''].filter(Boolean).join(' · '))));
+ box.append(details('为什么这样判',grades,true));
+ const cited=d.refs.map(ref=>d.hits.find(q=>q.ref===ref)).filter(Boolean),others=d.hits.filter(q=>!d.refs.includes(q.ref));
+ box.append(details('实际引用的原文 · '+cited.length,cited.length?cited.map(quote):[info('没有可核的引用。')]));
+ if(others.length)box.append(details('看到了但没有引用 · '+others.length,others.map(quote)));
+ return box;
+}
+function inspect(){
+ let i=$('pick').selectedIndex,r=list[i];
+ $('prev').disabled=i<=0;$('next').disabled=i<0||i>=list.length-1;$('pick').disabled=!list.length;
+ txt('selected',list.length?'筛选后第 '+(i+1)+' / '+list.length+' 题':'没有符合条件的题目。');
+ for(const k of ['key','answers','question']){$(k).hidden=!r;$(k).replaceChildren()}
+ if(!r){$('selected').append('　',button('清除筛选',()=>quick('all')));return}
+ $('question').append(item('div','kicker',r.id+'　/　'+cats[r.category]),h('h3',r.question));
+ $('answers').append(column(r,$('left').value),column(r,$('right').value));
+ let body=item('div','review',h('h3','要点'),h('p',r.expected),h('h3','还要注意'),h('p',r.limits));
+ r.groups.forEach((group,i)=>body.append(h('h3','必需证据 '+(i+1)+(group.length>1?' · 任选一处':'')),...group.map(quote)));
+ $('key').append(details('展开参考要求与原文，核对评审是否合理',[body]));
+}
+function story(){
+ const c=db.life[$('life').selectedIndex];if(!c)return;
+ $('story').replaceChildren(h('p',c.question||scenarios[c.kind]),tag(c.passed,'符合预期','与预期不符'));
+ if(typeof c.answer==='string')$('story').append(item('p','answer',c.answer));
+ $('story').append(details('逐项查看预期与实际返回',[h('pre',JSON.stringify({预期:c.expected,实际:c.actual},null,2))]));
+}
+db.trials.forEach((trial,i)=>$('tabs').append(button('0'+(i+1)+'　'+trial.label,()=>show(i))));
+opt('life',db.life.map(c=>[c.case,c.case+' · '+(c.at||'').slice(0,10)+' '+(scenarios[c.kind]||c.kind)+' '+(c.question||'')]));
+$('life').onchange=story;story();
+for(const id of ['left','right','category','outcome'])$(id).onchange=filter;
+$('pick').onchange=inspect;$('term').oninput=filter;
+$('prev').onclick=()=>{$('pick').selectedIndex--;inspect()};
+$('next').onclick=()=>{$('pick').selectedIndex++;inspect()};
+show(db.trials.length>=3?2:1);
+</script></body></html>

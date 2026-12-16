@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>同批联想 · VAKS 4.2 AI2</title>
+<style>
+:root{--paper:#f7f7f1;--ink:#163633;--dim:#516965;--edge:#d2ddd6;--teal:#006a59;--soft:#ddf1e9;--amber:#944018;--warm:#ffedd9;--white:#fff;--serif:"Songti SC","Noto Serif CJK SC","STSong",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+header,main,footer{width:min(1140px,92%);margin:auto}
+header,.brand,nav,.switch,.row,.flex,.head,.step,.ref,.num,footer,.slim{display:flex;align-items:center;gap:12px}
+header{height:80px;border-bottom:1px solid var(--edge);justify-content:space-between}
+.brand{gap:10px;font-weight:750;letter-spacing:1.2px;font-size:19px}
+.brand small{font-size:12px;letter-spacing:.5px;border-left:1px solid var(--edge);padding-left:12px}
+.brand svg{width:32px;height:32px}
+nav{gap:6px}
+button,select{font:inherit;border:1px solid var(--edge);color:var(--ink);background:white;border-radius:10px;min-height:42px;padding:8px 15px;cursor:pointer;font-weight:550;line-height:1.5}
+button,select,summary{transition:background .15s,border-color .15s}
+button:hover,select:hover{border-color:var(--teal);background:#edf7f0}
+:focus-visible{outline:3px solid #cf782b;outline-offset:3px}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+nav button{background:none;border-color:transparent;font-size:14px;min-height:38px;padding:7px 14px}
+.head,footer{justify-content:space-between}
+.offline,.label,.micro,small,.sub,footer,summary{color:var(--dim);font-size:13px}
+.offline{white-space:nowrap}
+.offline:before{content:"";display:inline-block;background:var(--teal);height:7px;width:7px;border-radius:50%;margin:0 8px 1px 0}
+main{min-height:calc(100vh - 175px)}
+.head{margin:32px 0 21px;align-items:flex-end;gap:20px;flex-wrap:wrap}
+h1,h2,h3,h4,p{margin:0}
+h1,h2{font-family:var(--serif);letter-spacing:.01em;text-wrap:balance}
+h1{font-size:clamp(30px,3.2vw,44px);line-height:1.35;margin:4px 0 6px}
+h2{font-size:24px;line-height:1.5}
+h3{font-size:17px;line-height:1.45}
+h4{font-size:14px}
+.kicker,.label,.mono{font:650 12px/1.6 ui-monospace,"SFMono-Regular",Menlo,"PingFang SC",sans-serif;letter-spacing:1.2px}
+.kicker{color:var(--teal)}
+.head p,.blurb,.intro{color:var(--dim);max-width:54em}
+.head p{font-size:15px}
+.switch{gap:4px;padding:4px;background:#e7ece6;border-radius:12px;flex:none;align-self:center}
+.switch button{border:0;background:none;color:var(--dim);font-size:14px;min-height:36px;padding:7px 15px}
+.switch button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 4px #14292215}
+.step{gap:0;margin:0 0 20px;border-bottom:1px solid var(--edge)}
+.step button{flex:1;background:none;color:var(--dim);border:none;border-radius:0;border-bottom:3px solid transparent;padding:12px 5px;display:flex;gap:9px;align-items:center;justify-content:center}
+.step button[aria-pressed=true]{border-bottom-color:var(--teal);color:var(--teal)}
+.step i{font:600 11px ui-monospace,monospace;padding:5px 7px;border-radius:6px;background:#e5ebe5}
+.step button[aria-pressed=true] i{background:var(--teal);color:white}
+.grid,.duo,.metrics,.material{display:grid;gap:18px;grid-template-columns:1.2fr 1fr;align-items:start}
+.duo{grid-template-columns:1fr 1fr;align-items:stretch}
+.grid>*,.duo>*,.metrics>*,.material>*{min-width:0}
+.box,.answer,.strip,.measure{background:white;border:1px solid var(--edge);border-radius:18px;padding:23px 25px}
+.box>.label{margin-bottom:5px}
+.flex{justify-content:space-between;flex-wrap:wrap}
+.chip{display:inline-flex;color:var(--teal);background:var(--soft);border-radius:30px;font-size:12px;font-weight:650;padding:3px 11px;white-space:nowrap}
+.warn{background:var(--warm);color:var(--amber)}
+.answer{background:#103f39;color:#fff;border-color:#103f39;position:relative;overflow:hidden}
+.answer .label,.answer .sub{color:#c1ded5}
+.answer .chip{background:#d9f7dc;color:#175344}
+.answer.stopped{background:#65351f;border-color:#65351f}
+.stopped .chip{background:#ffdfbe;color:#743206}
+.stopped .label,.stopped .sub{color:#ffebde}
+.answer h2{font-size:clamp(23px,2.4vw,32px);margin:13px 0 7px}
+.answer .idea{font-size:16px;line-height:1.9;color:#fff}
+.answer hr{border:0;border-top:1px solid #ffffff36;margin:20px 0 14px}
+.answer h4{margin-bottom:4px;color:#c4eadb}
+.stopped h4{color:#ffdfbe}
+.answer details,.answer summary{color:inherit;border-color:#ffffff40}
+.answer p+p{margin-top:9px}
+.stack{display:grid;gap:12px}
+.path{display:grid;gap:9px;margin:14px 0 0;position:relative}
+.evidence{position:relative;display:block;text-align:left;width:100%;font-weight:400;border:1px solid var(--edge);padding:13px 15px;border-radius:11px;font-size:15px;line-height:1.65}
+.evidence[aria-pressed=true]{background:#edf8f1;color:var(--ink);border-color:var(--teal);box-shadow:inset 3px 0 var(--teal)}
+.evidence .row{margin-bottom:5px;gap:8px}
+.evidence b{font-size:13px;color:var(--teal)}
+.evidence.fresh b{color:#944018}
+.evidence .tag{font-size:12px;color:var(--dim);margin-left:auto}
+.evidence .seq{width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.fresh .seq{background:#bb642e}
+.evidence>span{display:block}
+.evidence>.row{display:flex;flex-wrap:wrap;row-gap:1px}
+.evidence .inline-exp{display:none}
+@media(max-width:740px){
+.evidence[aria-pressed=true] .inline-exp{display:block;margin-top:8px;padding-top:8px;border-top:1px solid #c7ded4;color:#125447;font-size:14px}
+.answer-place #explanation{display:none}
+}
+.note{margin-top:10px;border-left:3px solid #a7c6b7;padding:3px 12px}
+.reason{background:#e8efe8;border:1px solid #d6e3dc;padding:17px 21px;border-radius:14px}
+.reason h4{color:#16594b;margin-bottom:5px}
+.mark{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.2px}
+.line{padding:13px 0;border-bottom:1px solid #e4e9e4}
+.line:first-child{padding-top:0}
+.line:last-child{border:0;padding-bottom:0}
+.line b{display:block;margin-bottom:4px}
+.strip{margin:18px 0 0;padding:15px 22px;display:flex;align-items:center;gap:18px;justify-content:space-between}
+.strip p{color:var(--dim);font-size:14px}
+.strip button{flex:none}
+details{margin-top:13px;padding-top:9px;border-top:1px solid var(--edge)}
+summary{cursor:pointer;font-weight:600;padding:6px 0}
+details p{margin:7px 0}
+summary:hover{text-decoration:underline}
+.select{flex:1;max-width:100%;min-width:0}
+.select select{max-width:100%;width:100%}
+.control{margin:18px 0;gap:14px}
+.mono{color:var(--teal);letter-spacing:.8px}
+.clue{background:#f3f6f1;border-radius:10px;padding:12px 15px;margin:12px 0}
+.clue:first-child{margin-top:0}
+.clue h4{margin-bottom:3px;color:var(--teal)}
+aside p,.explain{font-size:14px;line-height:1.8}
+aside p{margin-top:8px}
+.metrics{grid-template-columns:repeat(3,1fr);margin:17px 0;align-items:stretch;gap:13px}
+.num{font-size:36px;font-family:var(--serif);font-weight:bold;line-height:1.25;color:var(--teal);margin:9px 0}
+.num small{font-family:-apple-system,sans-serif;font-weight:500}
+.measure h3{font-size:16px}
+.measure .sub{margin-top:6px}
+.bar{height:7px;border-radius:8px;background:#e4eee7;overflow:hidden;margin:12px 0}
+.bar div{height:100%;background:var(--teal);border-radius:8px}
+.bar.origin div{background:#a6aea2}
+table{width:100%;border-collapse:collapse;border-spacing:0;font-size:14px;text-align:left;margin:13px 0;table-layout:fixed}
+th,td{padding:10px 6px;border-bottom:1px solid var(--edge);vertical-align:top;font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--dim);font-size:13px}
+th:first-child,td:first-child{width:46%}
+.plain{margin-top:13px}
+.kit{padding:18px 0 0}
+.kit .row{margin-bottom:8px;flex-wrap:wrap}
+.kit p{margin-top:4px}
+.clue .mark{display:inline-block;min-width:27px}
+footer{border-top:1px solid var(--edge);margin-top:26px;padding:18px 0 25px;flex-wrap:wrap;gap:5px}
+footer small{font-size:12px}
+@media(max-width:935px){.grid{grid-template-columns:1fr 1fr;gap:13px}.box,.answer,.measure{padding:18px}.head{flex-wrap:wrap;gap:12px}.head .switch{align-self:flex-start}.control{flex-wrap:wrap}.control .select{flex-basis:100%}.offline{display:none}.head{margin-top:24px}}
+@media(max-width:740px){.grid,.duo,.metrics{grid-template-columns:1fr;gap:12px}.head{margin:18px 0 9px}.grid .answer-place{grid-row:1}.grid.evidenceFirst .answer-place{grid-row:auto}.head h1{font-size:28px}header{flex-wrap:wrap;height:auto;gap:8px;padding:16px 0 10px}.offline{display:block}.brand{font-size:17px}.brand small{padding-left:9px}.brand svg{width:27px;height:27px}nav{order:3;width:100%;gap:4px}nav button,.switch button{font-size:13px;padding:6px 8px;flex:1}nav button{min-height:38px}.switch{width:100%;gap:3px}.step{margin-bottom:13px}.step button{font-size:14px;gap:5px}.step i{display:none}.box,.answer,.measure{padding:16px}.strip{flex-direction:column;align-items:start;gap:8px;padding:15px}.strip button{width:100%}.answer .idea{font-size:15px}.answer h2{margin-top:10px}.control{gap:7px}.head p{font-size:14px}.num{font-size:30px}.metrics{gap:10px}.reason{padding:15px}.metricbox{padding:14px}.flex{gap:5px}h2{font-size:21px}table{font-size:13px}th,td{padding:9px 4px}th:first-child,td:first-child{width:43%}footer small{display:block}}
+@media(max-width:363px){.step button{font-size:13px}.brand small,.offline{font-size:11px}.switch button,nav button{font-size:12px;padding:6px}.head h1{font-size:25px}.evidence{font-size:14px;padding:10px}.tag{font-size:11px}.answer h2{font-size:21px}}
+@media(max-width:410px){.examples{display:grid;grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{header,main,footer{width:100%}nav,.switch,.strip button{display:none}.answer,.answer.stopped{background:white;color:#111}.answer .idea,.answer .label,.answer h4{color:#111}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 34 34" aria-hidden="true" fill="none"><g stroke="#096455" stroke-width="2.4" stroke-linecap="round"><path d="M6 5v5c0 7 22 6 22 14v4M28 5v4c0 8-22 7-22 15v4"/></g><g fill="#086655"><circle cx="6" cy="5" r="4"/><circle cx="28" cy="28" r="4"/></g><g fill="#bd672f"><circle cx="28" cy="5" r="4"/><circle cx="6" cy="28" r="4"/></g></svg> VAKS <small>4.2 · AI2</small></div>
+ <nav aria-label="试用内容"><button data-nav="0" aria-pressed="true">联想过程</button><button data-nav="1" aria-pressed="false">查法对照</button><button data-nav="2" aria-pressed="false">收益与漏项</button></nav>
+ <div class="offline">本机离线回放</div>
+</header>
+<main id="main"></main>
+<footer><small>只读虚构材料 · 已审新增 0 条 · 不连接 Obsidian 或在线模型</small><small>开发试用　2026.12.15　未独立验收</small></footer>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const main=document.getElementById('main');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=n=>n.toLocaleString('zh-CN');
+const chip=(s,w=false)=>'<span class="chip'+(w?' warn':'')+'">'+esc(s)+'</span>';
+const row=(label,body)=>'<div class="line"><b>'+esc(label)+'</b><p>'+esc(body)+'</p></div>';
+const details=(title,body)=>'<details><summary>'+esc(title)+'</summary>'+body+'</details>';
+const sw=(kind,labels,picked)=>'<div class="switch">'+labels.map((l,i)=>'<button data-'+kind+'="'+i+'" aria-pressed="'+(picked===i)+'">'+esc(l)+'</button>').join('')+'</div>';
+const state={nav:0,example:3,step:1,ref:1,case:0,method:1};
+const methodKeys=['ai1','fixed','active'], methodTitles=['AI1 原查法','AI2 六段','AI2 可补查'];
+const newKeys=['fixed','wide','active'], newTitles=['AI2 六段','AI2 八段','AI2 可补查'];
+const allCases=data.cases.concat(data.challenge.cases);
+const scenarios=[
+ {title:'16 只纸灯，挂钩够用吗？',blurb:'到货清单写的是演出编号，故障记录写的是设备码。旧计划把两者连了起来。',labels:['分开读','一起推断','排除 7 份'],
+  refKeys:['C','N2','P3','N1'],refNames:['到货清单','演出计划','验收记录','悬挂要求'],source:[0,8],headline:'若坏钩也算在内，至少缺 2 个'},
+ {title:'东馆开放，原预约还能用吗？',blurb:'先收到取消通知和分馆例外，再补进两份新公告。转发的旧回执只算一份。',labels:['看原通知','核对例外','加入新公告'],
+  refKeys:['C','P1','P2','N4','N3'],refNames:['取消公告','分馆更正','原始回执','队伍登记','入场要求'],source:[0,1],headline:'原预约符合东馆例外'},
+ {title:'咖啡和相声，能帮广播剧改台词吗？',blurb:'编剧想让听众听出怀疑，组员却听出了肯定。录音棚只够再录一版。',labels:['AI1 分开读','AI2 一起想','怎么验证'],
+  refKeys:['C','P1','N2','N3'],refNames:['咖啡盲评','相声停顿','旧剧本','试听条件'],source:[0,1],headline:'保留原词，只挪一次停顿'},
+ {title:'周六还能凭预约入馆吗？',blurb:'星河社把预约确认和检修通知一起存入。切换短消息和完整通知，看 AI 为什么改变判断。',labels:['两条短消息','补齐日期','看前后差别'],
+  refKeys:['C','P1','N2','N3'],refNames:['预约确认','检修通知','入馆要求','原定行程'],headline:'原预约已取消，出发前再核实'}
+];
+function heading(title,caption,side='',kicker='批量联想'){
+ return '<div class="head"><div><div class="kicker">'+esc(kicker)+'</div><h1>'+esc(title)+'</h1><p>'+esc(caption)+'</p></div>'+side+'</div>';
+}
+function walk(){
+ const w=data.walks[state.example], sc=scenarios[state.example], large=state.example===0,transfer=state.example===2,studio=state.example===3;
+ const tabs='<div class="switch examples">'+[3,0,1,2].map(k=>'<button data-example="'+k+'" aria-pressed="'+(state.example===k)+'">'+['灯会器材','夜观预约','广播试录','陶艺馆'][k]+'</button>').join('')+'</div>';
+ let html=heading(sc.title,sc.blurb,tabs,studio?'同批联想　/　两份新通知，两条旧记录':transfer?'跨场景联想　/　新方法从哪里来':large?'跨页联想　/　9 份一起导入':'更正与例外　/　4 份导入后再加 2 份');
+ html+='<div class="step" role="group" aria-label="回放步骤">'+sc.labels.map((s,i)=>'<button data-step="'+i+'" aria-pressed="'+(state.step===i)+'"><i>0'+(i+1)+'</i>'+esc(s)+'</button>').join('')+'</div>';
+ if(studio&&state.step===0){
+  html+='<div class="duo">'+w.short.trace.map((r,i)=>'<section class="box"><div class="flex"><h3>第 '+(i+1)+' 份新消息</h3>'+chip('看过另一份',true)+'</div><div class="clue">'+esc(r.source)+'</div><h4>为什么暂不判断</h4><p class="plain">'+esc(r.action.reason)+'</p>'+details('同时看见的三份原文',r.raw.slice(1).map((s,i)=>row('片段 '+(i+1),s)).join(''))+'</section>').join('')+'</div>';
+  html+='<div class="strip"><p>两位阅读者看到了对方的原文。消息没有指明检修日期，回执也没写预约地点，不能确定正好是同一场。</p><button data-step="1">补齐两份通知 →</button></div>';
+ }else if(state.step===0){
+  html+='<div class="duo">'+sc.source.map((index,i)=>{
+    const o=(transfer?w.controls:w.opinions)[index];
+    return '<section class="box"><div class="flex"><h3>第 '+(index+1)+' 份 · '+sc.refNames[large&&i?2:i]+'</h3>'+chip(transfer?'AI1 单独阅读':'初读，不能引用为事实',true)+'</div><div class="clue">'+esc(o.text)+'</div><h4>单独从这份出发，AI 怎么想</h4><p class="plain">'+esc(o.first)+'</p>'+(transfer?'<div class="note">'+esc(o.check)+'</div>':'')+details('当时还看见了哪些原文（'+o.rows.length+'）',o.rows.map((r,i)=>row('片段 '+(i+1),r)).join(''))+'</section>';
+  }).join('')+'</div><div class="strip"><p>'+(transfer?'原版分别想到了控制暗示和改变停顿。能否把两种想法写成一份标得出出处的试录方法？':large?'两个初读者都没直接看到对方的起点，但都引用了同一份演出计划。合看只传原文，初稿不能互相作证。':'两份原文从不同角度讲了同一件事。取消范围和后来的例外要一起读，消息重复出现也不多算一票。')+'</p><button data-step="1">看合看结果 →</button></div>';
+ }else if(state.step===1){
+  html+='<div class="grid"><section class="box"><div class="flex"><h3>把原文放在一起看</h3><small>点一条查看它的作用</small></div><div class="path">';
+  sc.refKeys.forEach((key,idx)=>{
+   const ref=w.originals[key],isOld=key[0]==='N';
+   html+='<button class="evidence '+(isOld?'':'fresh')+'" data-ref="'+idx+'" aria-pressed="'+(idx===state.ref)+'"><span class="row"><i class="seq"></i><b>'+(isOld?'旧记录':'同批新文')+' · '+sc.refNames[idx]+'</b><span class="tag">'+esc(ref.file)+' · 第 '+ref.line+' 行</span></span><span>'+esc(ref.text)+'</span><span class="inline-exp">'+esc(ref.reason)+'</span></button>';
+  });
+  html+='</div></section><div class="stack answer-place"><section class="answer"><div class="flex"><span class="label">合看后的想法</span>'+chip('待核实')+'</div><h2>'+sc.headline+'</h2><p class="idea">'+esc(w.result.idea)+'</p><hr><h4>还要确认什么</h4><p>'+esc(w.result.check)+'</p>'+details('适用范围和可能推翻它的情况','<p>'+esc(w.result.scope)+'</p><p>'+esc(w.result.risk)+'</p>')+'</section>';
+  html+='<section class="reason" id="explanation" aria-live="polite">'+explain()+'</section>';
+  html+='<div class="flex"><small>'+(studio?'原文各自保留，提案不作事实使用。':transfer?'尚未请听众实际试听。':large?'还有 7 份逐件核过，没用来推断。':'两份相同的六月八日回执只用了一次。')+'</small><button data-step="2">'+(studio?'对照短消息':transfer?'怎么看效果 →':large?'为什么排除 →':'看后来的更正 →')+'</button></div></div></div>';
+ }else if(studio){
+  html+='<div class="grid"><section class="box"><h3>两份通知补了哪些信息</h3>'+w.notices.map((v,i)=>'<div class="line"><b>'+sc.refNames[i]+'</b><p class="sub">原消息　'+esc(w.short.trace[i].source)+'</p><div class="clue">'+esc(v)+'</div></div>').join('')+'</section>';
+  html+='<div class="stack"><section class="answer"><span class="label">相同的旧记录和查法</span><h2>从先不判断，到有据可查</h2><p class="idea">短消息版，两位阅读者都没有确定是哪一场预约。补上场馆、日期和取消范围后，合看者确认周四的回执也在周五的取消范围内。</p><hr><h4>判断的边界</h4><p>这里只能判断原预约 X27。后来是否有其他有效预约，需要另行核实。</p></section><button data-step="0">← 回看两条短消息</button></div></div>';
+ }else if(transfer){
+  const cost=w.controls.reduce((a,c)=>a+c.size,0);
+  html+='<div class="grid"><section class="box"><div class="flex"><h3>可以怎样试一次</h3>'+chip('试验建议，尚未执行',true)+'</div>'+row('01　只改变一件事','在台词上用斜线标出停顿。请同一位演员读同一句话，尽量固定语调、音量和前后文，只换停顿位置。')+row('02　借用咖啡盲评的方法','由第三个人给两个版本随机编号，保管对照表。让不知道编号含义的人播放，听众也不知道编剧原意。')+row('03　让听众独立回答','六名听众随机分成两组，每人只听一个版本。先自由写下妹妹的态度，按预先约好的标准归类后再揭晓编号。')+row('04　看什么结果','比较两组中听出怀疑的人数。人数不增加，这次试验就没支持改停顿。六人只能提供线索。')+'</section><div class="stack"><section class="answer"><span class="label">这次多了什么</span><h2>两种想法，一份可试的方案</h2><p class="idea">原版分开读，也提出了好主意。合看把两个办法写进同一项试验，四个依据都能指回原句。</p><hr><h4>额外代价</h4><p>原版两次分读输入 '+num(cost)+' 字节。AI2 加上合看共 '+num(w.size)+' 字节，多约 '+Math.round(100*(w.size/cost-1))+'%。一次案例还不能证明这笔成本长期值得。</p></section><button data-step="1">← 看每个点子从哪来</button></div></div>';
+ }else if(large){
+  html+='<div class="grid"><section class="box"><div class="flex"><h3>同批另外 7 份</h3>'+chip('全部逐件核对')+'</div><p class="sub">点开任一条查看排除理由。找不到原句，或有一条未核对，都会暂停。</p><div class="kit">'+w.screened.map((r,i)=>'<details '+(r.text.includes('YW8')?'open':'')+'><summary>'+esc(r.text)+'</summary><p>'+esc(r.reason)+'</p></details>').join('')+'</div></section><div class="stack"><section class="answer"><span class="label">最容易混在一起的一条</span><h2>另一个场次坏了 3 只</h2><p class="idea">'+esc(w.screened.find(x=>x.text.includes('YW8')).text)+'</p><hr><h4>为什么没扣这 3 只</h4><p>'+esc(w.screened.find(x=>x.text.includes('YW8')).reason)+'</p></section><button data-step="1">← 回到合看依据</button></div></div>';
+ }else{
+  html+='<div class="grid"><section class="box"><h3>后来一起收到两份新通知</h3>'+w.updates.map((c,i)=>'<div class="line"><div class="flex"><h4>通知 0'+(i+1)+'</h4>'+chip(c.verdict==='hold'?'影响原判断':'无关',c.verdict==='hold')+'</div><div class="clue">'+esc(c.quote)+'</div><p>'+esc(c.reason)+'</p></div>').join('')+'</section><div class="stack"><section class="answer stopped"><div class="flex"><span class="label">再次复核</span>'+chip('已暂停')+'</div><h2>东馆开门，预约已注销</h2><p class="idea">原判断依赖那张预约仍然有效。新通知指明 RW37 已单独注销，林雀队不能再靠原回执确认预约资格。</p><hr><h4>暂停的是这条待核想法</h4><p>'+esc(w.result.idea)+'</p></section><button data-step="1">← 查看当时的五处依据</button></div></div>';
+ }
+ const partNames={source:'单份阅读',screen:'逐件补核',joint:'合看','draft-impact':'更正'};
+ if(studio){
+  html+='<div class="strip"><p>默认八段。短消息版 '+w.short.calls+' 轮、输入 '+num(w.short.size)+' 字节。完整版 '+w.calls+' 轮、输入 '+num(w.size)+' 字节，两名初读者和一名合看者。</p><button data-example="0">看九份一起导入 →</button></div>';
+  return html;
+ }
+ html+='<div class="strip"><div><b>AI2 六段回放用了 '+w.calls+' 次阅读，共 '+num(w.size)+' 字节输入</b><p>'+Object.entries(w.parts).map(([k,v])=>partNames[k]+' '+num(v)).join('　·　')+'</p></div><button data-go="1">比较三种查法 →</button></div>';
+ return html;
+}
+function explain(){
+ const sc=scenarios[state.example], r=data.walks[state.example].originals[sc.refKeys[state.ref]];
+ return '<h4>'+sc.refNames[state.ref]+'起了什么作用</h4><p>'+esc(r.reason)+'</p>';
+}
+function compare(){
+ const i=state.case,c=allCases[i],hard=i>=data.cases.length;
+ const modes=hard?newKeys:methodKeys,titles=hard?newTitles:methodTitles;
+ const m=modes[state.method],v=c.methods[m],a=v.action;
+ const seedCaption='每道题都用相同原文，只比较从一份材料出发时看到了什么、引用了什么。';
+ let html=heading('改了查法，多看到什么？',seedCaption,'','单份阅读　/　9 个原情境 + 12 个近似材料情境');
+ html+='<div class="row control"><label class="select"><select aria-label="选择对照情境" id="pick">'+allCases.map((q,j)=>'<option value="'+j+'" '+(j===i?'selected':'')+'>'+String(j+1).padStart(2,'0')+'　'+esc(q.title)+'</option>').join('')+'</select></label>'+sw('method',titles,state.method)+'</div>';
+ const tag=v.missing===null?({skip:'暂不判断',conflict:'指出分歧',propose:'条件性建议'})[a.action]:v.missing?'漏引 '+v.missing+' 份':'指定依据已引齐';
+ html+='<div class="grid"><section class="box"><div class="flex"><h3>从这份资料出发</h3>'+chip(c.kind)+'</div><div class="clue">'+esc(c.seed)+'</div><h4>当时给 AI 看的其他片段</h4>';
+ const keys=Object.keys(v.rows).filter(k=>k!=='C');
+ html+=keys.map(k=>{
+   const used=a.basis&&Object.hasOwn(a.basis,k),extra=!v.rounds[0].includes(k),isP=k.startsWith('P');
+   return '<div class="line"><div class="flex"><span class="mono">'+k+'　'+(isP?'同批新文':'旧文')+(extra?' · 补查':'')+'</span>'+chip(used?'已引用':'看过，未引',!used)+'</div><p>'+esc(v.rows[k].text)+'</p>'+(used?'<p class="sub">'+esc(a.basis[k])+'</p>':'')+'</div>';
+ }).join('');
+ html+=details('这一批还导入了什么',c.peers.map((r,j)=>row('同批新文 '+(j+1),r)).join(''))+'</section>';
+ html+='<div class="stack answer-place"><section class="answer '+(a.action==='conflict'?'stopped':'')+'"><div class="flex"><span class="label">'+titles[state.method]+'</span>'+chip(tag)+'</div><h2>'+(a.action==='skip'?'先不下结论':a.action==='conflict'?'两份通知有分歧':'当时的待核想法')+'</h2><p class="idea">'+esc(a.idea||a.reason)+'</p>';
+ if(v.questions.length)html+='<hr><h4>当时 AI 主动问了什么</h4><p>'+esc(v.questions.join(' '))+'</p>';
+ if(a.check)html+=details('查看范围、反例和查证方法','<p>'+esc(a.scope)+'</p><p>'+esc(a.risk)+'</p><p>'+esc(a.check)+'</p>');
+ html+='<hr><p class="sub">阅读者 '+v.reader+'　·　'+v.rounds.length+' 轮　·　输入 '+num(v.bytes)+' 字节</p></section>';
+ html+='<div class="reason"><h4>这题重点看什么</h4><p>'+esc(c.goal)+'</p>';
+ if(v.missed?.length)html+=v.missed.map(x=>row('没有引到的原文',x)).join('');
+ if(c.title==='西坪借纸'){
+  const f=data.follow,r=f.ideas[1];
+  html+='<div class="line"><h4>换成整批阅读，找回了这句话</h4><p>'+esc(r.idea)+'</p>';
+  html+=details('为什么这次能找到？',row('从改期通知出发',f.bridge)+row('由此找到另一份旧文',r.evidence.N4.text)+row('合看时怎么判断',r.evidence.N4.reason)+row('仍要核实',r.check)+row('另一组东坪资料单独处理',f.ideas[0].idea)+'<p class="sub">另做一次追查。相同的八段起点用 '+num(f.seed_size)+' 字节。整批五个起点加两次合看共 '+f.calls+' 轮，输入 '+num(f.size)+' 字节。保留原测试的漏项。</p>')+'</div>';
+ }
+ html+='</div><aside class="box"><h3>同题对照</h3><table><thead><tr><th>查法</th><th>引齐</th><th>输入字节</th></tr></thead><tbody>';
+ modes.forEach((k,j)=>{
+   const x=c.methods[k];
+   const label=x.missing===null?'观察项':x.missing?'未齐':'已齐';
+   html+='<tr><td>'+(m===k?'● ':'')+titles[j]+'</td><td>'+label+'</td><td>'+num(x.bytes)+'</td></tr>';
+ });
+ html+='</tbody></table><p class="sub">此表只计单个起点的阅读。引齐指预先指定的原文都被引用。即使没引齐，也可能算对答案。</p></aside></div></div>';
+ return html;
+}
+function cards(keys,titles,totals,count,n){
+ return '<div class="metrics">'+keys.map((k,i)=>{
+    const t=totals[k];
+    return '<div class="measure"><h3>'+titles[i]+'</h3><div class="num">'+t.cited+' / '+count+'<small>指定依据引齐</small></div><div class="bar '+(i?'':'origin')+'"><div style="width:'+t.cited/count*100+'%"></div></div><p class="sub">'+n+' 题合计 '+t.calls+' 轮 · '+num(t.input_bytes)+' 字节</p></div>';
+ }).join('')+'</div>';
+}
+function results(){
+ const s=data.selection, a=s.pair, q=s.splits, u=s.order, d=s.stress;
+ const c=data.challenge, z=c.selection;
+ let html=heading('多找到了依据，也还有漏项','新加 12 个情境，每题有 3 份必要原文、5 份近似资料和 7 份无关笔记。先看 AI 实际引了什么。','','开发对照　/　未做独立验收');
+ html+=cards(newKeys,newTitles,c.totals,12,12);
+ html+='<div class="reason"><h4>批量试用先给八段</h4><p>同样最多 640 字符，八段比六段多用约 9% 输入。先读四段再补两段，比直接给八段多跑了 12 轮。题里刚好有八份相关或相似资料，换到更长、更杂的文件，优势可能变小。</p></div>';
+ html+='<div class="strip"><div><b>西坪借纸 · 三种查法都漏了一句</b><p>从原通知出发漏了去哪个门借纸。把五份新文各查一遍再合看，找回了那句。</p></div><button data-miss="1">看怎么找回的 →</button></div>';
+ html+='<div class="duo kit"><section class="box metricbox"><h3>分批方式会改变结果吗？</h3><p class="sub">把同样 12 题各拆成 4 种批次，只测首次找齐原文。每题一共测四次。</p><table><thead><tr><th>查法</th><th>全在旧库</th><th>分批合计</th></tr></thead><tbody>';
+ for(const [k,title] of [['wide_old','AI1 八段'],['fixed','AI2 六段'],['wide','AI2 八段']]){
+   html+='<tr><td>'+title+'</td><td>'+z[k].by_split[0]+' / 12</td><td><b>'+z[k].full+' / 48</b></td></tr>';
+ }
+ html+='</tbody></table><p class="explain">AI1 看不到同时进来的其他新材料。AI2 能看到，但也可能把旧依据挤掉。都用八段时，48 次的总输入从 '+num(z.wide_old.input_bytes)+' 增至 '+num(z.wide.input_bytes)+' 字节。</p></section>';
+ html+='<section class="box"><h3>这次仍有退步</h3>'+row('旧文找齐，从 '+a.ai1_8.old+' / 18 变为 '+a.ai2_8.old+' / 18','另一组 18 次检索，同用八段，AI2 有 '+a.ai2_8.all+' 次集齐新旧三份原文。关注同批资料时，仍有一次丢失了原本可以看到的旧依据。')+row('引用齐全不等于推理正确','这些数字统计指定原文是否都出现，或是否都被引用。判断是否合理、是否真的省时间，仍需另外验证。')+'</section></div>';
+ html+='<div class="kit"><h3>较早的 9 个情境</h3><p class="sub">另三名阅读者。前 6 题检查引用，后 3 题分别观察冲突、缺证和无关材料。这一组当时只测到六段。</p></div>';
+ html+=cards(methodKeys,methodTitles,data.totals,6,9);
+ html+='<div class="reason"><h4>这组主动补查没有增加引齐的题数</h4><p>AI2 两种查法在这 6 题都引齐了。允许主动补查后，9 题总输入多约 71%。保留补查选项。整批补核与合看的成本另算。</p></div>';
+ const stats=[
+  ['两份旧文和另一份新文都找齐',a.ai1_6.all,a.ai2_6_plus.all,18],
+  ['同一组里，两份旧文都保住',a.ai1_6.old,a.ai2_6_plus.old,18],
+  ['4 个情境各拆成 4 种批次',q.ai1_6.all,q.ai2_6_plus.all,16],
+  ['自然馆通知换序和拆批',u.ai1.all,u.ai2.all,48]
+ ];
+ html+='<div class="duo kit"><section class="box metricbox"><h3>找齐原文的次数</h3><p class="sub">只比较查找，每次给两版相同的六段上限。</p><table><thead><tr><th>检索情境</th><th>AI1</th><th>AI2</th></tr></thead><tbody>'+stats.map(([t,o,n,m])=>'<tr><td>'+t+'</td><td>'+o+' / '+m+'</td><td><b>'+n+' / '+m+'</b></td></tr>').join('')+'</tbody></table><p class="explain">18 次中仍有 6 次没找齐。简单放开同批搜索时，旧文齐全次数一度降到 '+a.ai2_6.old+' 次。为相似材料保留不同版本后回到 '+a.ai2_6_plus.old+' 次，本地搜索从 '+a.ai1_6.calls+' 次增至 '+a.ai2_6_plus.calls+' 次。</p>'+details('一个日期不同，能挑出来吗？','<p>8 份模板中轮换日期例外，直接混查找到 '+d['日期8'].ai2_6+' / 8，优先保留差异后为 '+d['日期8'].ai2_6_plus+' / 8。模板用于开发调试，结果不能外推。</p>')+'</section>';
+ html+='<section class="box"><h3>什么还没解决</h3>'+row('这些题不能代表日常资料库','每组三名阅读者轮换查法，每一格只生成一次。材料全是虚构的，换序和拆批也没有增加独立题数。')+row('找到引文，仍可能理解错','程序能对回原句和版本，原文是否真能推出结论还需要人复核。长文未读全或补核次数不足时会搁置。')+row('以前的误停问题还在','AI1 混合资料回放里，8 个关键更正漏了 1 个。旧的已审判断复核流程仍只恢复了 3 / 20 份无关变更。本轮没有修改正式审批。')+'</section></div>';
+ html+='<div class="strip"><p>统计输入为阅读请求的 UTF-8 字节，包含重复发送的部分。没有折算成费用、时间或模型词数。</p><button data-go="0">回到联想过程 →</button></div>';
+ return html;
+}
+function draw(){
+ document.querySelectorAll('[data-nav]').forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.nav)===state.nav)));
+ main.innerHTML=[walk,compare,results][state.nav]();
+}
+document.addEventListener('click',event=>{
+ const b=event.target.closest('button');
+ if(!b)return;
+ let key=Object.keys(b.dataset)[0],id=Number(b.dataset[key]);
+ if(key==='go')key='nav';
+ if(key==='miss'){
+   state.nav=1;state.case=allCases.findIndex(c=>c.title==='西坪借纸');state.method=1;
+   draw();document.getElementById('pick').focus({preventScroll:true});window.scrollTo(0,0);return;
+ }
+ if(key==='ref'){
+   state.ref=id;
+   document.querySelectorAll('[data-ref]').forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.ref)===id)));
+   document.getElementById('explanation').innerHTML=explain();
+   if(innerWidth<=740)b.scrollIntoView({block:'nearest'});
+   return;
+ }
+ if(!['nav','step','method','example'].includes(key))return;
+ state[key]=id;
+ if(key==='example'){state.step=1;state.ref=1;}
+ draw();
+ const next=document.querySelector('[data-'+key+'="'+id+'"]');
+ if(next) next.focus({preventScroll:true});
+ if(key!=='method')window.scrollTo(0,0);
+});
+main.addEventListener('change',e=>{
+ if(e.target.id==='pick'){
+   state.case=+e.target.value;draw();document.getElementById('pick').focus({preventScroll:true});
+ }
+});
+draw();
+</script>
+</body>
+</html>

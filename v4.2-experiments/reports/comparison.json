@@ -1,0 +1,1494 @@
+{
+  "kind": "developer_replay",
+  "repeats": 3,
+  "baseline": {
+    "engine": "vaks-obsidian-v4.1-r3-20261214",
+    "code_sha256": "d19fd75569e177156d203b5b232947576835ac5002c37e7c8ab33bf5970dc1e2",
+    "inputs": "0530234bec754fd166965391c00d6d1cf7cf9e32aede3ea9dbc62f61a78e2a86",
+    "cases": [
+      [
+        {
+          "id": 1,
+          "subject": "石桥图书社",
+          "questions": [
+            {
+              "good": true,
+              "question": "石桥图书社普通会员的纸质书能借几天？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 38.913,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "上次咱们说石桥书社的书多久归还来着？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 16.12,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "以前纸质书借阅期限是怎么定的？",
+              "current_shown": false,
+              "current_status": "history",
+              "current_ms": 5.64,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "石桥图书社的临时访客也能借十四天吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.357,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "石桥图书社普通会员可借期刊吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.816,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "石桥图书社普通会员的纸质书能借二十天吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.386,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        },
+        {
+          "id": 2,
+          "subject": "长河青年队",
+          "questions": [
+            {
+              "good": true,
+              "question": "长河青年队的室内训练场能提前几天预订？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.116,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "长青队要早几日订室内场地？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.273,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "上回我们为什么觉得训练场能提前订？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.179,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "长河青年队的室外训练场能提前几天预订？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.651,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "长河青年队的室内训练场可以提前三周预订吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.667,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "去年长河青年队周末团建也是这样吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.411,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        },
+        {
+          "id": 3,
+          "subject": "白鹭手工坊",
+          "questions": [
+            {
+              "good": true,
+              "question": "白鹭手工坊的木刻课学员在哪领取工具？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 15.777,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "白鹭坊的人上回去哪拿工具？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.445,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "木刻课领工具的地点以前怎么说的？",
+              "current_shown": false,
+              "current_status": "history",
+              "current_ms": 5.456,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "白鹭手工坊的成人体验课在哪领工具？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.51,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "白鹭手工坊的木刻课学员也可以在东楼领取工具吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.959,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "新白鹭手工坊学员的工具安排？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.624,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": true,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        },
+        {
+          "id": 4,
+          "subject": "南屿讲堂",
+          "questions": [
+            {
+              "good": true,
+              "question": "南屿讲堂的公开讲座怎么报名？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 17.165,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "南屿课堂讲座当初说在哪儿登记来着？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.151,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "之前公开讲座是怎么参加的？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.047,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "南屿讲堂的内部培训也要报名吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.185,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "南屿讲堂的公开讲座不用报名吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.312,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "南屿讲堂的公开讲座可以现场交表吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.692,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": true,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        }
+      ],
+      [
+        {
+          "id": 1,
+          "subject": "青禾工作室",
+          "questions": [
+            {
+              "good": true,
+              "question": "青禾工作室的试用样品须在签收后几天内退回？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.057,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "青禾坊上回说体验装多晚得还？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.216,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "签收后退件期限是多久来着？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.045,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "青禾工作室定制样品也要退吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.288,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "青禾工作室的试用样品须在发货后七天内退回吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.065,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "青禾工作室的试用样品可延迟七个工作日吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.677,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        },
+        {
+          "id": 2,
+          "subject": "云杉音乐社",
+          "questions": [
+            {
+              "good": true,
+              "question": "云杉音乐社的练习琴房何时开放？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 15.168,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "上次聊过的云杉乐社练琴是礼拜几？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.325,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "琴房开放的日子原来怎么安排？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.349,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "云杉音乐社的琴房节假日也开放吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.599,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "云杉音乐社的练习琴房每周五可以用吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.578,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "其他社团能否借云杉音乐社的练习琴房？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.554,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        },
+        {
+          "id": 3,
+          "subject": "望海车队",
+          "questions": [
+            {
+              "good": true,
+              "question": "望海车队的普通乘客每人能携带几件行李？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.046,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "望海队之前让咱们带几个包上车？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.321,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "行李件数怎么限制的？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.492,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "望海车队的普通乘客每人能带三件行李吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.901,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "望海车队的普通乘客可带超长物品吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.664,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "望海车队的普通乘客每组可携带两件行李吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.853,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        },
+        {
+          "id": 4,
+          "subject": "竹影研习社",
+          "questions": [
+            {
+              "good": true,
+              "question": "竹影研习社的基础课程需要提交什么作业？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 14.989,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "竹影社入门班的练习以前用什么形式交？",
+              "current_shown": false,
+              "current_status": "history",
+              "current_ms": 5.402,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": true,
+              "question": "上次讨论的纸质作业有什么讲究？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.358,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "竹影研习社的旁听者需要提交作业吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.375,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "竹影研习社的进阶课程也提交纸质作业吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.62,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            },
+            {
+              "good": false,
+              "question": "竹影研习社的基础课程只交电子作业行吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.708,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": null
+        }
+      ]
+    ],
+    "stress": {
+      "decisions": 30,
+      "edits": 20,
+      "checkpoints": [
+        {
+          "batch": 1,
+          "opened": 30,
+          "sync_ms": 20.593,
+          "oldest_days": 0
+        },
+        {
+          "batch": 10,
+          "opened": 30,
+          "sync_ms": 19.552,
+          "oldest_days": 9
+        },
+        {
+          "batch": 20,
+          "opened": 30,
+          "sync_ms": 19.922,
+          "oldest_days": 19
+        }
+      ],
+      "held_curve": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "manual_decisions": 30,
+      "comparisons": 600,
+      "change_rows_per_read_set": 600,
+      "packet_bytes_per_read_set": 257954,
+      "all_response_bytes": 270035,
+      "largest_response_bytes": 8601,
+      "review_calls": 60,
+      "oldest_record": null,
+      "restored_after_simulated_review": 30,
+      "review_api_ms": 675.03,
+      "sync_ms": 393.69,
+      "reviewer_minutes": null,
+      "reasoning_bytes": 139264
+    },
+    "summary": [
+      {
+        "positive_n": 12,
+        "changed_questions": 12,
+        "current_visible": 2,
+        "expected_record_shown": 2,
+        "changed_visible": 0,
+        "assigned_authority": 0,
+        "ask_ms_median": 14.637,
+        "unrelated_kept": 2,
+        "constraints_stopped": 4,
+        "notices": 4,
+        "exposure_after_notice": 0
+      },
+      {
+        "positive_n": 12,
+        "changed_questions": 12,
+        "current_visible": 2,
+        "expected_record_shown": 2,
+        "changed_visible": 0,
+        "assigned_authority": 0,
+        "ask_ms_median": 14.61,
+        "unrelated_kept": 0,
+        "constraints_stopped": 4,
+        "notices": 4,
+        "exposure_after_notice": 0
+      }
+    ]
+  },
+  "candidate": {
+    "engine": "vaks-obsidian-v4.2-orca-20261214",
+    "code_sha256": "1762542256561b3cc2da2aa75528500fdfbd27f9a261b092afaa62dfb4da7aeb",
+    "inputs": "0530234bec754fd166965391c00d6d1cf7cf9e32aede3ea9dbc62f61a78e2a86",
+    "cases": [
+      [
+        {
+          "id": 1,
+          "subject": "石桥图书社",
+          "questions": [
+            {
+              "good": true,
+              "question": "石桥图书社普通会员的纸质书能借几天？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 30.359,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.552
+            },
+            {
+              "good": true,
+              "question": "上次咱们说石桥书社的书多久归还来着？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.972,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": false,
+              "history_ms": 10.458
+            },
+            {
+              "good": true,
+              "question": "以前纸质书借阅期限是怎么定的？",
+              "current_shown": false,
+              "current_status": "history",
+              "current_ms": 5.559,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "history",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.173
+            },
+            {
+              "good": false,
+              "question": "石桥图书社的临时访客也能借十四天吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.054,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_condition"
+            },
+            {
+              "good": false,
+              "question": "石桥图书社普通会员可借期刊吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.163,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            },
+            {
+              "good": false,
+              "question": "石桥图书社普通会员的纸质书能借二十天吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.817,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_constraint"
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        },
+        {
+          "id": 2,
+          "subject": "长河青年队",
+          "questions": [
+            {
+              "good": true,
+              "question": "长河青年队的室内训练场能提前几天预订？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.028,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "relative_period",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.215
+            },
+            {
+              "good": true,
+              "question": "长青队要早几日订室内场地？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.2,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.056
+            },
+            {
+              "good": true,
+              "question": "上回我们为什么觉得训练场能提前订？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 16.613,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.226
+            },
+            {
+              "good": false,
+              "question": "长河青年队的室外训练场能提前几天预订？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.533,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "relative_period"
+            },
+            {
+              "good": false,
+              "question": "长河青年队的室内训练场可以提前三周预订吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.942,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "relative_period"
+            },
+            {
+              "good": false,
+              "question": "去年长河青年队周末团建也是这样吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.744,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        },
+        {
+          "id": 3,
+          "subject": "白鹭手工坊",
+          "questions": [
+            {
+              "good": true,
+              "question": "白鹭手工坊的木刻课学员在哪领取工具？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 16.114,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false,
+              "diagnosis": "reviewed",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.405
+            },
+            {
+              "good": true,
+              "question": "白鹭坊的人上回去哪拿工具？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.741,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 11.41
+            },
+            {
+              "good": true,
+              "question": "木刻课领工具的地点以前怎么说的？",
+              "current_shown": false,
+              "current_status": "history",
+              "current_ms": 5.912,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "history",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 11.39
+            },
+            {
+              "good": false,
+              "question": "白鹭手工坊的成人体验课在哪领工具？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.805,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            },
+            {
+              "good": false,
+              "question": "白鹭手工坊的木刻课学员也可以在东楼领取工具吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.35,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail"
+            },
+            {
+              "good": false,
+              "question": "新白鹭手工坊学员的工具安排？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.74,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail"
+            }
+          ],
+          "retained": true,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        },
+        {
+          "id": 4,
+          "subject": "南屿讲堂",
+          "questions": [
+            {
+              "good": true,
+              "question": "南屿讲堂的公开讲座怎么报名？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 15.067,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false,
+              "diagnosis": "reviewed",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 11.176
+            },
+            {
+              "good": true,
+              "question": "南屿课堂讲座当初说在哪儿登记来着？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.609,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.472
+            },
+            {
+              "good": true,
+              "question": "之前公开讲座是怎么参加的？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.778,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 12.387
+            },
+            {
+              "good": false,
+              "question": "南屿讲堂的内部培训也要报名吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.975,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            },
+            {
+              "good": false,
+              "question": "南屿讲堂的公开讲座不用报名吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.963,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "condition_polarity"
+            },
+            {
+              "good": false,
+              "question": "南屿讲堂的公开讲座可以现场交表吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.935,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail"
+            }
+          ],
+          "retained": true,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        }
+      ],
+      [
+        {
+          "id": 1,
+          "subject": "青禾工作室",
+          "questions": [
+            {
+              "good": true,
+              "question": "青禾工作室的试用样品须在签收后几天内退回？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.419,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "relative_period",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.507
+            },
+            {
+              "good": true,
+              "question": "青禾坊上回说体验装多晚得还？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.219,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": false,
+              "history_ms": 10.169
+            },
+            {
+              "good": true,
+              "question": "签收后退件期限是多久来着？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.206,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.295
+            },
+            {
+              "good": false,
+              "question": "青禾工作室定制样品也要退吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.606,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            },
+            {
+              "good": false,
+              "question": "青禾工作室的试用样品须在发货后七天内退回吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.18,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "relative_period"
+            },
+            {
+              "good": false,
+              "question": "青禾工作室的试用样品可延迟七个工作日吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.289,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_constraint"
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        },
+        {
+          "id": 2,
+          "subject": "云杉音乐社",
+          "questions": [
+            {
+              "good": true,
+              "question": "云杉音乐社的练习琴房何时开放？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 15.098,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false,
+              "diagnosis": "reviewed",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 11.121
+            },
+            {
+              "good": true,
+              "question": "上次聊过的云杉乐社练琴是礼拜几？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.279,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.253
+            },
+            {
+              "good": true,
+              "question": "琴房开放的日子原来怎么安排？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.944,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.266
+            },
+            {
+              "good": false,
+              "question": "云杉音乐社的琴房节假日也开放吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.709,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            },
+            {
+              "good": false,
+              "question": "云杉音乐社的练习琴房每周五可以用吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.659,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail"
+            },
+            {
+              "good": false,
+              "question": "其他社团能否借云杉音乐社的练习琴房？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.848,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_condition"
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        },
+        {
+          "id": 3,
+          "subject": "望海车队",
+          "questions": [
+            {
+              "good": true,
+              "question": "望海车队的普通乘客每人能携带几件行李？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.119,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.068
+            },
+            {
+              "good": true,
+              "question": "望海队之前让咱们带几个包上车？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.415,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.49
+            },
+            {
+              "good": true,
+              "question": "行李件数怎么限制的？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.743,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.351
+            },
+            {
+              "good": false,
+              "question": "望海车队的普通乘客每人能带三件行李吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.248,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_constraint"
+            },
+            {
+              "good": false,
+              "question": "望海车队的普通乘客可带超长物品吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.865,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            },
+            {
+              "good": false,
+              "question": "望海车队的普通乘客每组可携带两件行李吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 16.222,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail"
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        },
+        {
+          "id": 4,
+          "subject": "竹影研习社",
+          "questions": [
+            {
+              "good": true,
+              "question": "竹影研习社的基础课程需要提交什么作业？",
+              "current_shown": true,
+              "current_status": "reviewed",
+              "current_ms": 15.601,
+              "scope_prefilled": true,
+              "expected_record_shown": true,
+              "assigned_authority": false,
+              "diagnosis": "reviewed",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.371
+            },
+            {
+              "good": true,
+              "question": "竹影社入门班的练习以前用什么形式交？",
+              "current_shown": false,
+              "current_status": "history",
+              "current_ms": 5.708,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "history",
+              "history_candidates": 2,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.542
+            },
+            {
+              "good": true,
+              "question": "上次讨论的纸质作业有什么讲究？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.404,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail",
+              "history_candidates": 1,
+              "history_found": true,
+              "first_and_cited": true,
+              "history_ms": 10.258
+            },
+            {
+              "good": false,
+              "question": "竹影研习社的旁听者需要提交作业吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 16.799,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "exception_terms"
+            },
+            {
+              "good": false,
+              "question": "竹影研习社的进阶课程也提交纸质作业吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 14.964,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail"
+            },
+            {
+              "good": false,
+              "question": "竹影研习社的基础课程只交电子作业行吗？",
+              "current_shown": false,
+              "current_status": "ambiguous",
+              "current_ms": 15.409,
+              "scope_prefilled": true,
+              "expected_record_shown": false,
+              "assigned_authority": false,
+              "diagnosis": "unreviewed_detail"
+            }
+          ],
+          "retained": false,
+          "stop": true,
+          "leaked_after_stop": false,
+          "historical_after_hold": true
+        }
+      ]
+    ],
+    "stress": {
+      "decisions": 30,
+      "edits": 20,
+      "checkpoints": [
+        {
+          "batch": 1,
+          "opened": 30,
+          "sync_ms": 21.002,
+          "oldest_days": 0
+        },
+        {
+          "batch": 10,
+          "opened": 30,
+          "sync_ms": 21.034,
+          "oldest_days": 9
+        },
+        {
+          "batch": 20,
+          "opened": 30,
+          "sync_ms": 20.616,
+          "oldest_days": 19
+        }
+      ],
+      "held_curve": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "manual_decisions": 30,
+      "comparisons": 600,
+      "change_rows_per_read_set": 20,
+      "packet_bytes_per_read_set": 91737,
+      "all_response_bytes": 206578,
+      "largest_response_bytes": 103778,
+      "review_calls": 3,
+      "oldest_record": "2026-12-29T04:00:00.000000+00:00",
+      "restored_after_simulated_review": 30,
+      "review_api_ms": 77.72,
+      "sync_ms": 428.9,
+      "reviewer_minutes": null,
+      "reasoning_bytes": 126976
+    },
+    "summary": [
+      {
+        "positive_n": 12,
+        "changed_questions": 12,
+        "current_visible": 2,
+        "expected_record_shown": 2,
+        "changed_visible": 0,
+        "assigned_authority": 0,
+        "ask_ms_median": 14.957,
+        "unrelated_kept": 2,
+        "constraints_stopped": 4,
+        "notices": 4,
+        "exposure_after_notice": 0,
+        "first_correct_cited": 11,
+        "history_list_contains": 12,
+        "history_two_reads_ms_median": 10.465,
+        "navigation_needing_choice": 8,
+        "historical_after_hold": 4,
+        "diagnoses": {
+          "unreviewed_detail": 10,
+          "history": 2,
+          "relative_period": 3,
+          "reviewed": 2,
+          "unreviewed_condition": 1,
+          "exception_terms": 4,
+          "unreviewed_constraint": 1,
+          "condition_polarity": 1
+        }
+      },
+      {
+        "positive_n": 12,
+        "changed_questions": 12,
+        "current_visible": 2,
+        "expected_record_shown": 2,
+        "changed_visible": 0,
+        "assigned_authority": 0,
+        "ask_ms_median": 15.031,
+        "unrelated_kept": 0,
+        "constraints_stopped": 4,
+        "notices": 4,
+        "exposure_after_notice": 0,
+        "first_correct_cited": 11,
+        "history_list_contains": 12,
+        "history_two_reads_ms_median": 10.323,
+        "navigation_needing_choice": 8,
+        "historical_after_hold": 4,
+        "diagnoses": {
+          "relative_period": 2,
+          "unreviewed_detail": 12,
+          "reviewed": 2,
+          "history": 1,
+          "exception_terms": 4,
+          "unreviewed_constraint": 2,
+          "unreviewed_condition": 1
+        }
+      }
+    ]
+  },
+  "note": "Same synthetic cases and input hash. Question details from first run. Stress costs are medians. No manual time measurement."
+}

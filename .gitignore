@@ -1,0 +1,27 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Runtime state & local databases
+run/
+*.db
+*.sqlite
+*.sqlite*
+
+# OS & editor clutter
+.DS_Store
+.obsidian/
+.env*
+
+# Undisclosed evaluation, private samples & raw real-model delivery receipts
+acceptance/
+holdout*/
+qa*/
+*交付/
+data/snapshot
+models/
+study/

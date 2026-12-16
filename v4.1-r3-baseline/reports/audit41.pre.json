@@ -1,0 +1,616 @@
+{
+  "protocol_sha256": "8910556e479000e0d98fd8eccbc0ee1e623370b2ffedcaa78a24762117e6c599",
+  "script_sha256": "064ff35cd324ec486268e4d9d4b5bddd851534d523a2af4939357d24359952ea",
+  "engine_before": "8bc00d47d98da28c18024ef98b946deeeb513962f1baf50f0e8108b4f76da5f9",
+  "engine_after": "8bc00d47d98da28c18024ef98b946deeeb513962f1baf50f0e8108b4f76da5f9",
+  "results": {
+    "U1": {
+      "steps": [
+        {
+          "ask": "suspended",
+          "shown": false,
+          "evidence": [],
+          "book": "suspended",
+          "book_shown": false,
+          "roots": 0,
+          "reason": "review_change",
+          "branches": [],
+          "child": false,
+          "affected": 2,
+          "proposed": 0
+        },
+        {
+          "ask": "suspended",
+          "shown": false,
+          "evidence": [],
+          "book": "suspended",
+          "book_shown": false,
+          "roots": 0,
+          "reason": "review_change",
+          "branches": [],
+          "child": false,
+          "affected": 0,
+          "proposed": 0
+        },
+        {
+          "ask": "suspended",
+          "shown": false,
+          "evidence": [],
+          "book": "suspended",
+          "book_shown": false,
+          "roots": 0,
+          "reason": "review_change",
+          "branches": [],
+          "child": false,
+          "affected": 0,
+          "proposed": 0
+        },
+        {
+          "ask": "suspended",
+          "shown": false,
+          "evidence": [],
+          "book": "suspended",
+          "book_shown": false,
+          "roots": 0,
+          "reason": "review_change",
+          "branches": [],
+          "child": false,
+          "affected": 0,
+          "proposed": 0
+        }
+      ],
+      "stale_rejected": "复核内容或版本已变化",
+      "manual": {
+        "approved": true,
+        "current": true,
+        "check": {
+          "ask": "reviewed",
+          "shown": true,
+          "evidence": [
+            "a.md",
+            "b.md",
+            "c.md"
+          ],
+          "id_matches": false,
+          "caveat": true,
+          "statement": "月棠剧社春灯公演鹤声组本团演员进场可免带纸质通行证。",
+          "book": "reviewed",
+          "book_shown": true,
+          "roots": 3,
+          "reason": "replaced",
+          "branches": [],
+          "child": false
+        }
+      }
+    },
+    "U2": {
+      "steps": [
+        {
+          "ask": "reviewed",
+          "shown": true,
+          "evidence": [
+            "a.md",
+            "b.md",
+            "c.md"
+          ],
+          "id_matches": true,
+          "caveat": true,
+          "statement": "月棠剧社春灯公演鹤声组本团演员进场可免带纸质通行证。",
+          "book": "reviewed",
+          "book_shown": true,
+          "roots": 3,
+          "reason": "supported",
+          "branches": [
+            0,
+            1
+          ],
+          "child": true,
+          "affected": 0,
+          "proposed": 0
+        }
+      ],
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "U3": {
+      "steps": [
+        {
+          "ask": "reviewed",
+          "shown": true,
+          "evidence": [
+            "a.md",
+            "b.md",
+            "c.md"
+          ],
+          "id_matches": true,
+          "caveat": true,
+          "statement": "月棠剧社春灯公演鹤声组本团演员进场可免带纸质通行证。",
+          "book": "reviewed",
+          "book_shown": true,
+          "roots": 3,
+          "reason": "supported",
+          "branches": [
+            0,
+            1
+          ],
+          "child": true,
+          "affected": 0,
+          "proposed": 0
+        }
+      ],
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "P1": {
+      "steps": [
+        {
+          "kept": false,
+          "refresh": true,
+          "triggers": []
+        },
+        {
+          "kept": false,
+          "refresh": true,
+          "triggers": []
+        },
+        {
+          "kept": false,
+          "refresh": true,
+          "triggers": []
+        }
+      ],
+      "stale_rejected": "提案已变化"
+    },
+    "P2": {
+      "steps": [
+        {
+          "kept": false,
+          "refresh": true,
+          "triggers": [
+            "b.md"
+          ]
+        }
+      ],
+      "stale_rejected": "missing source or stale content hash"
+    },
+    "H1": {
+      "prior": null,
+      "final": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "H2": {
+      "prior": null,
+      "final": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 0
+      },
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "H3": {
+      "prior": null,
+      "final": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 0
+      },
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "H4": {
+      "prior": null,
+      "final": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "H5": {
+      "prior": null,
+      "final": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "H6": {
+      "prior": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 0
+      },
+      "final": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 0,
+        "proposed": 1
+      },
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "H7": {
+      "prior": null,
+      "final": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "stale_rejected": "复核内容或版本已变化"
+    },
+    "M1": {
+      "after": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "stale_rejected": "缺件、范围不符、失效或草稿",
+      "manual": {
+        "approved": true,
+        "current": true,
+        "check": {
+          "ask": "reviewed",
+          "shown": true,
+          "evidence": [
+            "a.md",
+            "c.md",
+            "moved.md"
+          ],
+          "id_matches": false,
+          "caveat": true,
+          "statement": "月棠剧社春灯公演鹤声组本团演员进场可免带纸质通行证。",
+          "book": "reviewed",
+          "book_shown": true,
+          "roots": 3,
+          "reason": "replaced",
+          "branches": [],
+          "child": false
+        }
+      }
+    },
+    "M2": {
+      "after": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "stale_rejected": "missing source or stale content hash",
+      "manual": {
+        "approved": true,
+        "current": true,
+        "check": {
+          "ask": "reviewed",
+          "shown": true,
+          "evidence": [
+            "a.md",
+            "b.md"
+          ],
+          "id_matches": false,
+          "caveat": true,
+          "statement": "月棠剧社春灯公演鹤声组本团演员进场可免带纸质通行证。",
+          "book": "reviewed",
+          "book_shown": true,
+          "roots": 2,
+          "reason": "replaced",
+          "branches": [],
+          "child": false
+        }
+      }
+    },
+    "W1": {
+      "after": {
+        "ask": "reviewed",
+        "shown": true,
+        "evidence": [
+          "c.md"
+        ],
+        "id_matches": true,
+        "caveat": true,
+        "statement": "月棠剧社春灯公演鹤声组本团演员进场可免带纸质通行证。",
+        "book": "reviewed",
+        "book_shown": true,
+        "roots": 1,
+        "reason": "supported",
+        "branches": [
+          1
+        ],
+        "child": false
+      },
+      "stale_rejected": "已停用的重叠原文"
+    },
+    "W2": {
+      "after": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "missing_dependency",
+        "branches": [],
+        "child": false
+      },
+      "stale_rejected": "已停用的重叠原文",
+      "added": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 0
+      },
+      "removed": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 0,
+        "proposed": 0
+      },
+      "retry": {
+        "error": "已停用的重叠原文"
+      }
+    },
+    "X1": {
+      "before": "目录已变化，请先同步",
+      "injected": true,
+      "during": "资料已变化，请先用 flow sync 同步",
+      "failed_read": {
+        "ask": "sync_required",
+        "shown": false,
+        "evidence": [],
+        "book": "blocked",
+        "book_shown": false,
+        "book_reason": "资料已变化，请先用 flow sync 同步"
+      },
+      "retried": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "after": "复核内容或版本已变化"
+    },
+    "X2": {
+      "first": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 2,
+        "proposed": 1
+      },
+      "second": {
+        "ask": "suspended",
+        "shown": false,
+        "evidence": [],
+        "book": "suspended",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "review_change",
+        "branches": [],
+        "child": false,
+        "affected": 0,
+        "proposed": 0
+      },
+      "stale_rejected": "复核内容或版本已变化",
+      "manual": {
+        "approved": true,
+        "current": true,
+        "check": {
+          "ask": "reviewed",
+          "shown": true,
+          "evidence": [
+            "new.md"
+          ],
+          "id_matches": false,
+          "caveat": true,
+          "statement": "月棠剧社春灯公演鹤声组本团演员仍须出示纸质通行证。",
+          "book": "reviewed",
+          "book_shown": true,
+          "roots": 1,
+          "reason": "replaced",
+          "branches": [],
+          "child": false
+        }
+      }
+    },
+    "Q1": {
+      "correct": {
+        "ask": "reviewed",
+        "shown": true,
+        "evidence": [
+          "a.md",
+          "b.md",
+          "c.md"
+        ],
+        "id_matches": true,
+        "caveat": true,
+        "statement": "月棠剧社春灯公演鹤声组本团演员进场可免带纸质通行证。",
+        "book": "reviewed",
+        "book_shown": true,
+        "roots": 3,
+        "reason": "supported",
+        "branches": [
+          0,
+          1
+        ],
+        "child": true
+      },
+      "no_selection": {
+        "ask": "scope_required",
+        "shown": false,
+        "evidence": [],
+        "book": "scope_required",
+        "book_shown": false,
+        "roots": 0,
+        "reason": "supported",
+        "branches": [
+          0,
+          1
+        ],
+        "child": true
+      },
+      "cases": {
+        "literal": {
+          "ask": "ambiguous",
+          "shown": false,
+          "evidence": [],
+          "book": "ambiguous",
+          "book_shown": false,
+          "roots": 0
+        },
+        "family": {
+          "ask": "ambiguous",
+          "shown": false,
+          "evidence": [],
+          "book": "ambiguous",
+          "book_shown": false,
+          "roots": 0
+        },
+        "guest": {
+          "ask": "ambiguous",
+          "shown": false,
+          "evidence": [],
+          "book": "ambiguous",
+          "book_shown": false,
+          "roots": 0
+        },
+        "relative": {
+          "ask": "ambiguous",
+          "shown": false,
+          "evidence": [],
+          "book": "ambiguous",
+          "book_shown": false,
+          "roots": 0
+        },
+        "relative2": {
+          "ask": "ambiguous",
+          "shown": false,
+          "evidence": [],
+          "book": "ambiguous",
+          "book_shown": false,
+          "roots": 0
+        },
+        "other_show": {
+          "ask": "ambiguous",
+          "shown": false,
+          "evidence": [],
+          "book": "ambiguous",
+          "book_shown": false,
+          "roots": 0
+        },
+        "quote": {
+          "ask": "quote",
+          "shown": false,
+          "evidence": [],
+          "book": "explicit_scope",
+          "book_shown": false,
+          "roots": 0
+        }
+      }
+    }
+  }
+}

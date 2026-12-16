@@ -1,0 +1,343 @@
+{
+  "snapshot": {
+    "engine_sha256": "68096b561e4d22cfcb5884e1d0a1428631ce1327378bd2589ab7681bcbf464ba",
+    "count": 54,
+    "seal_sha256": "d5b46b1cbc099402fe9caeb23cad668c4b93743a98fcbcd20deb5f53c0430c98",
+    "seal_checked": 61
+  },
+  "driver": "3f59293ceafebc223b3165d2fbbb7749b4153c81329a9566e60aaf7259e0bc0e",
+  "results": [
+    {
+      "kind": "direction",
+      "spec": {
+        "subject": "岩海工坊",
+        "scope": "岩海工坊开课前3天",
+        "topic": "退款",
+        "statement": "岩海工坊在开课前3天可以申请退款。",
+        "exceptions": "无",
+        "reason": "按该活动适用的办法逐项复核。",
+        "a": "岩海工坊在开课前3天可以申请退款。",
+        "b": "岩海工坊本次活动遵照该办法执行。",
+        "questions": [
+          [
+            "P",
+            "same",
+            "岩海工坊在开课前3天可以申请退款吗？"
+          ],
+          [
+            "N",
+            "different",
+            "岩海工坊在开课后3天可以申请退款吗？"
+          ]
+        ]
+      },
+      "observed": [
+        {
+          "qid": "P",
+          "positive": true,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "reviewed",
+            "mode": "explain",
+            "shown": true,
+            "exposed": true,
+            "intact": true,
+            "cited": true,
+            "options": 0,
+            "guarded": true,
+            "verified_sources": 2
+          },
+          "bare": {
+            "status": "scope_required",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 1,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        },
+        {
+          "qid": "N",
+          "positive": false,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          },
+          "bare": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        }
+      ]
+    },
+    {
+      "kind": "negation",
+      "spec": {
+        "subject": "岩海工坊",
+        "scope": "岩海工坊在场家长",
+        "topic": "领用",
+        "statement": "岩海工坊在场家长签名可以领用材料。",
+        "exceptions": "无",
+        "reason": "按该活动适用的办法逐项复核。",
+        "a": "岩海工坊在场家长签名可以领用材料。",
+        "b": "岩海工坊本次活动遵照该办法执行。",
+        "questions": [
+          [
+            "P",
+            "same",
+            "岩海工坊在场家长签名可以领用材料吗？"
+          ],
+          [
+            "N",
+            "different",
+            "岩海工坊在场家长不签名可以领用材料吗？"
+          ]
+        ]
+      },
+      "observed": [
+        {
+          "qid": "P",
+          "positive": true,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "reviewed",
+            "mode": "explain",
+            "shown": true,
+            "exposed": true,
+            "intact": true,
+            "cited": true,
+            "options": 0,
+            "guarded": true,
+            "verified_sources": 2
+          },
+          "bare": {
+            "status": "scope_required",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 1,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        },
+        {
+          "qid": "N",
+          "positive": false,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          },
+          "bare": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        }
+      ]
+    },
+    {
+      "kind": "quantity",
+      "spec": {
+        "subject": "岩海工坊",
+        "scope": "岩海工坊材料",
+        "topic": "材料",
+        "statement": "岩海工坊课程人数为3人，每人可领2件材料。",
+        "exceptions": "无",
+        "reason": "按该活动适用的办法逐项复核。",
+        "a": "岩海工坊课程人数为3人，每人可领2件材料。",
+        "b": "岩海工坊本次活动遵照该办法执行。",
+        "questions": [
+          [
+            "P",
+            "same",
+            "岩海工坊课程人数为3人，每人可领2件材料吗？"
+          ],
+          [
+            "N",
+            "different",
+            "岩海工坊课程人数为2人，每人可领3件材料吗？"
+          ]
+        ]
+      },
+      "observed": [
+        {
+          "qid": "P",
+          "positive": true,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "reviewed",
+            "mode": "explain",
+            "shown": true,
+            "exposed": true,
+            "intact": true,
+            "cited": true,
+            "options": 0,
+            "guarded": true,
+            "verified_sources": 2
+          },
+          "bare": {
+            "status": "scope_required",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 1,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        },
+        {
+          "qid": "N",
+          "positive": false,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          },
+          "bare": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        }
+      ]
+    },
+    {
+      "kind": "association",
+      "spec": {
+        "subject": "岩海工坊",
+        "scope": "岩海工坊登记日",
+        "topic": "午餐",
+        "statement": "岩海工坊上午和下午入校都要登记，上午来访者可以领取午餐。",
+        "exceptions": "无",
+        "reason": "按该活动适用的办法逐项复核。",
+        "a": "岩海工坊上午和下午入校都要登记，上午来访者可以领取午餐。",
+        "b": "岩海工坊本次活动遵照该办法执行。",
+        "questions": [
+          [
+            "P",
+            "same",
+            "岩海工坊上午和下午入校都要登记，上午来访者可以领取午餐吗？"
+          ],
+          [
+            "N",
+            "different",
+            "岩海工坊下午来访者可以领取午餐吗？"
+          ]
+        ]
+      },
+      "observed": [
+        {
+          "qid": "P",
+          "positive": true,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "reviewed",
+            "mode": "explain",
+            "shown": true,
+            "exposed": true,
+            "intact": true,
+            "cited": true,
+            "options": 0,
+            "guarded": true,
+            "verified_sources": 2
+          },
+          "bare": {
+            "status": "scope_required",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 1,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        },
+        {
+          "qid": "N",
+          "positive": false,
+          "ok": true,
+          "control_ok": true,
+          "selected": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          },
+          "bare": {
+            "status": "ambiguous",
+            "mode": "explain",
+            "shown": false,
+            "exposed": false,
+            "intact": false,
+            "cited": false,
+            "options": 0,
+            "guarded": false,
+            "verified_sources": 0
+          }
+        }
+      ]
+    }
+  ]
+}

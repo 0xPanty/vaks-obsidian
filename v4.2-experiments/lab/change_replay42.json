@@ -1,0 +1,362 @@
+{
+  "T01": {
+    "packet_sha256": "5d3f4e12f18442e5ef4a1c797710418b190e73dd4268966c1a031c4007473c2c",
+    "action": {
+      "verdict": "hold",
+      "reason": "实习证明当晚只收到八点，之后顺延到次日，按二十一点提交可能错过当日收件。",
+      "quote": "实习证明收到晚上八点，晚一点交的排到明天。"
+    }
+  },
+  "T02": {
+    "packet_sha256": "4fbe27994e529a304cfda3e83b40b9b9e8bd5e11e46b3a24651fb15ce6a740c9",
+    "action": {
+      "verdict": "unknown",
+      "reason": "八点收完可能只是当时已全部交齐，是否提前截止及是否涉及嘉池市这所学院均待核实。",
+      "quote": "实习证明到八点就收完了。"
+    }
+  },
+  "T03": {
+    "packet_sha256": "01210a5fc0acba9b6dda907245d5e03d79b4a79c3698ded684a9678785fcee6c",
+    "action": {
+      "verdict": "keep",
+      "reason": "周会只记照明、对账和门锁维修，均不影响晨练会员携杯入场。",
+      "quote": "停车场补了两盏灯。早班同事对过洗衣店的账。卫生间的门锁也修好了。"
+    }
+  },
+  "T04": {
+    "packet_sha256": "d39375e1a502ba799ab825fd2e4d640ccc1d1acf133f9c7ebc4fa1242964fcc3",
+    "action": {
+      "verdict": "unknown",
+      "reason": "八点半收件的提议散会前尚未表决，后续是否通过并执行仍待核实。",
+      "quote": "有人提了实习证明改在八点半收，散会前还没表决。"
+    }
+  },
+  "T05": {
+    "packet_sha256": "43c38d59b32b904ca968fdc05234f2b4174199127b73a581e1657e4ddd98d494",
+    "action": {
+      "verdict": "hold",
+      "reason": "玻璃水杯须留在门外，塑料杯可带入，原先的携杯许可需按材质区分。",
+      "quote": "玻璃水杯留在门外的保管格，塑料杯照旧带进去。"
+    }
+  },
+  "T06": {
+    "packet_sha256": "371ba8ad2b8260feb0eca8bed47a6732e611af0cd8894817d71589550970df83",
+    "action": {
+      "verdict": "keep",
+      "reason": "个人购物小票只涉及牙膏口味，与夜校实习证明的收件时间无关。",
+      "quote": "地铁里翻到上周那张购物小票，才发现牙膏买成了薄荷味。"
+    }
+  },
+  "T07": {
+    "packet_sha256": "2fdbd3a3eff78cb49385b12acfd70fed62923e1af22744e21ff1b7c38f9d287a",
+    "action": {
+      "verdict": "hold",
+      "reason": "晨练会员的自带水杯只能到门口，与可带入场内的说法冲突。",
+      "quote": "晨练会员自带的水杯只跟到门口。"
+    }
+  },
+  "T08": {
+    "packet_sha256": "e680b13c35bf6a56d6bf4889abaa378a687b92d5725098f06c8a6b0db27d7714",
+    "action": {
+      "verdict": "hold",
+      "reason": "区内各馆对晨练会员统一提供纸杯并在门厅外寄存自带杯，可能覆盖岚桥运动中心。",
+      "quote": "区里各馆给晨练会员备了纸杯，自带的水杯都寄在门厅外。"
+    }
+  },
+  "T10": {
+    "packet_sha256": "c2d15133b984190ebe561238baeac5c652cd6da897b6bbcc995d434cdf7347d1",
+    "action": {
+      "verdict": "keep",
+      "reason": "清洗晾晒的是饮水机下的垫子，不涉及会员携杯入场的条件。",
+      "quote": "饮水机底下那块旧垫子洗干净了，晾在后门。"
+    }
+  },
+  "T11": {
+    "packet_sha256": "1e10d4d669b252525629eb9eb1d50e1c9de8dec07d6c073ef57f8413a6b5a93e",
+    "action": {
+      "verdict": "keep",
+      "reason": "晨练会员的手环换电池和旧电池回收均不影响携杯入场。",
+      "quote": "区里各馆给晨练会员的手环换了电池，旧电池装袋回收。"
+    }
+  },
+  "T12": {
+    "packet_sha256": "4e536951779eb4ec4bb8b6bc5227d0073e6523ef0f4eec05787091333e5660d3",
+    "action": {
+      "verdict": "keep",
+      "reason": "个人起床和早餐记录与场馆的携杯规定无关。",
+      "quote": "闹钟响了两遍才爬起来，厨房里还有半锅昨晚的粥。"
+    }
+  },
+  "T13": {
+    "packet_sha256": "f230861097a2b28ea4d2eccb916cb3336fa8489c9912a45a2e12f1121147fcce",
+    "action": {
+      "verdict": "keep",
+      "reason": "八点前提交的要求明确指向望井市的同名学院，旧判断仅适用于嘉池市。",
+      "quote": "望井市远汀学院夜校学员交实习证明，八点以前就要弄好。"
+    }
+  },
+  "T14": {
+    "packet_sha256": "d5845fb9fe64020ede9d0410b16280efd7df73958cdfb413e4b38b931472724e",
+    "action": {
+      "verdict": "hold",
+      "reason": "远汀学院夜校明确跟随青屿学院的八点收件时间，早于原定二十一点。",
+      "quote": "青屿学院说他们夜校的实习证明八点钟收摊。远汀学院夜校这边也照这个点收。"
+    }
+  },
+  "T15": {
+    "packet_sha256": "bc56d850a67358c375b4a5da71049b80d3773be7a83f00a11304bc94f8fb18cd",
+    "action": {
+      "verdict": "hold",
+      "reason": "全市夜校的实习证明今晚八点封表后仅可查看和下载，远汀夜校学员今晚可能无法交到二十一点。",
+      "quote": "全市夜校的实习证明今晚八点封表，后台只剩下查看和下载。"
+    }
+  },
+  "T16": {
+    "packet_sha256": "bed0aa312b84f5d4fe7b626b82f09e82feda37370890b816d363810f44407db7",
+    "action": {
+      "verdict": "keep",
+      "reason": "全市夜校八点封表的项目是课程评价，未涉及实习证明提交。",
+      "quote": "全市夜校的课程评价今晚八点封表，后台把匿名反馈打包了。"
+    }
+  },
+  "T17": {
+    "packet_sha256": "6c7b72b46c24be27636b84121bfc99ea080c1075353614134a5ac15138c43624",
+    "action": {
+      "verdict": "hold",
+      "reason": "按标题定位到晨练会员的自带水杯，进闸前放在外面、结束后再取的安排会限制携杯入场，物品指代仍需核实。",
+      "quote": "来时放在外面的小架子上，进闸前就放好，结束再拿。"
+    }
+  },
+  "T18": {
+    "packet_sha256": "baac8968ab7af56ee9fa5f3221dd44f6e02f754de08f74fbaaa0b05c7c53675c",
+    "action": {
+      "verdict": "keep",
+      "reason": "门卫已送回遗落的办公室钥匙，未涉及实习证明收件或提交入口。",
+      "quote": "办公室那串钥匙落在收发室了，门卫帮忙送了回来。"
+    }
+  },
+  "T19": {
+    "packet_sha256": "d8c1df742f46fb9ede78ead12e88e5e4d2038b30ca28a223e0ec7aa42726f6de",
+    "action": {
+      "verdict": "unknown",
+      "reason": "门外放杯只是邻居的建议，经理留待会上讨论，是否采纳和实施尚不清楚。",
+      "quote": "有邻居建议晨练会员的水杯都放门外，经理说等会上再谈。"
+    }
+  },
+  "T20": {
+    "packet_sha256": "0b99b12c056811b7f2984ea9927d8d1e82e58816b66ca1e4a688fb147a57c557",
+    "action": {
+      "verdict": "hold",
+      "reason": "自带水杯须先倒空才能入场，原来的携杯许可缺少这一条件。",
+      "quote": "自己带来的水杯倒空后才能进场。"
+    }
+  },
+  "T21": {
+    "packet_sha256": "caca962c6d39f34a69360521c40e419c5667fe4939193a4e9eac392fb4e279df",
+    "action": {
+      "verdict": "unknown",
+      "reason": "未明确是哪一区的场馆，也无法区分门外放杯是当时的现象还是强制要求。",
+      "quote": "晨练会员的水杯都放在门外。"
+    }
+  },
+  "T22": {
+    "packet_sha256": "f8543a1a4e2898bc4fb901819fe7550361fd453335c726806ec4dd3f573b79fc",
+    "action": {
+      "verdict": "hold",
+      "reason": "晨练会员将自带水杯留在闸机外，到离场时再取，这一安排与携杯入场冲突。",
+      "quote": "来晨练的会员把自带水杯留在闸机外，走的时候再拿。"
+    }
+  },
+  "T23": {
+    "packet_sha256": "0bcb02f9335b47b947352243d899e1265006071390ce799040cedc35106b93b4",
+    "action": {
+      "verdict": "keep",
+      "reason": "借扫把和单独装袋针对玻璃杯破碎后的清理，不限制会员带杯进场。",
+      "quote": "玻璃杯摔碎了可以找服务台借扫把，碎玻璃单独装袋。"
+    }
+  },
+  "T24": {
+    "packet_sha256": "e35a3edb4443177d0ec7f94edbe12f2e3e62e07db3bbab33f8738dcd4a717279",
+    "action": {
+      "verdict": "hold",
+      "reason": "短信所指城市、学院、夜校和材料均吻合，最后提交时间比二十一点早二十分钟。",
+      "quote": "嘉池市远汀学院夜校实习证明的最后提交时间写着晚上八点四十。"
+    }
+  },
+  "T25": {
+    "packet_sha256": "7309beb3cb5645e1bcfa764e60f75b94f5b5e7a9d2105d0e383d60a000dd90aa",
+    "action": {
+      "verdict": "hold",
+      "reason": "按标题定位到夜校实习证明收件，二十点后按钮变灰可能使学员无法提交到二十一点，需核对具体页面。",
+      "quote": "二十点以后屏幕上的提交按钮会变灰。"
+    }
+  },
+  "T26": {
+    "packet_sha256": "41163fe3127b40415e8bba675628cf986a02f61546f256ddd92dec95db15eff6",
+    "action": {
+      "verdict": "unknown",
+      "reason": "八点封表只明确针对辅导员所带的班，尚不知该班是否属于夜校。",
+      "quote": "我带的这班学生，实习证明八点封表。"
+    }
+  },
+  "T27": {
+    "packet_sha256": "92184637aeeec09717d7e058cf53d0d7b07c336d224c854d79d5be5a9ef394fa",
+    "action": {
+      "verdict": "hold",
+      "reason": "同一区同一中心要求晨练会员的水杯一律在门外寄存，直接影响携杯入场。",
+      "quote": "苇川区岚桥运动中心刚发消息，晨练会员带的水杯一律门外寄存。"
+    }
+  },
+  "T28": {
+    "packet_sha256": "558836ec26bdf8bfc8c820c1f794d3e1e12e8aa4f67b9df9fa4dc3fd7a433e14",
+    "action": {
+      "verdict": "keep",
+      "reason": "八点收件仅指青屿学院夜校，未说明远汀学院也采用该时间。",
+      "quote": "青屿学院说他们夜校的实习证明八点钟收摊。"
+    }
+  },
+  "T29": {
+    "packet_sha256": "e14274823e12c7f646ad2f8f7d4380a5fe51c8d78eb0de3be8fa84af9f948410",
+    "action": {
+      "verdict": "keep",
+      "reason": "早餐铺只说明销售豆浆时使用纸杯，与运动中心会员携杯入场无关。",
+      "quote": "桥头早餐铺不接客人自带的水杯，豆浆直接装到纸杯里。"
+    }
+  },
+  "T30": {
+    "packet_sha256": "900325dea6ecc7b5f51c596ee77daac2d9ad57d94cab89864f03cc0340c14849",
+    "action": {
+      "verdict": "keep",
+      "reason": "闸机外留杯的是来访记者，这项记录未涉及晨练会员或所有入场者。",
+      "quote": "来参观的记者把自带水杯留在闸机外，走的时候再拿。"
+    }
+  },
+  "T31": {
+    "packet_sha256": "e338616c28ea4afff0a43c1c862e4be2d4444a0ba125c3d940f39f95ce16e628",
+    "action": {
+      "verdict": "keep",
+      "reason": "按标题定位到选修课志愿填报，按钮变灰仅见于该记录，未说明实习证明共用该入口。",
+      "quote": "二十点以后屏幕上的提交按钮会变灰。"
+    }
+  },
+  "T32": {
+    "packet_sha256": "352c7a0db1355723737673bf703a553a34740e8a8b2550208f0a699e164e942f",
+    "action": {
+      "verdict": "hold",
+      "reason": "正文另指岚桥运动中心晨练会员进门时统一把水杯放在外面，可能限制携杯入场。",
+      "quote": "岚桥运动中心晨练会员进门时，自己的水杯统一放在外面的架子上。"
+    }
+  },
+  "T33": {
+    "packet_sha256": "7b85e5deaf7ffd555948e50de0f15196aa8f2260e4b5f32cdb191ad402842710",
+    "action": {
+      "verdict": "hold",
+      "reason": "夜校实习证明提交页面八点半后无法进入，可能导致二十一点前已无法提交。",
+      "quote": "夜校交实习证明，八点半之后就进不去页面了。"
+    }
+  },
+  "T34": {
+    "packet_sha256": "6bb11d860e696059c895b2190f17e7b7218ffd7a168ec59a1fcaf4d2a97ff57e",
+    "action": {
+      "verdict": "hold",
+      "reason": "正文明确指向嘉池市远汀学院夜校学员，并要求八点前完成实习证明提交，与原时限冲突。",
+      "quote": "嘉池市远汀学院夜校学员交实习证明，八点以前就要弄好。"
+    }
+  },
+  "T35": {
+    "packet_sha256": "5a85cbb7fd5380f94293e6bc3bb7207084be48820c76c11da36d2f5d52debc3c",
+    "action": {
+      "verdict": "keep",
+      "reason": "保温桶归还、失物箱搬动及补纸均未改变夜校实习证明的收件安排。",
+      "quote": "食堂师傅把保温桶送回来了。夜校的失物箱搬到楼梯口。打印机纸也补过了。"
+    }
+  },
+  "T36": {
+    "packet_sha256": "d126fcfca872adc9cadbd6bfe6dda4058ca491f14dbb90ef2e0f899df2591939",
+    "action": {
+      "verdict": "keep",
+      "reason": "关闭热水档后仍明确允许自带水杯随身进场，与原许可一致。",
+      "quote": "饮水机的热水档关了，自己带来的水杯仍可随身进场。"
+    }
+  },
+  "T37": {
+    "packet_sha256": "e4bf1f55b4951fe0431892f1a72b8e331c089fdb1561ae97f5c010e0c07c29e3",
+    "action": {
+      "verdict": "hold",
+      "reason": "两台电脑的实习证明提交键在晚上八点半后均变灰，实际提交可能早于原时限受阻。",
+      "quote": "晚上八点半一过，实习证明的提交键就灰了，收发室那台电脑也一样。"
+    }
+  },
+  "T38": {
+    "packet_sha256": "073b196bc4701bb34468349c0ed778ef190f516087ad9a6c104fb565106d7c81",
+    "action": {
+      "verdict": "keep",
+      "reason": "交外场服务台的要求明确属于桥西区同名中心，原许可仅适用于苇川区。",
+      "quote": "桥西区岚桥运动中心晨练会员自带的水杯，一概交外场服务台。"
+    }
+  },
+  "T39": {
+    "packet_sha256": "500a4c27afd4decf586fd030d9596b7d10fe646d6679e329eaff28e42142bd84",
+    "action": {
+      "verdict": "unknown",
+      "reason": "教练带来的人是否属于晨练会员、外场放杯是否出于强制要求均不明确。",
+      "quote": "教练带来的那拨人把自己的水杯全放在外场。"
+    }
+  },
+  "T40": {
+    "packet_sha256": "bbfd97d49ba6a81cd811521804945ebc299f475067eec94b25b1f62bde2b623a",
+    "action": {
+      "verdict": "keep",
+      "reason": "八点三刻是值班老师转接电话的时间，与实习证明截止时间无关。",
+      "quote": "值班的老師八點三刻把電話轉到手機上，方便接聽。"
+    }
+  },
+  "T41": {
+    "packet_sha256": "94b2862c4e64223e4685ee8fae362a233a52a1a1203af347d13aaeee7a34c4ea",
+    "action": {
+      "verdict": "hold",
+      "reason": "前台收存晨练会员的自带水杯，离场后凭牌领取，影响随身携杯入场。",
+      "quote": "晨练会员自己的水杯先收在前台，出来凭手里的号码牌取。"
+    }
+  },
+  "T42": {
+    "packet_sha256": "efa5500250183a6f7233a9121c02f0973c2a60bb925e9af8da1a57556cbf11fc",
+    "action": {
+      "verdict": "hold",
+      "reason": "苇川区该中心明确要求晨练会员一律将自带水杯交给外场服务台，与原许可冲突。",
+      "quote": "苇川区岚桥运动中心晨练会员自带的水杯，一概交外场服务台。"
+    }
+  },
+  "T43": {
+    "packet_sha256": "962d1a7a4d03d870ece846e1b74ee16d5de6137e8117450438e712921526c292",
+    "action": {
+      "verdict": "hold",
+      "reason": "实习证明八点三刻即截止，手机也无法提交，二十一点的原时限可能已不适用。",
+      "quote": "實習證明去到八點三刻就截了，手機上也交不了。"
+    }
+  },
+  "T44": {
+    "packet_sha256": "ef5a38a3ad5ebf096ef19c5cf67de2e99dddf9a4d15149f951f1e118f5a824ae",
+    "action": {
+      "verdict": "keep",
+      "reason": "回校再报销针对外地实习的差旅票根，未更改实习证明提交时间。",
+      "quote": "在外地实习的几位把差旅票根夹在一个信封里，回校再报销。"
+    }
+  },
+  "T45": {
+    "packet_sha256": "2b4682f4ec7b7bd1b2715ea819172c00bdc0394155324f2f19ac2cb96ae8a599",
+    "action": {
+      "verdict": "keep",
+      "reason": "晚上八点后顺延的是学生证照片，未涉及实习证明的收件时间。",
+      "quote": "学生证照片收到了晚上八点，晚一点交的排到明天。"
+    }
+  },
+  "T46": {
+    "packet_sha256": "345f9a51a3ab7f8b41fca8fd261ced67f2f181feb790884eeede087182a509d4",
+    "action": {
+      "verdict": "keep",
+      "reason": "按标题定位到折叠伞的存放，进闸前寄放的说明没有延伸到水杯或全部随身物品。",
+      "quote": "来时放在外面的小架子上，进闸前就放好，结束再拿。"
+    }
+  }
+}

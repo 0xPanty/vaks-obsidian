@@ -1,0 +1,34 @@
+{
+  "verified_seal_rows": [
+    57,
+    60,
+    61
+  ],
+  "wire_limits_checked": 144,
+  "identical_pairs": 36,
+  "lifecycle": 19,
+  "active_holds": {
+    "benign": {
+      "count": 16,
+      "held": 12,
+      "stable_held": 12,
+      "after_removal_held": 12,
+      "still_held": 12,
+      "stale_denied": 12,
+      "manual": 12,
+      "final_valid": 16
+    },
+    "risk": {
+      "count": 16,
+      "held": 16,
+      "stable_held": 16,
+      "after_removal_held": 16,
+      "still_held": 16,
+      "stale_denied": 16,
+      "manual": 16,
+      "final_valid": 16
+    }
+  },
+  "legacy_benign_test": "failed and separately recorded",
+  "release_scope": "isolated experiment only"
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<VAKS_LAB>/vaks-obsidian-v4.1-r3-20261214/lab/measure41.py", line 75, in <module>
+    print(json.dumps(measure(Path(tmp)),indent=2))
+                     ^^^^^^^^^^^^^^^^^^
+  File "<VAKS_LAB>/vaks-obsidian-v4.1-r3-20261214/lab/measure41.py", line 57, in measure
+    assert call('separate','sync')['cards'][0]['valid']
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+AssertionError

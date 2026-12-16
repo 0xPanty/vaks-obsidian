@@ -1,0 +1,10 @@
+#!/bin/sh
+# Git holds the candidate index here. Never accept a change after the checks.
+set -eu
+[ -n "${VAKS_CHECKED_TREE:-}" ] || exit 0
+if [ "$(git symbolic-ref HEAD)" != "$VAKS_CHECKED_BRANCH" ] ||
+   [ "$(git rev-parse HEAD)" != "$VAKS_CHECKED_PARENT" ] ||
+   [ "$(git write-tree)" != "$VAKS_CHECKED_TREE" ]; then
+    echo '检查后分支或提交内容发生了变化。已停止提交，请核对现场。' >&2
+    exit 1
+fi

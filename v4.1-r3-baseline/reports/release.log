@@ -1,0 +1,23 @@
+.......................................................................................................................................................................................................................................................................................reader batches 24 answers 288
+................................................................................
+----------------------------------------------------------------------
+Ran 359 tests in 13.267s
+
+OK
+review packet J01a 6 36
+review packet J01b 6 36
+review packet J02a 6 36
+review packet J02b 6 36
+review packet J03a 6 36
+review packet J03b 6 36
+review packet J04a 6 36
+review packet J04b 6 36
+review packet J05a 6 36
+review packet J05b 6 36
+review packet J06a 6 36
+review packet J06b 6 36
+review packet J07a 6 36
+review packet J07b 6 36
+review packet J08a 6 36
+review packet J08b 6 36
+accepted both [('bm25', 0), ('pilot', 0), ('vaks', 0), ('bm25_words', 0), ('vaks_words', 0), ('vaks_plan', 0)]

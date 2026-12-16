@@ -1,0 +1,51 @@
+{
+  "subject": "青岚观鸟社",
+  "topic": "东滩观测区自行进入资格",
+  "statement": "在芦湾调查管理处的通知适用、两项全员确认同时有效时，青岚观鸟社晨巡队每位队员均可自行进入东滩观测区。",
+  "scope": "仅限两份确认共同涵盖的青岚观鸟社晨巡队队员，地点仅限东滩观测区。",
+  "reason": "管理处允许同时满足湿地志愿者登记和持有蓝羽证两项条件的人自行进入。志愿服务站和发证处分别确认这两项条件覆盖晨巡队全员，因此每名队员本人都同时满足两项条件。",
+  "exceptions": "三份原文均未注明日期，无法确定共同适用的具体时段。不能据此推及全社其他成员。若某队员的登记或持证情况发生变化，须重新核实其资格。",
+  "sources": [
+    {
+      "anchor": {
+        "doc_id": "p-1bf3f5e953aa9361b9c26579e05ac9d1",
+        "end": 1,
+        "excerpt_sha256": "6318493f94949238d047c01ed82896217bdc6f72ba7af0ab0bb5053d133fd311",
+        "relative_path": "C.md",
+        "source_sha256": "351bec3a945b9d6fb7b32ae0a3940c96eb7bd726601ef888db412d1471e4191a",
+        "start": 1,
+        "text": "芦湾调查管理处通知青岚观鸟社，登记在册且持有蓝羽证的湿地志愿者可以自行进入东滩观测区。"
+      }
+    },
+    {
+      "anchor": {
+        "doc_id": "p-b27f99d4fa518cd99991fec0c4454cf6",
+        "end": 1,
+        "excerpt_sha256": "03b7ee40932f0d51ebe5e3496082af5591e398e8941d967e2b60e57ac5ee8675",
+        "relative_path": "A.md",
+        "source_sha256": "4c23f4fa7e175947ad456927ee0cb29aed84b39002d5dd5fdb03612bd0ae6e7f",
+        "start": 1,
+        "text": "湿地志愿服务站确认，青岚观鸟社晨巡队全员均已登记为湿地志愿者。"
+      }
+    },
+    {
+      "anchor": {
+        "doc_id": "p-f9159dfa77ca0ed866add846701e0dcd",
+        "end": 1,
+        "excerpt_sha256": "856cbe55cffa0935aa401777a93d7d1a7172bf7622c0c97431a07c95426a561c",
+        "relative_path": "B.md",
+        "source_sha256": "d12692929c89076fff977dd86253614d28732c4bdc403bb190df27f75ebe7e1e",
+        "start": 1,
+        "text": "蓝羽证发放处确认，青岚观鸟社晨巡队的每位队员都持有蓝羽证。"
+      }
+    }
+  ],
+  "branches": [
+    [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  ],
+  "proposal": "Pdd41eb8b4a3019416acf2aee"
+}

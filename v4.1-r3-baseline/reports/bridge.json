@@ -1,0 +1,10 @@
+{
+  "initial": "unmatched",
+  "unseen_number": "review",
+  "auto_capture": "candidate",
+  "before_external_check": "suspended",
+  "released": "independent",
+  "new_process": "applied",
+  "changed_before_index": "review_first",
+  "changed_after_index": "suspended"
+}

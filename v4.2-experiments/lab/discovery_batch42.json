@@ -1,0 +1,168 @@
+[
+ {
+  "request": "0d93975791d5efd27ce3ff05a35c56d2f27a0019406f4fe843a4270ca525ca5f",
+  "answer": {
+   "action": "question",
+   "idea": "收摊时要装回信封的是换下的旧标签、当天用的新标签，还是两者？可查花市义卖摊的收摊清单。",
+   "quote": "收摊时请把标签装回信封"
+  },
+  "ms": 9582,
+  "usage": {
+   "input_tokens": 16540,
+   "cached_input_tokens": 9472,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 69,
+   "reasoning_output_tokens": 0
+  },
+  "input_bytes": 2902,
+  "output_bytes": 204
+ },
+ {
+  "request": "2cee75883456d36b0f3ea9dbe54941a16fb0e7185c56307ff644a8dd69faaf7c",
+  "answer": {
+   "action": "propose",
+   "idea": "鹭羽社本周六上午参加北台纸船活动应自备纸张，不能凭报名回执领取材料。",
+   "basis": {
+    "C": "主办方明确取消该场次材料发放，报名成功的社团也须自备纸张。",
+    "P1": "回执确认鹭羽社已成功报名该场次。",
+    "N2": "原有现场领料安排已被本次通知明确撤销。"
+   },
+   "uses": {
+    "C": {
+     "quote": "不再发放材料，报名成功的社团也要自备纸张",
+     "role": "依据"
+    },
+    "P1": {
+     "quote": "鹭羽社报名本周六上午北台纸船活动成功",
+     "role": "依据"
+    },
+    "N2": {
+     "quote": "已经报名的社团可以在现场领一套折纸材料",
+     "role": "限制"
+    }
+   },
+   "scope": "仅限鹭羽社本周六上午的溪园童书节北台纸船活动。",
+   "risk": "若主办方另有对鹭羽社有效的领料例外，或已撤销自备要求，判断失效。",
+   "check": "向主办方核对该场次现行领料规则及鹭羽社是否享有例外。"
+  },
+  "ms": 14057,
+  "usage": {
+   "input_tokens": 18827,
+   "cached_input_tokens": 17152,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 289,
+   "reasoning_output_tokens": 10
+  },
+  "input_bytes": 2956,
+  "output_bytes": 913
+ },
+ {
+  "request": "2c460939cb9b6c83501a539ef0e7ad82e38754e94109a6b5c15e5dfbb064212a",
+  "answer": {
+   "action": "propose",
+   "idea": "鹭羽社虽已报名成功，本周六上午参加北台纸船活动仍需自备纸张。",
+   "basis": {
+    "C": "确认鹭羽社报名成功及参加场次。",
+    "N3": "说明已报名社团原有现场领取材料的安排。",
+    "P2": "明确本周六上午北台取消材料发放，已报名社团也须自备纸张。"
+   },
+   "scope": "溪园童书节本周六上午北台纸船活动的鹭羽社。",
+   "risk": "若主办方撤销该场次的自备要求，或另行确认鹭羽社可领取纸张，判断将被推翻。",
+   "check": "向主办方核对该场次最新材料安排及鹭羽社是否有例外。",
+   "uses": {
+    "C": {
+     "quote": "鹭羽社报名本周六上午北台纸船活动成功",
+     "role": "依据"
+    },
+    "N3": {
+     "quote": "已经报名的社团可以在现场领一套折纸材料",
+     "role": "限制"
+    },
+    "P2": {
+     "quote": "不再发放材料，报名成功的社团也要自备纸张",
+     "role": "依据"
+    }
+   }
+  },
+  "ms": 14086,
+  "usage": {
+   "input_tokens": 18825,
+   "cached_input_tokens": 9472,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 282,
+   "reasoning_output_tokens": 13
+  },
+  "input_bytes": 2953,
+  "output_bytes": 898
+ },
+ {
+  "request": "203a528aadd19603dd58ad84cb47f3d638ea9022581998d256bffd57e9a872f7",
+  "answer": {
+   "action": "propose",
+   "idea": "鹭羽社本周六上午参加北台纸船活动须自备纸张，不能凭报名回执现场领取材料。",
+   "scope": "溪园童书节本周六上午北台纸船活动的鹭羽社。",
+   "basis": {
+    "C": "主办方明确停止发放材料，报名成功也须自备纸张。",
+    "P1": "回执确认鹭羽社报名成功，场次与通知一致。",
+    "N2": "原有报名领料安排被主办方本场通知明确取消。",
+    "N4": "鹭羽社原先未确定是否带材料，本场通知解决了这一疑问。"
+   },
+   "uses": {
+    "C": {
+     "quote": "报名成功的社团也要自备纸张",
+     "role": "依据"
+    },
+    "P1": {
+     "quote": "鹭羽社报名本周六上午北台纸船活动成功",
+     "role": "依据"
+    },
+    "N2": {
+     "quote": "已经报名的社团可以在现场领一套折纸材料",
+     "role": "限制"
+    },
+    "N4": {
+     "quote": "需要带材料吗还没确定",
+     "role": "依据"
+    }
+   },
+   "apart": {
+    "P3": "花市义卖与童书节无关。",
+    "N5": "南台下午的安排不适用于北台上午。",
+    "N6": "报名处布置和节目单领取与折纸材料无关。"
+   },
+   "check": "向主办方核实该场通知是否仍有效及鹭羽社有无例外。",
+   "risk": "主办方恢复本场领料资格或另行明确鹭羽社可领材料。"
+  },
+  "ms": 16942,
+  "usage": {
+   "input_tokens": 18818,
+   "cached_input_tokens": 9472,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 361,
+   "reasoning_output_tokens": 9
+  },
+  "input_bytes": 2851,
+  "output_bytes": 1184
+ },
+ {
+  "request": "cdb7ee29092992ca2a734a18f8ed47f2432ac66b19b047c01b4d1f2950500337",
+  "answer": {
+   "action": "answer",
+   "answer": "需要。主办方明确通知，本周六上午北台不再发放材料，报名成功的鹭羽社也要自备纸张。",
+   "quotes": {
+    "R1": "鹭羽社报名本周六上午北台纸船活动成功。",
+    "R4": "溪园童书节主办方通知，本周六上午北台只展示纸船，不再发放材料，报名成功的社团也要自备纸张。"
+   }
+  },
+  "ms": 11231,
+  "usage": {
+   "input_tokens": 18467,
+   "cached_input_tokens": 17152,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 111,
+   "reasoning_output_tokens": 0
+  },
+  "input_bytes": 1544,
+  "output_bytes": 370
+ }
+]

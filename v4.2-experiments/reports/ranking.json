@@ -1,0 +1,1160 @@
+{
+  "engine": "1762542256561b3cc2da2aa75528500fdfbd27f9a261b092afaa62dfb4da7aeb",
+  "model_spec": "080af45d955035712f81943ed48cbc309ed0661053b3a97ed3883b4eaf03e862",
+  "separate_set": {
+    "count": 16,
+    "reranked_queries": 16,
+    "lexical": 7,
+    "local": 16,
+    "gains": 9,
+    "losses": 0,
+    "lexical_median_ms": 5.518,
+    "local_median_ms": 46.724
+  },
+  "replay": {
+    "count": 24,
+    "reranked_queries": 16,
+    "lexical": 22,
+    "local": 24,
+    "gains": 2,
+    "losses": 0,
+    "lexical_median_ms": 5.127,
+    "local_median_ms": 27.728
+  },
+  "cold_ms": 451.298,
+  "results": [
+    [
+      {
+        "label": "损坏赔偿",
+        "q": "榕树中心东西弄坏了，得掏钱吗？",
+        "expected_source": "榕树活动中心规定，器材损坏须照价赔偿。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "损坏赔偿",
+            "器材归还",
+            "延时申请",
+            "失物招领"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.68
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "损坏赔偿",
+            "失物招领",
+            "器材归还",
+            "延时申请"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 843.505
+        }
+      },
+      {
+        "label": "失物招领",
+        "q": "在榕树中心落下的帽子能放多久？",
+        "expected_source": "榕树活动中心规定，遗失物在服务台保管七日。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "器材归还",
+            "失物招领",
+            "延时申请",
+            "损坏赔偿"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.987
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "失物招领",
+            "器材归还",
+            "延时申请",
+            "损坏赔偿"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 47.601
+        }
+      },
+      {
+        "label": "延时申请",
+        "q": "榕树中心想多玩一会找谁批？",
+        "expected_source": "榕树活动中心规定，延长使用时段需要负责人同意。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "器材归还",
+            "延时申请",
+            "失物招领",
+            "损坏赔偿"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.949
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "延时申请",
+            "失物招领",
+            "器材归还",
+            "损坏赔偿"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 48.003
+        }
+      },
+      {
+        "label": "器材归还",
+        "q": "榕树中心打完球拍子搁哪儿？",
+        "expected_source": "榕树活动中心规定，用毕必须把球拍放回二楼柜子。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "器材归还",
+            "延时申请",
+            "失物招领",
+            "损坏赔偿"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.502
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "器材归还",
+            "失物招领",
+            "损坏赔偿",
+            "延时申请"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 47.101
+        }
+      },
+      {
+        "label": "会员续费",
+        "q": "雪青馆卡要到期了，明年还想来，在哪付？",
+        "expected_source": "雪青绘本馆规定，年度会员在前台缴纳下一年度会费。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "会员续费",
+            "换书规则",
+            "团体参访",
+            "闭馆时间"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.505
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "会员续费",
+            "闭馆时间",
+            "团体参访",
+            "换书规则"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 51.535
+        }
+      },
+      {
+        "label": "换书规则",
+        "q": "雪青馆的孩子想换一本看怎么办？",
+        "expected_source": "雪青绘本馆规定，小读者可在自助终端更换借出的绘本。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "换书规则",
+            "团体参访",
+            "闭馆时间",
+            "会员续费"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.313
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "换书规则",
+            "团体参访",
+            "会员续费",
+            "闭馆时间"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 46.354
+        }
+      },
+      {
+        "label": "闭馆时间",
+        "q": "雪青馆平常几点关门？",
+        "expected_source": "雪青绘本馆规定，工作日傍晚六时结束营业。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "团体参访",
+            "闭馆时间",
+            "换书规则",
+            "会员续费"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.434
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "闭馆时间",
+            "团体参访",
+            "会员续费",
+            "换书规则"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 45.339
+        }
+      },
+      {
+        "label": "团体参访",
+        "q": "学校组织去雪青馆参观要提前联系吗？",
+        "expected_source": "雪青绘本馆规定，团体导览必须事先打电话预约。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "团体参访",
+            "会员续费",
+            "闭馆时间",
+            "换书规则"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.539
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "团体参访",
+            "闭馆时间",
+            "会员续费",
+            "换书规则"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 48.132
+        }
+      },
+      {
+        "label": "文件命名",
+        "q": "墨松部以前让咱们把作品叫什么？",
+        "expected_source": "墨松设计部规定，交件的文件名须包含作者与版本号。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "校对安排",
+            "文件命名",
+            "图片格式",
+            "返工费用"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.532
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "文件命名",
+            "校对安排",
+            "图片格式",
+            "返工费用"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 45.617
+        }
+      },
+      {
+        "label": "校对安排",
+        "q": "墨松部出图以后谁再帮忙看一遍？",
+        "expected_source": "墨松设计部规定，设计稿由非作者同事二次检查。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "图片格式",
+            "返工费用",
+            "校对安排",
+            "文件命名"
+          ],
+          "position": 3,
+          "reranked": 0,
+          "ms": 5.326
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "校对安排",
+            "图片格式",
+            "文件命名",
+            "返工费用"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 46.183
+        }
+      },
+      {
+        "label": "返工费用",
+        "q": "墨松部客户点头后又要改，还收钱吗？",
+        "expected_source": "墨松设计部规定，客户确认后新增的修改需要另计费用。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "返工费用",
+            "图片格式",
+            "校对安排",
+            "文件命名"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.858
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "返工费用",
+            "校对安排",
+            "文件命名",
+            "图片格式"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 48.559
+        }
+      },
+      {
+        "label": "图片格式",
+        "q": "墨松部那批照片能用有损压缩吗？",
+        "expected_source": "墨松设计部规定，图像统一保存为无损格式。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "图片格式",
+            "返工费用",
+            "校对安排",
+            "文件命名"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.369
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "图片格式",
+            "校对安排",
+            "文件命名",
+            "返工费用"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 47.019
+        }
+      },
+      {
+        "label": "停车登记",
+        "q": "去明湖村找人，开车进去要报什么？",
+        "expected_source": "明湖村社区规定，来访车辆需在门岗登记车牌。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "宠物外出",
+            "停车登记",
+            "花园维护",
+            "包裹代收"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.578
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "停车登记",
+            "包裹代收",
+            "宠物外出",
+            "花园维护"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 47.398
+        }
+      },
+      {
+        "label": "包裹代收",
+        "q": "明湖村的网购物品搁哪里取？",
+        "expected_source": "明湖村社区规定，外来快递只能暂放在驿站。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "宠物外出",
+            "花园维护",
+            "包裹代收",
+            "停车登记"
+          ],
+          "position": 3,
+          "reranked": 0,
+          "ms": 5.499
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "包裹代收",
+            "停车登记",
+            "宠物外出",
+            "花园维护"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 45.397
+        }
+      },
+      {
+        "label": "宠物外出",
+        "q": "明湖村散步遛狗得拴着吗？",
+        "expected_source": "明湖村社区规定，犬只进入公共空间须佩戴牵引绳。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "花园维护",
+            "宠物外出",
+            "包裹代收",
+            "停车登记"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.416
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "宠物外出",
+            "包裹代收",
+            "停车登记",
+            "花园维护"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 45.544
+        }
+      },
+      {
+        "label": "花园维护",
+        "q": "明湖村门口的草坪归谁管？",
+        "expected_source": "明湖村社区规定，公共绿地由园林队负责养护。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 4,
+          "titles": [
+            "停车登记",
+            "花园维护",
+            "宠物外出",
+            "包裹代收"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.538
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 4,
+          "titles": [
+            "花园维护",
+            "停车登记",
+            "包裹代收",
+            "宠物外出"
+          ],
+          "position": 1,
+          "reranked": 4,
+          "ms": 45.818
+        }
+      }
+    ],
+    [
+      {
+        "label": "借阅期限",
+        "q": "石桥图书社普通会员的纸质书能借几天？",
+        "expected_source": "石桥图书社普通会员可以借阅纸质书十四天。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "借阅期限",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.29
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "借阅期限",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 31.123
+        }
+      },
+      {
+        "label": "借阅期限",
+        "q": "上次咱们说石桥书社的书多久归还来着？",
+        "expected_source": "石桥图书社普通会员可以借阅纸质书十四天。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 2,
+          "titles": [
+            "年度回顾存档",
+            "借阅期限"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.141
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "借阅期限",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 31.335
+        }
+      },
+      {
+        "label": "借阅期限",
+        "q": "以前纸质书借阅期限是怎么定的？",
+        "expected_source": "石桥图书社普通会员可以借阅纸质书十四天。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "借阅期限"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.079
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "借阅期限"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.065
+        }
+      },
+      {
+        "label": "场地预订",
+        "q": "长河青年队的室内训练场能提前几天预订？",
+        "expected_source": "长河青年队的室内训练场可以提前三天预订。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "场地预订",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.195
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "场地预订",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 27.28
+        }
+      },
+      {
+        "label": "场地预订",
+        "q": "长青队要早几日订室内场地？",
+        "expected_source": "长河青年队的室内训练场可以提前三天预订。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "场地预订",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 4.976
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "场地预订",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 27.369
+        }
+      },
+      {
+        "label": "场地预订",
+        "q": "上回我们为什么觉得训练场能提前订？",
+        "expected_source": "长河青年队的室内训练场可以提前三天预订。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "场地预订"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.085
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "场地预订"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.0
+        }
+      },
+      {
+        "label": "工具领取地点",
+        "q": "白鹭手工坊的木刻课学员在哪领取工具？",
+        "expected_source": "白鹭手工坊的木刻课学员在西楼领取工具。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "工具领取地点",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.153
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "工具领取地点",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 30.874
+        }
+      },
+      {
+        "label": "工具领取地点",
+        "q": "白鹭坊的人上回去哪拿工具？",
+        "expected_source": "白鹭手工坊的木刻课学员在西楼领取工具。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "工具领取地点",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.389
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "工具领取地点",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 28.612
+        }
+      },
+      {
+        "label": "工具领取地点",
+        "q": "木刻课领工具的地点以前怎么说的？",
+        "expected_source": "白鹭手工坊的木刻课学员在西楼领取工具。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "工具领取地点"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.035
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "工具领取地点"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.17
+        }
+      },
+      {
+        "label": "讲座报名",
+        "q": "南屿讲堂的公开讲座怎么报名？",
+        "expected_source": "南屿讲堂的公开讲座需在网上报名。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "讲座报名",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.17
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "讲座报名",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 26.473
+        }
+      },
+      {
+        "label": "讲座报名",
+        "q": "南屿课堂讲座当初说在哪儿登记来着？",
+        "expected_source": "南屿讲堂的公开讲座需在网上报名。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "讲座报名",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.162
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "讲座报名",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 26.994
+        }
+      },
+      {
+        "label": "讲座报名",
+        "q": "之前公开讲座是怎么参加的？",
+        "expected_source": "南屿讲堂的公开讲座需在网上报名。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "讲座报名"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.063
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "讲座报名"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.066
+        }
+      },
+      {
+        "label": "退件期限",
+        "q": "青禾工作室的试用样品须在签收后几天内退回？",
+        "expected_source": "青禾工作室的试用样品须在签收后七天内退回。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "退件期限",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.199
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "退件期限",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 31.845
+        }
+      },
+      {
+        "label": "退件期限",
+        "q": "青禾坊上回说体验装多晚得还？",
+        "expected_source": "青禾工作室的试用样品须在签收后七天内退回。",
+        "lexical": {
+          "first_and_cited": false,
+          "matched": 2,
+          "titles": [
+            "年度回顾存档",
+            "退件期限"
+          ],
+          "position": 2,
+          "reranked": 0,
+          "ms": 5.135
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "退件期限",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 29.871
+        }
+      },
+      {
+        "label": "退件期限",
+        "q": "签收后退件期限是多久来着？",
+        "expected_source": "青禾工作室的试用样品须在签收后七天内退回。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "退件期限"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.221
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "退件期限"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.027
+        }
+      },
+      {
+        "label": "琴房开放",
+        "q": "云杉音乐社的练习琴房何时开放？",
+        "expected_source": "云杉音乐社的练习琴房每周二开放。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "琴房开放",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.093
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "琴房开放",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 27.687
+        }
+      },
+      {
+        "label": "琴房开放",
+        "q": "上次聊过的云杉乐社练琴是礼拜几？",
+        "expected_source": "云杉音乐社的练习琴房每周二开放。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "琴房开放",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.124
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "琴房开放",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 28.566
+        }
+      },
+      {
+        "label": "琴房开放",
+        "q": "琴房开放的日子原来怎么安排？",
+        "expected_source": "云杉音乐社的练习琴房每周二开放。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "琴房开放"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.036
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "琴房开放"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 4.989
+        }
+      },
+      {
+        "label": "行李件数",
+        "q": "望海车队的普通乘客每人能携带几件行李？",
+        "expected_source": "望海车队的普通乘客每人可以携带两件行李。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "行李件数",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.108
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "行李件数",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 28.512
+        }
+      },
+      {
+        "label": "行李件数",
+        "q": "望海队之前让咱们带几个包上车？",
+        "expected_source": "望海车队的普通乘客每人可以携带两件行李。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "行李件数",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.13
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "行李件数",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 27.916
+        }
+      },
+      {
+        "label": "行李件数",
+        "q": "行李件数怎么限制的？",
+        "expected_source": "望海车队的普通乘客每人可以携带两件行李。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "行李件数"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.023
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "行李件数"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 4.952
+        }
+      },
+      {
+        "label": "作业交付",
+        "q": "竹影研习社的基础课程需要提交什么作业？",
+        "expected_source": "竹影研习社的基础课程需要提交纸质作业。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "作业交付",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.178
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "作业交付",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 28.072
+        }
+      },
+      {
+        "label": "作业交付",
+        "q": "竹影社入门班的练习以前用什么形式交？",
+        "expected_source": "竹影研习社的基础课程需要提交纸质作业。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "作业交付",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.073
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 2,
+          "titles": [
+            "作业交付",
+            "年度回顾存档"
+          ],
+          "position": 1,
+          "reranked": 2,
+          "ms": 28.832
+        }
+      },
+      {
+        "label": "作业交付",
+        "q": "上次讨论的纸质作业有什么讲究？",
+        "expected_source": "竹影研习社的基础课程需要提交纸质作业。",
+        "lexical": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "作业交付"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.01
+        },
+        "local": {
+          "first_and_cited": true,
+          "matched": 1,
+          "titles": [
+            "作业交付"
+          ],
+          "position": 1,
+          "reranked": 0,
+          "ms": 5.184
+        }
+      }
+    ]
+  ],
+  "repeats": 3
+}

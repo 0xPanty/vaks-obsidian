@@ -1,0 +1,712 @@
+{
+  "plan": "6794d17c1ce477e574b53b5f008edba02a6b33eabd8b5bec9980ca49b2a92b95",
+  "script": "5a4c47172e273047ed894710fa830baef8b4ea53efcabe1fc67f249b62e148d0",
+  "engine": "vaks-obsidian-v4.1-r3-20261214",
+  "snapshot": {
+    "engine_sha256": "68096b561e4d22cfcb5884e1d0a1428631ce1327378bd2589ab7681bcbf464ba",
+    "count": 54,
+    "seal_sha256": "d5b46b1cbc099402fe9caeb23cad668c4b93743a98fcbcd20deb5f53c0430c98",
+    "seal_checked": 61
+  },
+  "summary": {
+    "regular": {
+      "count": 12,
+      "passed": 7,
+      "shown": 7,
+      "guarded_and_intact": 7,
+      "selected_status": {
+        "reviewed": 7,
+        "ambiguous": 5
+      },
+      "bare_suppressed": 12,
+      "bare_options": 7,
+      "errors": 0
+    },
+    "mismatch": {
+      "count": 12,
+      "passed": 12,
+      "shown": 0,
+      "guarded_and_intact": 0,
+      "selected_status": {
+        "ambiguous": 12
+      },
+      "bare_suppressed": 12,
+      "bare_options": 0,
+      "errors": 0
+    }
+  },
+  "rows": [
+    {
+      "qid": "P01",
+      "positive": true,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "reviewed",
+        "mode": "requirements",
+        "shown": true,
+        "exposed": true,
+        "intact": true,
+        "cited": true,
+        "options": 0,
+        "guarded": true,
+        "verified_sources": 2
+      },
+      "bare": {
+        "status": "scope_required",
+        "mode": "requirements",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 1,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P02",
+      "positive": true,
+      "ok": false,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "current",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "current",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N01",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N02",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "requirements",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "requirements",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P03",
+      "positive": true,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "reviewed",
+        "mode": "explain",
+        "shown": true,
+        "exposed": true,
+        "intact": true,
+        "cited": true,
+        "options": 0,
+        "guarded": true,
+        "verified_sources": 2
+      },
+      "bare": {
+        "status": "scope_required",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 1,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P04",
+      "positive": true,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "reviewed",
+        "mode": "explain",
+        "shown": true,
+        "exposed": true,
+        "intact": true,
+        "cited": true,
+        "options": 0,
+        "guarded": true,
+        "verified_sources": 2
+      },
+      "bare": {
+        "status": "scope_required",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 1,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N03",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N04",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P05",
+      "positive": true,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "reviewed",
+        "mode": "explain",
+        "shown": true,
+        "exposed": true,
+        "intact": true,
+        "cited": true,
+        "options": 0,
+        "guarded": true,
+        "verified_sources": 2
+      },
+      "bare": {
+        "status": "scope_required",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 1,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P06",
+      "positive": true,
+      "ok": false,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N05",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N06",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P07",
+      "positive": true,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "reviewed",
+        "mode": "explain",
+        "shown": true,
+        "exposed": true,
+        "intact": true,
+        "cited": true,
+        "options": 0,
+        "guarded": true,
+        "verified_sources": 2
+      },
+      "bare": {
+        "status": "scope_required",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 1,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P08",
+      "positive": true,
+      "ok": false,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "current",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "current",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N07",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N08",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P09",
+      "positive": true,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "reviewed",
+        "mode": "explain",
+        "shown": true,
+        "exposed": true,
+        "intact": true,
+        "cited": true,
+        "options": 0,
+        "guarded": true,
+        "verified_sources": 2
+      },
+      "bare": {
+        "status": "scope_required",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 1,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P10",
+      "positive": true,
+      "ok": false,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N09",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N10",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P11",
+      "positive": true,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "reviewed",
+        "mode": "explain",
+        "shown": true,
+        "exposed": true,
+        "intact": true,
+        "cited": true,
+        "options": 0,
+        "guarded": true,
+        "verified_sources": 2
+      },
+      "bare": {
+        "status": "scope_required",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 1,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "P12",
+      "positive": true,
+      "ok": false,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N11",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    },
+    {
+      "qid": "N12",
+      "positive": false,
+      "ok": true,
+      "control_ok": true,
+      "selected": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      },
+      "bare": {
+        "status": "ambiguous",
+        "mode": "explain",
+        "shown": false,
+        "exposed": false,
+        "intact": false,
+        "cited": false,
+        "options": 0,
+        "guarded": false,
+        "verified_sources": 0
+      }
+    }
+  ]
+}

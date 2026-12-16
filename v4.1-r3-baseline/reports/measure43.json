@@ -1,0 +1,128 @@
+{
+  "steps": [
+    {
+      "step": "existing",
+      "operation": "sync",
+      "ms": 43.346,
+      "request_bytes": 3,
+      "response_bytes": 305,
+      "chars": 0,
+      "index_seconds": 0.0073,
+      "held": 0,
+      "context_chars": 0
+    },
+    {
+      "step": "arrival",
+      "operation": "sync",
+      "ms": 38.478,
+      "request_bytes": 3,
+      "response_bytes": 2786,
+      "chars": 103,
+      "index_seconds": 0.0041,
+      "held": 0,
+      "context_chars": 60
+    },
+    {
+      "step": "old preview",
+      "operation": "preview",
+      "ms": 10.356,
+      "request_bytes": 1880,
+      "response_bytes": 3937
+    },
+    {
+      "step": "old approve",
+      "operation": "approve",
+      "ms": 11.685,
+      "request_bytes": 2030,
+      "response_bytes": 702
+    },
+    {
+      "step": "separate",
+      "operation": "sync",
+      "ms": 37.844,
+      "request_bytes": 3,
+      "response_bytes": 958,
+      "chars": 0,
+      "index_seconds": 0.0031,
+      "held": 1,
+      "context_chars": 0
+    },
+    {
+      "step": "unexpected hold",
+      "operation": "recheck",
+      "ms": 8.438,
+      "request_bytes": 39,
+      "response_bytes": 3809
+    },
+    {
+      "step": "unexpected restore",
+      "operation": "recheck",
+      "ms": 10.558,
+      "request_bytes": 248,
+      "response_bytes": 702
+    },
+    {
+      "step": "unclear",
+      "operation": "sync",
+      "ms": 17.525,
+      "request_bytes": 3,
+      "response_bytes": 963,
+      "chars": 0,
+      "index_seconds": 0.0027,
+      "held": 1,
+      "context_chars": 0
+    },
+    {
+      "step": "held",
+      "operation": "recheck",
+      "ms": 7.609,
+      "request_bytes": 39,
+      "response_bytes": 3878
+    },
+    {
+      "step": "restored",
+      "operation": "recheck",
+      "ms": 9.547,
+      "request_bytes": 215,
+      "response_bytes": 702
+    },
+    {
+      "step": "new rule",
+      "operation": "sync",
+      "ms": 23.722,
+      "request_bytes": 3,
+      "response_bytes": 3831,
+      "chars": 148,
+      "index_seconds": 0.0034,
+      "held": 1,
+      "context_chars": 103
+    },
+    {
+      "step": "new preview",
+      "operation": "preview",
+      "ms": 8.024,
+      "request_bytes": 1698,
+      "response_bytes": 3236
+    },
+    {
+      "step": "new approve",
+      "operation": "approve",
+      "ms": 11.657,
+      "request_bytes": 1816,
+      "response_bytes": 567
+    },
+    {
+      "step": "read new",
+      "operation": "ask",
+      "ms": 46.084,
+      "request_bytes": 324,
+      "response_bytes": 6459
+    }
+  ],
+  "benign_automatic": false,
+  "extra_recheck_operations": 2,
+  "review_ms": 77.874,
+  "reviewer_minutes": null,
+  "selection": "fixed reviewed demonstration",
+  "new_roots": 2
+}

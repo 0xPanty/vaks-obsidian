@@ -1,0 +1,48 @@
+{
+  "revision": "2.3",
+  "auto_cross": false,
+  "raw": {
+    "alpha": 0.4,
+    "role_weight": 1.15,
+    "name_weight": 0.9,
+    "heading_weight": 0.6,
+    "facet_weight": 0.21,
+    "diversity": 0.18,
+    "fusion": "minmax"
+  },
+  "planned": {
+    "alpha": 0.4,
+    "role_weight": 1.15,
+    "name_weight": 0.9,
+    "heading_weight": 0.6,
+    "facet_weight": 0.21,
+    "diversity": 0.18,
+    "fusion": "minmax"
+  },
+  "fast": {
+    "alpha": 0,
+    "role_weight": 1.15,
+    "name_weight": 0.9,
+    "heading_weight": 0.6,
+    "facet_weight": 0.21,
+    "diversity": 0.18
+  },
+  "deep": {
+    "alpha": 0.4,
+    "role_weight": 1.15,
+    "name_weight": 0.9,
+    "heading_weight": 0.6,
+    "facet_weight": 0.21,
+    "diversity": 0.18,
+    "fusion": "minmax",
+    "rerank_pattern": "passages",
+    "rerank_k": 20,
+    "rerank_weight": 0.47
+  },
+  "auto_reading": false,
+  "reading": [
+    1.0,
+    0.07,
+    1.7
+  ]
+}

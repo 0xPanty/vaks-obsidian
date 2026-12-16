@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAKS · 本机笔记</title>
+<link rel="stylesheet" href="/style.css"><script src="/ui.js" defer></script>
+</head>
+<body>
+<header><div class="shell head">
+ <a href="#search" class="logo" aria-label="回到查原文">
+  <svg viewBox="0 0 38 38" width="36" height="36" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#125643"/><path d="M8 10l8.8 18H21L12 10Z" fill="#f3f6e6"/><path d="M23 10h7L22 25l-3-6Z" fill="#b0d691"/></svg>VAKS
+ </a>
+ <nav aria-label="主要功能"><a href="#search" aria-current="page">查原文</a><a href="#marks">我的标记</a><a href="#history">事项沿革</a></nav>
+ <div id="indicator" class="meta">正在读取索引</div><button id="exit" class="plain">退出</button>
+</div></header>
+<main class="shell">
+<section id="search">
+ <div class="intro">
+  <p class="eyebrow" id="vault">本机笔记</p>
+  <h1>从笔记里找到依据</h1>
+  <p class="subtitle">用自己的话问，展开原文核对。下次勾选“参考我的标记”，可以用上确认过的位置。相似问题只给提示。</p>
+ </div>
+ <form id="query" class="query panel">
+  <textarea rows="2" id="q" maxlength="2000" aria-label="要查的问题" required placeholder="例如，十月六日的英文课件怎么解释中位数？"></textarea>
+  <div class="row options">
+   <label class="select"><span>场景</span><select id="mode" aria-label="场景"><option value="auto">自动判断</option><option value="requirements">查要求</option><option value="quote">找原话</option><option value="explain">理解概念</option><option value="current">查进度</option><option value="history">看旧版</option></select></label>
+   <label class="select"><span>方式</span><select id="method" aria-label="方式"><option value="vaks">自动检索</option><option value="fast">快速查词</option><option value="standard">混合检索</option><option value="bilingual">中英查找</option><option value="reading">按段细读</option><option value="classic">常规选段</option><option value="deep">深度重排</option></select></label>
+   <label class="select" id="domainBox" hidden><span>范围</span><select id="domain" aria-label="资料范围"></select></label>
+   <button id="extra" class="plain" aria-expanded="false" type="button">＋ 补充关键词</button>
+   <button class="primary" id="submit">查找原文 <span class="key">↵</span></button>
+  </div>
+  <div id="termBox" hidden><label for="terms">补充英文术语、旧文件名或项目名。手填时不再自动译词。</label><input id="terms" maxlength="1000" placeholder="可选，留空沿用原问"></div>
+  <div class="bar"><label><input id="memory" type="checkbox"> 参考我的标记</label><label>跨文件核对 <select id="cross" aria-label="跨文件核对"><option value="auto">跟随检索设置</option><option value="on">开启</option><option value="off">关闭</option></select></label><label><input id="supplement" type="checkbox"> 续读相邻后文</label><label><input id="brief" type="checkbox"> 先看首篇</label><label id="compareBox"><input id="compare" type="checkbox"> 并排对比普通检索</label><label id="matchBox" hidden><input id="match" type="checkbox" checked> 使用相同关键词</label>
+  <button type="button" id="showExamples" class="plain" hidden aria-expanded="false" aria-controls="starters">再试一道</button><span class="meta" id="version"></span></div>
+ </form>
+ <div id="starters" hidden>
+  <div class="sectionhead"><h2>试试样本问题</h2><span class="meta">选一题直接查找，也可以改写</span></div>
+  <div class="examples">
+   <button class="example"><span>查英文课件 <b>↗</b></span>十月六日定量分析的英文 PPT 怎么解释中位数和第 50 百分位之间的关系？</button>
+   <button class="example"><span>定位录音 <b>↗</b></span>9 月 29 日最后小组讨论时间索引里，risk 到 crisis 那段是哪几分钟？crisis 被听成什么了？</button>
+   <button class="example"><span>核对进度 <b>↗</b></span>PRG6103_Final_Output.spv 最后有没有从硬盘重新打开验证过？我想找最后一次核验记录和文件大小。</button>
+  </div>
+ </div>
+ <div id="loading" class="empty" hidden role="status">正在检索和核对原文…</div>
+ <div id="results"></div>
+ <div id="guide" class="guide">
+  <h2>这些资料能说明什么</h2>
+  <p>先看文件和行号，再展开前后文。机器转录仅供回听定位，笔记中写了“已完成”也需要核对回执。标记会影响下次找资料的顺序，单独登记并核对的事项才会进入沿革。</p>
+  <p>本机工具负责检索、整理和核对出处。开放问题由接入的助手根据原文作答。自动译词只用于找资料。</p>
+ </div>
+</section>
+<section id="marks" hidden>
+ <div class="intro"><p class="eyebrow">个人偏好</p><h1>我的标记</h1><p class="subtitle">只在搜索时勾选“参考我的标记”才会用到。相似问题先提示，等你核实后再采用。</p></div>
+ <div id="markList"></div>
+</section>
+<section id="history" hidden>
+ <div class="intro"><p class="eyebrow">按日核对</p><h1>事项沿革</h1><p class="subtitle">选择事项，核对某天适用的说法。要更正或撤回，先在“查原文”找到新通知，点“登记事项”，再选要替代的旧登记。</p></div>
+ <form id="timelineForm" class="panel formgrid">
+  <label>资料范围<select id="tdomain" required></select></label><label>事项<input id="subject" required placeholder="例如，课程作业"></label><label>要查的字段<input id="field" required placeholder="例如，截止日期"></label>
+  <label>适用日<input type="date" id="effective"></label><label>登记截至<input type="date" id="known"></label><button class="primary">查当时的记录</button>
+  <p class="meta full">日期留空按今天处理，使用上海时区。适用日看哪条规定生效，登记截至限定那天之前已经录入的依据，含当天。</p>
+ </form><div id="timeline"></div><div id="entries"></div>
+</section>
+<div id="status" role="status" hidden></div>
+</main>
+<footer class="shell"><span id="foot">VAKS</span><span>不改写原库 · 本次查询只在本机处理</span></footer>
+<dialog id="dialog" aria-labelledby="dTitle"><div id="dhead"><h2 id="dTitle"></h2><button class="plain" id="dismiss" aria-label="关闭">关闭 ×</button></div><div id="detail"></div><div id="dStatus" role="alert" hidden></div></dialog>
+</body></html>

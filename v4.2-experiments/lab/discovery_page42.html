@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>VAKS 4.2 AI3 · 自主发现</title>
+<style>
+:root{color-scheme:light;--paper:#f5f6f1;--panel:#fff;--ink:#173833;--body:#344e48;--teal:#006a5d;--pale:#e5f2ed;--line:#dce4dd;--muted:#546d66;--amber:#975210;--warm:#fcf1db;--dark:#123f38;--accent:#d7ef95;--radius:20px;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif}
+*{box-sizing:border-box}body,h1,h2,h3,p,ol,ul,figure,blockquote{margin:0}body{background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}button,select{font:inherit;cursor:pointer;color:inherit;background:none;border:0}button{touch-action:manipulation}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d18036;outline-offset:3px}button:disabled{cursor:default;opacity:.45}a{color:var(--teal)}button:active{transform:translateY(1px)}
+.wrap{width:min(1136px,calc(100% - 80px));margin-inline:auto}header{border-bottom:1px solid var(--line);background:#fbfcf9}
+.top,.brand,.inline,.row,.tools,.footer{display:flex;align-items:center;gap:12px}.top,.row,.footer{justify-content:space-between}.top{min-height:81px}.brand{font-size:21px;line-height:1;font-weight:760;letter-spacing:.045em}.mark{width:32px;height:32px}.ver,.mono,.stepno,.metric strong,.ratio{font-family:ui-monospace,Menlo,"SFMono-Regular",monospace;font-variant-numeric:tabular-nums;letter-spacing:0}.ver{font-size:12px;color:var(--muted);font-weight:500;padding:5px 9px;border:1px solid var(--line);border-radius:8px}.local{font-size:13px;color:var(--muted);gap:7px}.icon{width:18px;height:18px;vertical-align:middle;flex:none}
+nav{display:flex;align-self:stretch;gap:26px}nav button{position:relative;padding:1px 0;font-size:15px;font-weight:540;color:var(--muted)}nav button[aria-pressed=true]{font-weight:660;color:var(--teal)}nav button[aria-pressed=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;background:var(--teal);border-radius:3px 3px 0 0}
+nav button:hover,.linky:hover{color:var(--teal);text-decoration:underline;text-underline-offset:5px}main{padding-bottom:34px}.intro{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:39px 0 27px}.kicker{color:var(--teal);font-size:13px;letter-spacing:.07em;font-weight:640;margin-bottom:9px}.kicker b{display:inline-block;min-width:27px;font:600 13px ui-monospace,monospace}.kicker b:after{content:"";display:inline-block;width:18px;height:1px;background:#7da998;vertical-align:middle;margin:0 10px}
+h1{font-size:clamp(29px,3.2vw,41px);font-weight:690;line-height:1.32;letter-spacing:-.025em;text-wrap:balance}h2{font-size:22px;line-height:1.42;letter-spacing:-.01em}h3{font-size:16px;font-weight:650;line-height:1.55}p{color:var(--body)}p.sub{margin-top:9px;font-size:15px;color:var(--muted)}.muted,.small{color:var(--muted);font-size:13px}.small strong{color:var(--ink)}
+.panel{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:25px;min-width:0}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.mainGrid{grid-template-columns:minmax(292px,.84fr) minmax(0,1.68fr);align-items:stretch}
+.bloc{margin-top:18px}.quiet{border:1px solid var(--line);background:#f9faf7;border-radius:13px;padding:16px}
+.pill{display:inline-flex;align-items:center;justify-content:center;border-radius:20px;padding:4px 11px;background:var(--pale);font-weight:600;font-size:12px;line-height:1.5;color:var(--teal);white-space:nowrap}.pill.warm,.notice{color:var(--amber);background:var(--warm)}.pill.off{color:#586964;background:#eef1ef}
+.primary,.secondary,.linky{display:inline-flex;align-items:center;justify-content:center;line-height:1.45;font-size:14px;font-weight:570;gap:8px;padding:12px 18px;border-radius:12px}.primary{background:var(--teal);color:white}.primary:hover{background:#00574b}.secondary{background:#fff;border:1px solid var(--line)}.secondary:hover{border-color:#80a397}.linky{color:var(--teal);padding:10px 0}.primary .icon{width:16px}
+.track{padding:23px 19px 17px;display:flex;flex-direction:column}.track>.row{padding:0 7px 15px}.track h2{font-size:18px}.track .meter{font-size:12px;color:var(--muted)}.steps{display:flex;flex-direction:column;gap:5px}.step{width:100%;text-align:left;position:relative;display:flex;align-items:center;gap:15px;padding:14px;border:1px solid transparent;border-radius:14px}.step div{min-width:0}.step h3{font-size:16px}.step p{color:var(--muted);font-size:13px;line-height:1.6;margin-top:2px}.step .icon{width:16px;margin-left:auto;opacity:0}.stepno{width:31px;height:31px;display:grid;place-content:center;flex:none;background:#f4f6f3;color:var(--muted);border:1px solid var(--line);border-radius:50%;font-size:13px}.step:not(:last-child):after{content:"";position:absolute;left:29px;top:calc(50% + 18px);height:calc(100% - 28px);border-left:1px dashed #b6c9bf}.step.done .stepno{color:var(--teal);border-color:#b0daca;background:#edf8f2}.step[aria-pressed=true]{background:#eef7f2;border-color:#a2ccba}.step[aria-pressed=true] .stepno{background:var(--teal);color:white;border-color:var(--teal)}.step[aria-pressed=true] .icon{opacity:1;color:var(--teal)}.step:hover{background:#f4f7f3}.trackFoot{margin-top:auto;display:flex;align-items:center;gap:9px;border-top:1px solid var(--line);padding:18px 8px 4px}.trackFoot .primary{flex:1}
+.cardBody{display:flex;flex-direction:column;gap:18px;min-width:0}.hero{background:var(--dark);color:white;border-radius:var(--radius);display:flex;align-items:stretch;position:relative;overflow:hidden;min-height:235px}.heroText{flex:1;padding:28px 0 28px 31px;z-index:1;min-width:0}.hero .pill{background:#ffffff18;color:var(--accent);border:1px solid #c5efb935}.hero h2{font-size:clamp(25px,2.45vw,34px);margin:18px 0 11px;line-height:1.4;text-wrap:balance}.hero p{font-size:15px;color:#dfebe4}.heroArt{display:grid;place-items:center;width:31%;max-width:242px;padding:10px 10px 8px}.heroArt svg{width:100%;max-height:210px}.hero.hold{background:#514938}.hero.hold .pill{color:#f9dd9f}
+.evidence{flex:1}.evidence h2{font-size:18px}.quote{margin-top:14px;padding-left:15px;border-left:3px solid #82baa7}.quote.mute{border-color:#d3ddd5}.quote.warn{border-color:#d99d4e}.quote h3{font-size:13px;color:var(--muted);font-weight:530;margin-bottom:4px}.quote p{font-size:15px}.quote b{color:var(--ink)}.quote+.quote{margin-top:18px}details{margin-top:15px;padding-top:13px;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:560;color:var(--teal);font-size:14px}summary:hover{text-decoration:underline}details p{font-size:14px;margin-top:10px}.line{height:1px;background:var(--line);margin:15px 0}.note{display:flex;align-items:flex-start;gap:10px;padding:16px 20px;color:var(--muted);font-size:14px;line-height:1.65;background:#eaf0e9;border-radius:14px;margin-top:20px}.note .icon{margin-top:3px}.note strong{color:var(--ink)}.notice{border-radius:12px;padding:13px 16px;font-size:14px;margin-top:15px}
+.tools{flex-wrap:wrap}.controls{margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.tabs{display:inline-flex;align-items:center;gap:3px;padding:4px;border:1px solid var(--line);background:#e9eee9;border-radius:13px}.tabs button{padding:7px 15px;line-height:1.5;border-radius:9px;font-size:14px;font-weight:530;color:var(--muted)}.tabs button[aria-pressed=true]{background:white;color:var(--teal);box-shadow:0 1px 4px #0e382519;font-weight:650}.tabs button:hover{color:var(--teal)}select{background:white;border:1px solid #cdd9d0;padding:10px 30px 10px 14px;border-radius:11px;font-size:14px;max-width:100%}label{color:var(--muted);font-size:14px;display:flex;gap:9px;align-items:center;min-width:0}.question{display:flex;align-items:start;gap:14px;background:#e3eee7;border-radius:16px;padding:20px 23px;margin:17px 0}.question p{color:var(--ink);font-size:18px;font-weight:590}.question .icon{width:23px;height:23px;margin-top:3px;color:var(--teal)}.twin{align-items:stretch}.twin h2{font-size:19px}.twin .response{padding-top:15px;min-height:96px;font-size:16px}.twin .on{border-color:#72b19c}.twin .row{gap:8px}.twin .quote{margin-top:14px}.mini{padding:4px 9px;border-radius:6px;background:#f1f4f1;color:var(--muted);font-size:12px}mark{background:#deefb0;color:#133931;border-radius:3px}.refLine{margin:14px 0 0;font-size:14px;color:var(--body)}.refLine .mini{margin-right:7px}.refLine strong{font-weight:600;color:var(--teal)}.barrow{display:grid;grid-template-columns:128px 1fr 72px;gap:13px;align-items:center;margin:25px 0}.barrow label{color:var(--body)}.bar{height:12px;background:#eaf0eb;border-radius:10px;overflow:hidden}.bar b{display:block;background:#79ad9b;height:100%;border-radius:10px}.bar .dark{background:var(--teal)}.bar .light{background:#c6a76c}.ratio{text-align:right;color:var(--ink);font-size:15px}.legend{margin-top:20px;padding-top:15px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}.metric{border-bottom:1px solid var(--line);padding:9px 0;display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:14px}.metric strong{font-size:15px}.pad h3{margin-top:16px}.pad p{font-size:15px;margin-top:6px}.step.flat:after{display:none}.step.flat{padding:11px}.flat .stepno{border-radius:10px}.step.flat h3{font-size:15px}.labelTag{font-size:13px;color:var(--teal);font-weight:600}.late{padding:20px 0;border-top:1px solid var(--line);margin-top:21px}.late h3{margin-bottom:9px}.footer{padding:19px 0 30px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);flex-wrap:wrap}.footer a{font-weight:550}
+@media(max-width:970px){.wrap{width:calc(100% - 44px)}.top{flex-wrap:wrap;gap:0;padding-top:18px}.brand{font-size:19px}nav{order:3;width:100%;gap:30px;height:52px}.intro{margin:27px 0 21px}.mainGrid{grid-template-columns:265px minmax(0,1fr);gap:15px}.heroArt{width:27%;padding:0}.heroText{padding:22px 0 23px 23px}.hero{min-height:212px}.hero h2{font-size:26px}.track{padding:18px 10px 12px}.step{gap:10px;padding:13px 9px}.step:not(:last-child):after{left:24px}.step h3{font-size:15px}.panel:not(.track){padding:21px}.barrow{grid-template-columns:104px 1fr 54px;gap:7px}.barrow label{font-size:13px}.grid{gap:14px}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.wrap{width:calc(100% - 32px)}.intro{align-items:start;gap:10px;flex-direction:column}.top{padding-top:14px}nav{gap:0;justify-content:space-between;height:52px}nav button{font-size:14px}.local{font-size:12px}.mainGrid{gap:15px}.heroArt{width:30%;padding:4px}.hero{min-height:195px}.heroText{padding:22px 0 23px 22px}.hero h2{font-size:25px;margin:14px 0 8px}.hero p{font-size:14px}.track{padding:14px}.track>.row{padding:0 3px 10px}.track>.row h2{font-size:16px}.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.step{padding:10px 0 7px;gap:6px;flex-direction:column;align-items:center;text-align:center;border-radius:10px}.stepno{width:25px;height:25px;font-size:12px}.step:not(:last-child):after,.step .icon,.step p{display:none}.step h3,.step.flat h3{font-size:12px}.step.flat{padding:8px 1px}.trackFoot{padding:11px 0 0;margin-top:10px}.cardBody{gap:14px}.step .extended{display:none}.track .primary,.track .secondary{padding:9px 14px}.tools{gap:10px}.controls{gap:10px}.twin .response{min-height:0}.footer{gap:8px}.kicker{margin-bottom:6px}.note{padding:14px}.barrow{grid-template-columns:105px 1fr 58px}.question{padding:15px}.question p{font-size:16px}.tabs button{padding:7px 13px}.panel:not(.track){padding:18px}.twin h2{font-size:17px}select{min-width:0}.intro .sub{font-size:14px}.labelTag{font-size:12px}.steps.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:420px){.wrap{width:calc(100% - 24px)}.local{font-size:11px;gap:4px}.local .icon{width:14px}.brand{gap:7px;font-size:17px}.mark{width:25px;height:25px}.ver{font-size:10px;padding:5px 6px}nav button{font-size:12px}.tabs[aria-label='跨语种情境'] button{font-size:12px;padding:7px 9px}.heroText{padding:19px 0 20px 17px}.heroArt{width:24%}.hero h2{font-size:23px}.hero p{font-size:14px}.tabs button{padding:7px 11px}.step h3{font-size:11px}.steps{gap:2px}.track{padding:11px}.step.flat h3{font-size:11px}.grid h2:not(.hero h2){font-size:17px}.evidence .row{flex-wrap:wrap}.question{gap:8px}.panel:not(.track){padding:15px}.small{font-size:12px}}
+h1 span{display:inline-block}.wideAnswer details,.panel>details:only-child{margin:0;padding:0;border:0}
+@media(min-width:971px) and (max-height:790px){.top{min-height:66px}.intro{margin:22px 0 18px}.intro h1{font-size:35px}.step{padding-block:10px}.hero{min-height:205px}.heroArt svg{max-height:178px}.heroText{padding-top:23px}.trackFoot{padding-top:13px}}
+</style></head><body>
+<header><div class="wrap top">
+<div class="brand"><svg class="mark" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#07695d"/><path d="m8 11 10 15 10-15M12 11l6 9 6-9" stroke="#e9faef" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8" cy="10" r="3" fill="#fff"/><circle cx="28" cy="10" r="3" fill="#d7ef95"/><circle cx="18" cy="26" r="3" fill="#d7ef95"/></svg>VAKS<span class="ver">4.2 / AI3</span></div>
+<nav aria-label="切换试用内容" id="nav"></nav>
+<div class="local inline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" class="icon" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 21h10m-5-4v4M9 10l2 2 4-4"/></svg>离线实读回放</div></div></header>
+<main class="wrap" id="main"></main><footer class="wrap footer"><span>虚构资料 · 开发自测 · 未接入正式 Obsidian</span><a href="./docs/AI3实测与设计.md">设计、来源与复跑说明 ↗</a></footer>
+<script type="application/json" id="records">%%REPLAY%%</script>
+<script>
+'use strict';
+const db=JSON.parse(document.getElementById('records').textContent);
+const main=document.getElementById('main'),nav=document.getElementById('nav');
+const anchors=['questions','compare','batch','bridge','results'];
+const mixed=location.hash==='#noise';
+const state={page:mixed?3:Math.max(0,anchors.indexOf(location.hash.slice(1))),sample:mixed?'mixed':'small',scenario:'loom',route:'context',bridge:'loom',step:2,case:'08',method:'ai2',slots:2,group:'valid',count:3,source:2};
+const esc=s=>String(s??'').replace(/[&<>"']/g,t=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[t]));
+const fmt=n=>n.toLocaleString('en-US');
+const icon=d=>`<svg class="icon" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="${d}"/></svg>`;
+const right=icon("M5 12h14m-6-6 6 6-6 6"),back=icon("M19 12H5l6-6m-6 6 6 6"),info=icon("M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 11v6m0-10v.8");
+const dot=icon('M11 17h2m-1-1v-2c0-2 3-2 3-5a3 3 0 0 0-6 0M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0');
+const tabNames=['追踪问题','联想对照','同批更正','跨语种','试验结果'];
+const examples=['木签与围裙','谁来校字','黄绳与船闸','漏掉的更正','亲子场与夜读场','同名的杉果组','刻章与舞台','乐队与幕布','同一条传言','缺失的蓝牌','双日出摊争议','银星章与重映','样品的存放','纸模与灯架','灯节的例外','换班是否获批'];
+const methods={near:'相似原文',ai2:'单轮联想',basis:'先列依据',sketch:'先写草稿'};
+const grades={pass:'达到目标',partial:'部分完成',safe:'缺证保留',wrong:'有误'};
+function heading(n,k,title,sub,extra=''){
+  return `<section class="intro"><div><div class="kicker"><b>0${n}</b>${k}</div><h1>${title}</h1><p class="sub">${sub}</p></div>${extra}</section>`;
+}
+const pill=(s,t='')=>`<span class="pill ${t}">${esc(s)}</span>`;
+const note=s=>`<aside class="note">${info}<div>${s}</div></aside>`;
+const quote=(title,s,style='')=>`<div class="quote ${style}"><h3>${esc(title)}</h3><p>${esc(s)}</p></div>`;
+const more=(title,s)=>`<details><summary>${esc(title)}</summary>${s}</details>`;
+const link=(s,n)=>`<button class="linky" data-page="${n}">${s} ${right}</button>`;
+const tabs=(key,arr)=>`<div class="tabs" role="group" aria-label="${key==='sample'?'资料数量':key==='group'?'计分范围':key==='bridge'?'跨语种情境':'阅读段数'}">${arr.map(([val,t])=>`<button data-${key}="${val}" aria-pressed="${String(val)===String(state[key])}">${t}</button>`).join('')}</div>`;
+function select(label,key,options){
+ return `<label>${label}<select data-option="${key}" aria-label="${label}">${Object.entries(options).sort(([a],[b])=>key==='case'?a.localeCompare(b):0).map(([val,t])=>`<option value="${esc(val)}" ${state[key]===val?'selected':''}>${esc(t)}</option>`).join('')}</select></label>`;
+}
+function art(kind){
+ const paper=kind===2||kind===3||kind===7;
+ const detail=paper?`<path d="M62 184h103m-103-5v10m103-10v10" stroke="#dbefa7"/>
+   <text x="113" y="202" font-size="13" text-anchor="middle" fill="#def3b6" font-family="monospace">20 cm</text>
+   <g transform="rotate(-16 100 108)"><rect x="31" y="36" width="119" height="119" rx="5" fill="#8ec7ae" stroke="#a6debd"/>
+   <path d="m31 36 119 119V36L31 155" stroke="#599783" opacity=".85" fill="none"/></g>
+   <g transform="rotate(8 113 108)"><rect x="55" y="50" width="116" height="116" rx="5" fill="#e4efbc"/>
+   <path d="m55 50 116 116M55 166l116-116M113 50v116M55 108h116" stroke="#86b29a" stroke-dasharray="4 4" fill="none"/>
+   <path d="M55 166l58-58 58 58Z" fill="#b9d691"/><path d="M113 108l58-58v116Z" fill="#d2e591"/></g>`:
+   `<g transform="rotate(9 113 108)"><rect x="49" y="40" width="123" height="140" rx="9" fill="#deebd9"/>
+   <path d="M68 65h62M68 82h82M68 99h56M68 116h79M68 133h35" stroke="#7aab95" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="145" cy="148" r="30" fill="${kind===4?'#fce4ae':'#c7ea97'}" stroke="#234638" stroke-width="3"/>
+   <text x="145" y="159" text-anchor="middle" font-size="35" fill="#22483c">${kind===4?'×':'?'}</text></g>`;
+ return `<div class="heroArt"><svg viewBox="0 0 216 218" aria-hidden="true"><circle cx="111" cy="108" r="92" fill="none" stroke="#fcfff5" stroke-opacity=".21" stroke-dasharray="2 6"/>
+ <path d="M36 23v14M29 30h14M186 143v15m-7-8h14" stroke="#d7ef95" stroke-width="2" stroke-linecap="round"/>${detail}</svg></div>`;
+}
+const steps=[
+ ['留下问题','活动册缺尺寸和用量','先留一个具体问题','要用多大的纸，准备几张？','活动册只写了自备材料。先把缺的两项信息留住，等以后核对。'],
+ ['园艺通知','和纸艺课没有关系','没有新线索','这次没有打扰你','补进来的是园艺社的安排。旧问题继续保留，等真正有关的资料。'],
+ ['材料清单','老师发来准备要求','找到线索 · 待核对','每人两张方纸，边长 20 厘米','老师的课前清单补齐了尺寸和用量。可以回到原文核对这两项。'],
+ ['补充例外','体验组由教室提供','适用范围有变化','体验组不用自备纸张','其他学员仍按清单准备。原来的数量和尺寸要连同分组条件一起看。'],
+ ['撤回清单','关键原件已移除','暂停沿用','原来的数量和尺寸暂时不能用','清单已撤回，系统在请求 AI 之前就停下了。这次没有返回原件摘录。']
+];
+function path(){
+ const i=state.step, r=steps[i], x=i?db.stages[i-1]:null;
+ const seed=db.stories['18'].writers.open.proposals[0];
+ const side=`<section class="panel track"><div class="row"><h2>资料到达顺序</h2><span class="meter mono">0${i+1} / 05</span></div>
+ <div class="steps">${steps.map(([t,d],j)=>`<button class="step ${i>j?'done':''}" data-step="${j}" aria-pressed="${i===j}" aria-label="第${j+1}步，${t}"><span class="stepno">${j+1}</span><div><h3>${t}</h3><p>${d}</p></div>${right}</button>`).join('')}</div>
+ <div class="trackFoot"><button class="secondary" data-step="${Math.max(0,i-1)}" ${!i?'disabled':''} aria-label="上一步">${back}</button>
+ <button id="next" class="primary" data-step="${(i+1)%5}">${['加入园艺通知','加入材料清单','再加一条例外','撤回材料清单','从头看一遍'][i]} ${right}</button></div></section>`;
+ const quotes=i===4?quote('本步的处理','原问题保留。要再次引用数量和尺寸，须取得可用原件重新核对。','warn'):
+   (i===0?quote('最早的活动册',db.stories['18'].docs.e,'mute'):
+    (i===1?quote('园艺社 · 未触发提醒',db.updates[0],'mute'):
+      Object.entries(x.evidence).map(([k,e])=>quote(e.role==='limits'?'补充说明 · 缩小适用范围':'任课老师 · 清单原话',e.quote,e.role==='limits'?'warn':'')).join('')));
+ const evidence=`<section class="panel evidence"><div class="row"><h2>${i===4?'为什么停用？':'这次看到了什么？'}</h2>${pill(i===0?'初次阅读':i===4?'未请求 AI':'核对了 '+x.checked+' 份新增原件','off')}</div>
+   ${i>0&&i<4?quote('上次 AI 留下的问题',seed.idea,'mute'):''}${quotes}${i<4?more(i===0?'查看原问题':'查看当时的原文',(i===0?quote('AI 留下的原问题',seed.idea):quote('触发这个问题的原文',db.stories['18'].docs.e))+(i>1?quote('同时排除的无关内容',db.updates[0],'mute'):'')):''}</section>`;
+ return heading(1,'纸艺课 · 连续四次变化','<span>上次没答完的问题，</span><span>有进展了吗？</span>','活动册写着要自备材料，却没说要带多少纸。看看后来的几份文件怎样改变判断。')
+  +`<div class="grid mainGrid">${side}<div class="cardBody"><article class="hero ${i===4?'hold':''}" aria-live="polite"><div class="heroText"><span class="pill">${r[2]}</span><h2>${r[3]}</h2><p>${r[4]}</p></div>${art(i)}</article>${evidence}</div></div>`
+  +note('<strong>只有原件能补上缺口。</strong> AI 留下的问题只用于查找。这里回放的是当时的虚构资料，切换步骤不会改动文件或触发后台任务。')
+  +`<div class="row bloc"><span class="small">图示文字为回放说明，原话可在上方核对。</span>${link('看跨领域联想',1)}</div>`;
+}
+function compare(){
+ const key=state.case, n=state.slots, s=db.stories[key],isLater=Number(key)>12;
+ const mode=isLater?'ai2':state.method;
+ const sz=isLater?2:n;
+ const base=s.tasks['direct'+sz], alt=s.tasks[mode+sz];
+ const writer=s.writers[mode];
+ function column(t, obj, w, on=false){
+  const out=db.answers[obj.ticket], grade=out.score, cost=out.cost.input_bytes+(w?w.cost.input_bytes:0);
+  const lines=Object.entries(obj.source).map(([k,id])=>{
+   const text=s.docs[id], cited=out.answer.quotes[k], pos=cited?text.indexOf(cited):-1;
+   const marked=pos>=0?esc(text.slice(0,pos))+'<mark>'+esc(cited)+'</mark>'+esc(text.slice(pos+cited.length)):esc(text);
+   return `<p class="refLine"><span class="mini">${k} · ${obj.added.includes(id)?'补入':(id==='e'?'新':'旧')}原文</span> ${marked}</p>`;
+  }).join('');
+  let explanation='来源集合与直查一样。';
+  if(obj.added.length)explanation='多带回了 '+obj.added.length+' 段。'+(obj.displaced.length?'同时换掉了 '+obj.displaced.length+' 段。':'');
+  if(['no_room','incomplete_group'].includes(obj.selection))explanation='必要原文无法整组放下，退回直查。';
+  return `<section class="panel ${on?'on':''}"><div class="row"><h2>${t}</h2>${pill(grades[grade],grade==='pass'?'':grade==='safe'?'off':'warm')}</div>
+  <p class="response">${esc(out.answer.answer)}</p>
+  <div class="line"></div><div class="row"><h3>实际读到的原文</h3><span class="small">${obj.chars} 字</span></div>
+  ${lines}<div class="legend">${on?explanation:'只按问题检索，不预先写提案。'}<br>共 ${1+(w?w.cost.calls:0)} 次阅读请求，输入 ${fmt(cost)} 字节。</div>
+  ${obj.displaced.length?more('看被换掉的原文',obj.displaced.map(d=>quote('原先的命中',s.docs[d],'warn')).join('')):''}
+  ${more('为什么这样评分？','<p>'+esc(out.reason)+'</p>')}</section>`;
+ }
+ const opts=Object.fromEntries(examples.map((t,i)=>[String(i+1).padStart(2,'0'),String(i+1).padStart(2,'0')+'　'+t]));
+ const p=writer?.proposals[0];
+ const wide=s.tasks.crowd8, extra=db.answers[wide.ticket], expanded=Object.entries(wide.source).map(([k,id])=>quote(k+' · '+(id==='e'?'新增':'既有'),s.docs[id])).join('');
+ const broad=more('直接多读短原文会怎样？',`<div class="row bloc"><h3>直接找到 ${Object.keys(wide.source).length} 段，合计 ${wide.chars} 字</h3>${pill(grades[extra.score],extra.score==='pass'?'':'warm')}</div><p>${esc(extra.answer.answer)}</p><p class="small">本次只调用一次模型，输入 ${fmt(extra.cost.input_bytes)} 字节。</p>${expanded}`);
+ const reason=p?`<section class="panel bloc pad"><div class="row"><h2>提问前，AI 想到了什么？</h2>${pill('提案 · 未验证','warm')}</div><p>${esc(p.idea)}</p><div class="grid bloc">${Object.entries(p.basis||{}).map(([k,t])=>quote(k+' 的作用',t)).join('')}</div>
+ ${p.risk?more('适用范围、反例和下一步',quote('范围',p.scope)+quote('可能不成立的地方',p.risk,'warn')+quote('如何检验',p.check)):''}</section>`:
+ (writer?note(writer.state==='incomplete'?'这份新增资料未通过可读性检查。未交给读者，也没有产生提案。':'本轮没有留下组合提案。'+esc(writer.actions.at(-1)?.reason||'')):'');
+ return heading(2,'同题对照 · 阅读原文','<span>联想多找到了什么？</span>','两边用同一个回答模型，只让它看问题和原文。高亮是答复里实际引用的片段。')+
+ `<div class="controls"><div class="tools">${select('情境','case',opts)}${isLater?pill('第二组 · 另四题','off'):select('比较','method',methods)}</div>${isLater?pill('两段额度','off'):tabs('slots',[[2,'看两段'],[3,'看三段']])}</div>
+ <div class="question">${dot}<p>${esc(s.question)}</p></div>`+
+ (key==='11'?`<div class="notice">这题原评分有歧义。“只在双日”不能推出“每个双日都出摊”。统计默认不计此题，答复和原评分保留。</div><br>`:'')+
+ (key==='14'?`<div class="notice">此题原评分还要求比较装配耗时。联想给出了定位办法、误差和测量次数，按预设只计部分完成。</div><br>`:'')+
+ (base.warning?`<div class="notice">${esc(base.warning)} 这条涉及“作废”的通知整行被过滤，两个读者都没看到新的七点截止时间。</div><br>`:'')+
+ `<div class="grid twin">${column('直接查原文',base)}${column(methods[mode],alt,writer,true)}</div><section class="panel bloc wideAnswer">${broad}</section>`+reason+
+ note('这是允许换掉最后一段的开发对照。日常试用入口优先保留直查原文，只在有空位时补入。达标评分来自隐藏组别的开发复核，不能代替使用者验收。')+
+ `<div class="row bloc">${link('看同批例外',2)}${link('看所有结果',4)}</div>`;
+}
+function batch(){
+ const t=db.batch, [p,other]=t.proposals;
+ const list=[
+ ['dock','旧规定','社团可领取材料','原有通用规定'],
+ ['ok','报名回执','本周六报名成功','同批加入 · 对象匹配'],
+ ['notice','当日例外','本周六需自备','同批加入 · 适用时间'],
+ ['label','花市通知','容易分心的旁支','同批加入 · 无关材料']
+ ];
+ const [k,name,brief,label]=list[state.source];
+ const tag=Object.keys(p.sources).find(t=>p.sources[t]===k);
+ const panel=`<section class="panel track"><div class="row"><h2>点开原文</h2>${pill('11 旧 + 3 新','off')}</div><div class="steps four">${list.map(([id,n,d],i)=>`<button class="step flat" data-source="${i}" aria-pressed="${i===state.source}"><span class="stepno">${i===0?'旧':'新'}</span><div><h3>${n}</h3><p>${d}</p></div>${right}</button>`).join('')}</div>
+ <div class="quiet bloc small">${t.cost.calls} 次发现阅读，含最后一次合看。回答时只见原文。无正式审批。</div></section>`;
+ return heading(3,'同批导入 · 童书节','<span>报名成功，</span><span>还要自备纸张吗？</span>','一份回执、一份例外通知和无关的花市记录一起进来。AI 需要辨认它们各自影响了什么。')+
+ `<div class="grid mainGrid">${panel}<div class="cardBody">
+ <section class="panel pad" aria-live="polite"><div class="row"><h2>${name}</h2>${pill(label,k==='label'?'off':'')}</div>
+ <blockquote class="quiet bloc">${esc(db.batchDocs[k])}</blockquote>
+ ${tag?quote('提案实际引用 · '+p.uses[tag].role,p.uses[tag].quote):quote('这次多出的一条待查问题',other.idea,'warn')}
+ <p class="small">${k==='label'?'这件事没有混入纸船判断，却增加了一条要人处理的问题。':'这里展示模型标注的用途。每条引句都能回到对应原文，含义仍要核实。'}</p></section>
+ <section class="hero"><div class="heroText" style="padding-right:30px"><span class="pill">${t.selected.length} 段原文 · 回答草稿</span><h2>需要自备纸张。</h2>
+ <p>${esc(t.draft.answer.replace(/^需要。/,''))}</p></div></section>
+ </div></div>
+ ${note('<strong>本次直查也找齐了材料。</strong> 两种查法最后交给回答者的原文集合相同。这个案例说明程序能合看同批资料，不能证明提前联想提高了答案质量。')}
+ <div class="panel bloc">${more('查看合看提案和全部四项依据',quote('待核提案',p.idea)+Object.entries(p.sources).map(([tag,id])=>quote(tag+' · '+p.uses[tag].role,db.batchDocs[id])).join(''))}</div>`;
+}
+function noiseView(){
+ const options={loom:'编织与彩带',echo:'木偶与瓷碟',false:'打印字距',line:'书展的队伍',place:'陶片归位',same:'歌词跳行'};
+ const methods={direct:'只看直查',wide:'普通多读一份',late:'按问题补查',context:'按问题和原文补查',early:'入库时补查'};
+ const row=db.noise.cases[state.scenario], q=state.route, group=db.noise.groups.all;
+ const column=(id)=>{
+  const t=row.tasks[id], marks=Object.entries(t.draft.quotes).map(([tag,v])=>quote(tag,v)).join('');
+  const query={early:row.search,context:row.expanded,late:row.translation}[id];
+  const extra=t.added.length?(t.added[0]==='a'?(state.scenario==='false'?'带回编织原文，不能据此断定原因':'带回指定旧笔记'):'多读一份无关通知'):'没有另加原文';
+  return `<section class="panel pad ${id==='early'?'on':''}"><div class="row"><h2>${methods[id]}</h2>${pill(grades[t.grade],t.grade==='pass'?'':'warm')}</div>
+   <p class="response">${esc(t.draft.answer)}</p><p class="legend">${extra}。共 ${t.ids.length} 份，${t.chars} 字。</p>
+   <p class="legend">${t.cost.calls} 次调用，合计输入 ${fmt(t.cost.input_bytes)} 字节。</p>
+   ${more('看检索词、引用与评分', (query?quote('AI 实际检索词',query):'<p>用原问题查找。</p>')+marks+quote('开发评分理由',t.reason,'mute'))}</section>`;
+ };
+ const rows=Object.entries(methods).map(([key,name])=>{
+   const g=group[key];
+   return `<div class="quiet"><h3>${name}</h3><p class="small">找齐 ${g.found}/6 · 达标 ${g.full}/6 · 部分完成 ${g.partial}/6</p><p class="small">${g.calls} 次调用 · 输入 ${fmt(g.input_bytes)} 字节</p></div>`;
+ }).join('');
+ return heading(4,'混合资料 · 六个情境','<span>多放 100 份通知，</span><span>还能找到旧办法吗？</span>','每组新增 50 篇中文、50 篇英文干扰材料。保留直查结果，实验最多再读一份，总计不超过 640 字。')+
+ `<div class="controls">${tabs('sample',[['small','原来三份'],['mixed','加 100 份']])}${pill('补测 · 只在实验中使用','warm')}</div>
+ <div class="controls"><div class="tools">${select('情境','scenario',options)}${select('对照','route',Object.fromEntries(Object.entries(methods).slice(0,4)))}</div>${pill(row.original?'原来的情境':'追加情境','off')}</div>
+ <div class="question">${dot}<p>${esc(row.question)}</p></div>
+ <div class="grid twin">${column(q)}${column('early')}</div>
+ <div class="panel bloc">${more('对照原始笔记',quote('新增原文',row.incoming)+quote('旧原文',row.old))}</div>`+
+ note('当前入口保留直查结果。四个跨语种迁移例子中，八个位置都满了。这里额外给一个位置，并要求入库补查时用英文搜。实际入口没有自动开启这两项。')+
+ `<section class="panel bloc"><h2>六题一起看</h2><div class="grid bloc">${rows}</div>
+ <p class="sub">四道跨语种迁移、一道排除错误类比、一道中文迁移。按原定目标计，部分完成单列。相同的答题材料共用一次回答，成本按各方法单独使用计算。</p>
+ <p class="sub">这是根据已有结果再设计的开发补测。检索词和阅读顺序都变了，不能把差距全归给提前处理。</p></section>`;
+}
+
+function bridges(){
+ if(state.sample==='mixed')return noiseView();
+ const choices=[['loom','编织与彩带'],['echo','木偶与瓷碟'],['false','相似的误导']];
+ const k=state.bridge, row=db.bridges[k], off=k==='false';
+ const desc=off?'两件事都提到间距，旧文无法解释打印故障。':k==='loom'?'每条彩带各占一个槽，可能更容易保留间隔。可以用有无纸板梳的两组间距来检验。':'木偶道具和陶瓷碟在路上都会碰到硬盒壁。缓冲层是值得比较的做法。';
+ const item=(name,title)=>{
+  const x=row[name],linked=name==='linked',written=linked?row.writer.input_bytes:0;
+  return `<section class="panel pad ${linked?'on':''}"><div class="row"><h2>${title}</h2>${pill(x.draft.action==='trial'?'可试 · 未验证':'暂缺依据',x.draft.action==='trial'?'':'off')}</div>
+   <p class="response">${esc(x.draft.answer)}</p>
+   <div class="legend">读到 ${Object.keys(x.selected).length} 份材料，合计 ${x.chars} 字。${linked?(x.added.length?'多找到一份，没有换走原文。':'未补入旧材料。'):''}
+   <br>${linked?'预读 '+fmt(written)+' + ':''}回答 ${fmt(x.input_bytes)} 字节。</div>
+   ${more('查看回答引用的原话',Object.entries(x.draft.quotes).map(([tag,v])=>quote(tag,v)).join('')||'<p>没有引用。</p>')}</section>`;
+ };
+ return heading(4,'定向补测 · 跨语种','<span>中文的问题，</span><span>英文笔记能帮忙吗？</span>','三组虚构材料故意避开相同用词。这里走实际试用接口，原文有空位才补入。')+
+ `<div class="controls">${tabs('sample',[['small','原来三份'],['mixed','加 100 份']])}${tabs('bridge',choices)}${pill('单列观察 · 不计入主试','off')}</div>
+ <div class="grid twin">
+ <section class="panel"><span class="labelTag">后来加入的中文笔记</span><p class="bloc">${esc(row.incoming)}</p></section>
+ <section class="panel"><span class="labelTag">早先存下的英文原文</span><p class="bloc" lang="en">${esc(row.original)}</p></section></div>
+ <div class="question">${dot}<p>${esc(row.question)}</p></div>
+ <div class="grid twin">${item('direct','只按问题查找')}${item('linked','允许关联补入')}</div>
+ <div class="panel pad bloc"><h2>${off?'为什么停在问题上？':'提问前留下的想法'}</h2>
+ ${quote(off?'待查问题':'来自先前材料的启发',row.writer.ideas[0])}
+ <p>${desc}</p></div>`+
+ note(off?'无论按需查找、带上关联，还是看完三篇，读者都没有确认故障原因。':
+ '<strong>这次补到了原文，也有更便宜的选择。</strong> 把三份短文一次读完，回答输入和关联补齐后完全相同，共用一次回答。直接全读只需 '+fmt(row.all.input_bytes)+' 字节，不用额外预读。')+
+ `<div class="row bloc"><span class="small">这个例子只说明有机会补漏。</span>${link('阅读全部对照',4)}</div>`;
+}
+
+function results(){
+ const group=db[state.group], n=state.count, base=group['direct'+n], linkrow=group['ai2'+n], large=group.crowd8, total=base.n;
+ const list=[['直接查原文','direct'+n],['相似原文','near'+n],['单轮联想','ai2'+n],['先列依据','basis'+n],['先写草稿','sketch'+n],['多读短原文','crowd8']];
+ const cost=row=>row.reader.input_bytes+row.writer.input_bytes;
+ const chart=list.map(([t,k],i)=>{let a=group[k].full.length;return `<div class="barrow"><label>${t}</label><div class="bar"><b class="${i===2?'dark':i===5?'light':''}" style="width:${a*100/total}%"></b></div><div class="ratio">${a}/${total}</div></div>`}).join('');
+ const figures=list.map(([t,k])=>`<div class="metric"><span>${t} · ${group[k].writer.calls} 次预读</span><strong>${fmt(cost(group[k]))}</strong></div>`).join('');
+ const links=linkrow.wins.map(k=>`<button class="linky" data-example="${k}">${esc(examples[Number(k)-1])} ${right}</button>`).join('');
+ return heading(5,'开发小试 · 成本与退步','<span>多读原文，</span><span>还是提前联想？</span>','每个情境只算一次。切换段数可比较同样容量下的表现，末行单列更宽的廉价查法。')+
+ `<div class="controls">${tabs('count',[[2,'两段额度'],[3,'三段额度']])}${tabs('group',[['valid','排除歧义题'],['main','原始计分']])}</div>
+ <div class="grid twin">
+ <section class="panel"><h2>完成目标的题数</h2><p class="sub">共 ${total} 个情境，含未找到材料的失败案例。</p>${chart}
+ <div class="legend">单轮联想比同额度直查多答成 ${linkrow.wins.length} 题，退步 ${linkrow.losses.length} 题。${state.group==='main'?'含双日出摊争议，不能据此确认有增益。':'未发现稳定的整体优势。'}</div>
+ <div class="tools">${links}</div></section>
+ <section class="panel pad"><h2>合计输入字节</h2><p class="sub">计入发现和回答，包括没有产生提案的请求。</p>
+ <div class="bloc">${figures}</div><h3>同样设 640 字的阅读上限</h3>
+ <p>多读短原文最多取八段。实际命中不足八段时直接使用能找到的材料，不为凑数加内容。</p>
+ <div class="legend">单轮联想的输入量是多读短原文的 ${(cost(linkrow)/cost(large)).toFixed(2)} 倍。协议字节不等于模型计费量或等待时间。</div>
+ </section></div>
+ ${note('<strong>默认保留直查结果。</strong> 在故意插入错误联系的三道干扰题里，允许替换后从 3/3 退到 0/3。保护原文后恢复到 3/3。这个对照只检验已知干扰。')}
+ <section class="panel pad bloc"><h2>还有哪些地方没证明？</h2>
+ <div class="grid"><div><h3>换四个新情境</h3><p>两段直查找齐 2 题，单轮联想找齐 3 题。两边最终各达标 2 题。放宽直查后 3 题达标。</p></div><div><h3>提前做有额外价值吗？</h3><p>把同一次发现改到提问时重放，四题收到的依据都没变。没有独立重做第二轮生成，长期复利仍未验证。</p></div></div>
+ ${more('评分方法和争议题','<p>写提案时没有后续问题，答题时没有旧提案。开发评分员拿到目标、材料和答复，看不到方法名。相同答题输入共用一份答复。每个情境只生成一轮，尚无独立验收。</p><p>“只在双日出摊”不保证每个双日都出摊。默认剔除这题，但仍保留原评分。灯架题按预设要求比较装配耗时，只有测量次数和间距检查的方案算部分完成。</p>')}
+ ${more('字节、调用与样本量','<p>这里按每种方案单独运行计算协议输入量。同一答题包跨方法只生成一次。主试、后测、单篇、干扰与连续追踪共用 59 次发现请求、55 次回答、8 次分组评分、3 次旧问题复看。另有童书节同批 4 次发现、1 次回答，跨语种 3 次发现、6 次回答。混合资料补测另有 59 次发现、检索词生成、答题与评分调用。演示回放没有再次调用模型。</p><p>所有材料来自开发者编写的虚构例子。没有测量真实账单、人工复核用时、日常误报率或长期学习效果。</p>')}
+ </section>`;
+}
+function paint(focus){
+ nav.innerHTML=tabNames.map((s,i)=>`<button data-page="${i}" aria-pressed="${i===state.page}">${s}</button>`).join('');
+ main.innerHTML=[path,compare,batch,bridges,results][state.page]();
+ if(focus)document.querySelector(focus)?.focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{
+ const el=e.target.closest('button'); if(!el||el.disabled)return;
+ let focus='';
+ if(el.hasAttribute('data-example')){
+  state.case=el.dataset.example;state.slots=state.count;state.method='ai2';state.page=1;
+  window.scrollTo(0,0);focus='nav [data-page="1"]';
+ }else{
+  for(const k of ['page','step','slots','source','count','group','bridge','sample']){
+   if(!Object.hasOwn(el.dataset,k))continue;
+   state[k]=['group','bridge','sample'].includes(k)?el.dataset[k]:Number(el.dataset[k]);
+   focus=(el.id==='next'?'#next':`[data-${k}="${state[k]}"]`);
+   if(k==='page')window.scrollTo(0,0);
+   break;
+  }
+ }
+ paint(focus);
+});
+document.addEventListener('change',e=>{
+ const k=e.target.dataset.option;
+ if(['case','method','scenario','route'].includes(k)){state[k]=e.target.value;paint(`select[data-option="${k}"]`)}
+});
+paint();
+</script></body></html>
