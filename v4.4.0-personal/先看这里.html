@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>VAKS · 从第一份资料开始</title>
+<style>
+:root{color-scheme:light;--ink:#192d2c;--green:#146357;--muted:#526461;--stroke:#d5dfda;--paper:#fcfbf6}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(960px,91%);margin:0 auto}header,footer{display:flex;justify-content:space-between;padding:21px 0;align-items:center;gap:12px;font-size:13px;color:var(--muted)}header{border-bottom:1px solid var(--stroke)}
+header b{font-size:20px;letter-spacing:.23em;color:var(--green)}.lead{display:grid;grid-template-columns:1.45fr 1fr;gap:6%;align-items:center;padding:42px 0 35px}
+h1,h2,h3,p{margin:0 0 10px}h1{font:600 clamp(34px,5.2vw,49px)/1.27 "Songti SC","STSong",serif;letter-spacing:.02em}
+h2{font-size:24px;line-height:1.3;margin:0 0 22px}h3{font-size:18px}p{color:var(--muted)}.kicker{font-size:13px;letter-spacing:.13em;color:var(--green);font-weight:600;margin-bottom:13px}
+aside{background:#e7efe8;border-radius:12px;padding:22px 24px;font-size:15px}aside p:last-child,article p:last-child{margin:0}
+section{padding:30px 0;border-top:1px solid var(--stroke)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.num{display:block;color:var(--green);font:bold 21px ui-monospace,monospace;margin-bottom:12px}
+article p,li{font-size:15px}code{background:#e5eae4;padding:2px 6px;border-radius:5px;font: .94em ui-monospace,"PingFang SC",monospace;overflow-wrap:anywhere}
+strong{color:var(--ink)}details{border-top:1px solid var(--stroke);padding:15px 0}summary{cursor:pointer;color:var(--green);font-weight:600}
+details p,details ul,details ol{margin-top:10px}ul,ol{padding-left:24px}li{margin:6px 0;color:var(--muted)}.hint{padding:12px 16px;background:#f4ead7;border-left:3px solid #ba742e;font-size:15px;color:#604322}
+blockquote{margin:16px 0 0;padding:12px 18px;border-left:3px solid var(--green);background:white;color:var(--ink);font-size:15px;user-select:all}
+@media(max-width:720px){.steps,.lead{grid-template-columns:1fr;gap:14px}.lead{padding:28px 0}aside{padding:16px 18px}.num{float:left;margin:4px 14px 0 0}header,footer{flex-wrap:wrap}}
+@media print{details>*{display:block}body{font-size:12px}section{break-inside:avoid}}
+</style></head><body><main>
+<header><b>VAKS</b><span>个人知识工作台　/　4.4.0　·　Mac 本地版</span></header>
+<div class="lead"><div><p class="kicker">01　开始使用</p><h1>从一份资料开始，<br>看它改变了什么。</h1><p>日常在 Obsidian 里写作。想留档、追溯依据或请 AI 整理时，再打开工作台。</p></div>
+<aside><h3>第一次使用</h3><p>先把解压出的整个文件夹放到固定、私有的本机位置。首次留档后请保持路径不变。不要放入已有的笔记库或共享目录。</p><p>想先试一下？把下方的「我的知识库」换成「示例库」。两个库分别保存。</p></aside></div>
+<section><h2>打开你的第一本知识库</h2><div class="steps">
+<article><span class="num">01</span><h3>选文件夹</h3><p>在 Obsidian 选择「打开本地仓库」或「打开文件夹为仓库」，只选 <strong>我的知识库</strong> 这个子文件夹，打开「首页」。无需社区插件。</p></article>
+<article><span class="num">02</span><h3>放入一份原文</h3><p>将已确认出处的 Markdown 放入 <strong>03-外部资源/原件</strong>。把要做的事写进 <strong>01-进行中</strong>。灵感可直接进入项目。</p></article>
+<article><span class="num">03</span><h3>保留第一版</h3><p>双击外层 <strong>启动工作台.command</strong>，每次输入数字后按回车。依次选「1 我的知识库」「1 复核与留档」「2 只留档」，写下保存原因。</p></article></div></section>
+<section><p class="kicker">02　日常使用</p><h2>加了新资料，接下来怎么做？</h2>
+<details open><summary>只想在本机查看新旧变化</summary><p>选择「1 复核与留档」。按 1 查看变化，按 2 保存全库受管文件，按 3 逐页确认引用已核对，按 4 复查旧成品或方法，按 5 查历史。按 0 返回。只留档会保留未完成的引用提醒。文字相似的线索可自行取舍，未发现提醒也要核对例外。</p></details>
+<details open><summary>让 AI 自己找出上次的决定和后来的更正</summary>
+<p>选好库，按 <strong>6 让 AI 自己查工作经历</strong>。输入问题，核对范围后输入大写 <strong>AI</strong>。本轮 Codex 可在所选库多次查找已登记的经历和反馈，回读上下文、追查更正。可以这样问。</p>
+<blockquote>我们当时为什么选这个方案？后来谁改了哪条要求？请区分我的决定和 AI 的建议，再对照原文看现在还适不适用。</blockquote>
+<p>查询不会逐条征求同意。问题、查到的片段和副本内的资料可能发给模型服务商。只希望发送自己选的一段经历，请改用菜单 5。两个库的经历分别保存，工作台不会自动导入其他聊天。</p>
+<p><strong>看完答复，回车就不保存。</strong>输入「保存」才把刚才的问题和最终答复作为同一次问答，记在本机工作经历里。下次可以接着查。引用某条记录时，把回显的 <code>〔经历 编号〕</code> 连同实际编号一起复制到项目或 Wiki。每次另行授权，笔记不会被自动修改。</p></details>
+<details open><summary>先在本机查看，选一段问 AI 或追加更正</summary>
+<p>选择「5 查工作经历」。输入关键词，按空格分隔。先在本机预览前五条线索，选一条查看。有后续更正时，工作台会打开更正内容。已撤回的记录不能引用。</p>
+<p>要纠正已保存的问答，输入「更正」，核对整条记录，写下完整的新说法，输入「保存」。原话仍保留，更正会关联到最新一条。反馈笔记请在 Obsidian 中直接修改。</p><p>想把本机经历用到项目或 Wiki，选菜单 5，查到已保存的问答，输入「整理」。只发送预览过的一个片段及正常受管副本，反馈文件除外。检查差异后输入「写入」才应用。笔记中的「〔经历 编号〕」关联本机记录，菜单 1 和 6 会提醒已更正或撤回的引用。</p>
+<p>只想查看就按回车。需要和笔记一起核对时，选一段至多 1,200 字的内容，输入「带片段」，再输入问题和大写 AI。本次只读，Codex 可读临时副本并收到选定的那一段经历。提交前若记录已变，请重新选择。未选择的经历不会随问题发送。</p>
+<p>本机查询也包括「04-历史记录/反馈」第一层可见的 .md 文件，不含子目录或 .MD。更多记录方式见「程序/工作经历.md」。</p></details>
+<details><summary>向 AI 提问，或让它整理和提出新观点</summary><p>从复核菜单按 0 返回，选择「2 向 AI 提问」或「3 AI 整理」。使用本机已登录的 Codex CLI，需要连接模型服务。说出任务后输入大写 AI 才会启动本次调用。可以试试下面这段话。</p>
+<blockquote>为了推进当前项目，请查阅这批新资料、旧知识和失败经验。哪个判断需要收窄，哪些仍成立？有没有一个以前没问过、却可能改变行动的问题？只在确有价值时更新相关 Wiki 和项目草稿，给出出处和适用条件。</blockquote>
+<p>整理在临时副本中进行。对比中减号表示原文，加号表示建议。只看建议就直接回车，全部接受时才输入「写入」。确认后先保存原版，再逐份更新 Wiki 和项目。返回复核菜单查看变化，确认无误后再留档。</p>
+<p>也可以在你信任的文件助手中打开知识库子目录，先让它读 AGENTS.md，再粘贴首页的指令。这样做时由你控制助手权限，工作台的副本预览不会自动介入。</p></details>
+<details><summary>体验示例，检查 AI 能否修正旧方法</summary><ol><li>在 Obsidian 打开「示例库」。打开外层启动器按 2 选择示例库，随后按 1 进入复核，再按 2 存下春季原版。</li><li>把「03-外部资源」里的「秋季新规」移动到同目录「原件」中。回工作台按 1 看影响。不要急着修改，先按 2 留档，再按 1 看提醒。</li><li>试着回答「旧讲稿还适用吗？秋季怎么准备？」。若用 AI 整理，注意检查它有没有误改历史或编造事实。</li></ol>
+<p>预期出现 4 页、6 行引用提醒。一页可有多处引用。<code>supersession_review</code> 表示发现声称替代它的后续版本，是否适用仍需核对。春季成品按当时的要求保留。秋季改为双城对比，仍交 PDF，每人六分钟。之前的方法里「只讲一个城市」需要收窄。AI 可能想出新的问题，具体回答并不固定。</p></details>
+<details><summary>怎样保留不同性质的资料</summary><p>原文与转述分开。将独立的个人观察写进反馈，未证实的联想留作问题。脚本设定在资料首部注明 <code>kind: 剧本</code>，个人回忆可用 <code>kind: 回忆</code>，放在首尾各一行 <code>---</code> 的属性块内。新原件另存，原版可用 <code>vaks_id: spring</code>，新版用 <code>supersedes: spring</code> 提示替代关系。标识仅用于提醒，适用对象与生效条件仍需阅读原文。</p></details>
+</section>
+<section><p class="kicker">03　范围与隐私</p><h2>哪些内容会被读取和保留？</h2>
+<p class="hint">AI 调用可能将笔记发给模型服务商并消耗额度。请勿放入未获授权的客户信息、保单或敏感资料。纯本地复核不需要模型。</p>
+<ul><li>工作台处理灵感、进行中、成品、原件、历史记录下的反馈、Skills 和 Wiki 目录中的可见 UTF-8 Markdown。单篇上限 16 MiB。PDF、图片、收件箱、其他历史记录和首页不在自动处理范围内。</li>
+<li>留档保存到库外同级的「本机历史」。原始内容可恢复，未加密，删掉笔记后历史仍然存在。仅供个人使用，备份时连同库一起保存。历史页可复制到新文件，避免覆盖当前笔记。</li>
+<li>工作经历单独存放在本机用户目录下的 <code>Library/Application Support/VAKS-工作经历</code>，未另加密。移库、换盘或替换目录后不会自动继承。只确认可长期保存的问答，答复可能包含原文引用。单条超过 32,768 字或含不可见字符时，整次问答都不保存。</li>
+<li>菜单 2、3 的副本包含反馈笔记。菜单 5 带片段和菜单 6 的副本排除反馈目录，经历数据库不进入副本。菜单 6 需要支持临时 MCP 配置的 Codex CLI，只为当前调用启用查询工具。无法启动时可用菜单 5 在本机预览。</li>
+<li>AI 副本包含受管页面和库根 AGENTS.md。副本隔离了写回流程，工具实际可访问范围取决于本机配置。外部 AI 不由本程序管理。程序仅接收项目和 Wiki 的 Markdown 更改，不接受删除，不会自动执行 Skill。应用时请暂停同步，避免同时改稿。多页应用可能部分完成，中断后检查已写清单和历史。</li>
+<li>复核工具需要 Python 3.11 或更高版本，已附带纯 Python 依赖。若系统阻止未签名脚本，笔记仍可单独使用。先核对文件来源和本机安全要求。程序不含后台服务，不会定时启动。</li></ul>
+<details><summary>自检与技术资料</summary><p>在解压后的外层文件夹中打开终端，运行 <code>./启动工作台.command --check</code>。内置自检只用临时虚构数据与模拟模型。完整版开发仓库与云服务不随包提供。程序中包含 PyYAML 6.0.2 和 opencc-python-reimplemented 0.1.7 的所需源码、字符表与许可，均保留在对应目录。</p></details>
+<details><summary>局部维护</summary><p>查资料不用加载维护手册。直接获准整理时，助手按入口使用程序目录中的单页工具。工作台继续在副本提议，写入前由本人确认并留档。单页工具的恢复副本只保存在本机，未另加密。</p></details>
+</section><footer>VAKS　/　Personal<span>本页离线可读，无外链脚本。</span></footer></main></body></html>
